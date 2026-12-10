@@ -1,0 +1,6 @@
+P2 on R over Q(h): ok
+delta cubic: degree in Y = 3, degree in h = 14
+factors over Q(rho) by Y-degree: [0, 0, 1, 2]
+delta cubic irreducible over Q(h): yes
+RESULT: linear factor over Q(rho); the root is X(rho) = (1215*rho^14 + 2430*rho^13 - 1863*rho^12 - 15876*rho^11 - 48321*rho^10 - 8622*rho^9 + 16689*rho^8 + 63240*rho^7 + 590133*rho^6 + 357570*rho^5 + 48195*rho^4 + 42300*rho^3 - 42675*rho^2 - 23250*rho + 1875)/(rho^14 + 2*rho^13 + 13*rho^12 + 24*rho^11 + 66*rho^10 + 108*rho^9 + 162*rho^8 + 216*rho^7 + 189*rho^6 + 162*rho^5 + 81*rho^4)
+degree of X(rho) (num, den): [14, 14]
