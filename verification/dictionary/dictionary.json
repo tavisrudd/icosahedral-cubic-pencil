@@ -1,0 +1,10 @@
+{
+ "dim_invariant_cubics_on_H": 2,
+ "discriminant_identity": true,
+ "fricke_identity": true,
+ "group_order": 60,
+ "model_identity_(h-1)p3+6g3=h*s+3c": true,
+ "orbit_of_inf01_size": 10,
+ "s_and_c_invariant": true,
+ "verdict": "PASS"
+}

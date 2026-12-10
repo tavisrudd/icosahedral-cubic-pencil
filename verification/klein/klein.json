@@ -1,0 +1,76 @@
+{
+ "Weil parameter c (all valid)": [
+  5,
+  6
+ ],
+ "invariant cubic: T-weight": 0,
+ "invariant cubic: monomials (0-based odd-basis indices)": [
+  [
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   3,
+   3
+  ],
+  [
+   1,
+   1,
+   4
+  ],
+  [
+   1,
+   2,
+   2
+  ],
+  [
+   3,
+   4,
+   4
+  ]
+ ],
+ "Klein shape sum x_a^2 x_s(a), s a 5-cycle": true,
+ "A5 generators in SL2(F11)": {
+  "a": [
+   0,
+   1,
+   10,
+   0
+  ],
+  "b": [
+   0,
+   2,
+   5,
+   1
+  ],
+  "word a": "ulu",
+  "word b": "uullllll"
+ },
+ "PSL2(11) subgroup <a,b> order": 60,
+ "W generators": {
+  "a_W": [
+   0,
+   1,
+   4,
+   5,
+   2,
+   3
+  ],
+  "b_W": [
+   1,
+   2,
+   0,
+   5,
+   3,
+   4
+  ]
+ },
+ "intertwiner dimension": 1,
+ "det P nonzero": true,
+ "pulled-back cubic lies in the pencil": true,
+ "z = h^2": "13 + 16*exp(-4*I*pi/11) + 16*exp(10*I*pi/11) + 16*exp(2*I*pi/11) + 16*exp(8*I*pi/11) + 16*exp(6*I*pi/11)",
+ "(z - 5)^2 == -704": true,
+ "z - 5 = s * 8 * sqrt(-11), sqrt(-11) = Gauss sum sum_k zeta^{k^2}": "+"
+}

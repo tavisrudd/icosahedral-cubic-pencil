@@ -1,0 +1,144 @@
+{
+ "primes": [
+  {
+   "branch_values_in_Fp": [
+    2,
+    9
+   ],
+   "fibre_size_histogram": {
+    "1": 5,
+    "2": 2,
+    "3": 1
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 11,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 4,
+   "values_missed_over_Fp": 4,
+   "zeta5": 4
+  },
+  {
+   "branch_values_in_Fp": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "fibre_size_histogram": {
+    "1": 18,
+    "2": 4,
+    "3": 2
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 31,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 6,
+   "values_missed_over_Fp": 8,
+   "zeta5": 2
+  },
+  {
+   "branch_values_in_Fp": [
+    16,
+    25
+   ],
+   "fibre_size_histogram": {
+    "1": 23,
+    "2": 2,
+    "3": 5
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 41,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 13,
+   "values_missed_over_Fp": 12,
+   "zeta5": 10
+  },
+  {
+   "branch_values_in_Fp": [
+    9,
+    21,
+    40,
+    52
+   ],
+   "fibre_size_histogram": {
+    "1": 24,
+    "2": 4,
+    "3": 10
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 61,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 26,
+   "values_missed_over_Fp": 24,
+   "zeta5": 9
+  },
+  {
+   "branch_values_in_Fp": [
+    4,
+    67
+   ],
+   "fibre_size_histogram": {
+    "1": 35,
+    "2": 2,
+    "3": 11
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 71,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 17,
+   "values_missed_over_Fp": 24,
+   "zeta5": 54
+  },
+  {
+   "branch_values_in_Fp": [
+    27,
+    74
+   ],
+   "fibre_size_histogram": {
+    "1": 41,
+    "2": 2,
+    "3": 19
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 101,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 56,
+   "values_missed_over_Fp": 40,
+   "zeta5": 95
+  },
+  {
+   "branch_values_in_Fp": [
+    40,
+    91
+   ],
+   "fibre_size_histogram": {
+    "1": 65,
+    "2": 2,
+    "3": 21
+   },
+   "group_order": 120,
+   "hom_nullity": 2,
+   "p": 131,
+   "points": 24,
+   "samples_ab": 14,
+   "sqrt5": 23,
+   "values_missed_over_Fp": 44,
+   "zeta5": 53
+  }
+ ],
+ "schema": "icosahedral-cubic-pencil-theorem-a-modp-v1",
+ "seed": 20261209,
+ "verdict": "PASS"
+}

@@ -1,0 +1,17 @@
+{
+ "A4 size": 12,
+ "eigenform l1 (x0..x5)": [
+  "(sqrt(3) + I)/(sqrt(3) - I)",
+  "1/2 + sqrt(3)*I/2",
+  "1",
+  "0",
+  "1",
+  "0"
+ ],
+ "det(l_1..l_5) on W": "8*sqrt(3)*I",
+ "independent": true,
+ "fit exact on all coefficients": true,
+ "h": "-sqrt(3)*I",
+ "z = h^2": "-3",
+ "t^2 = 9/z": "-3"
+}

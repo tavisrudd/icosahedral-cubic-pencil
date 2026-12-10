@@ -1,0 +1,1521 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{array,booktabs}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{theoremC}{Theorem C}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\C}{\mathbf C}
+\newcommand{\R}{\mathbf R}
+\newcommand{\F}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\PGL}{\operatorname{PGL}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\Pres}{\operatorname{Pres}}
+\newcommand{\Cat}{\mathcal C}
+\newcommand{\kbar}{\overline{k}}
+\newcommand{\phihat}{\widehat{\varphi}}
+\newcommand{\BI}{2.A_5}
+
+\title{Equivariant Pfaffian Presentations\\of the Icosahedral Cubic Pencil}
+\author{Tavis Rudd}
+\date{December 2026}
+
+\emergencystretch=3em
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The cubic threefolds invariant under the icosahedral group \(A_5\), acting
+irreducibly on \(\PP^4\), form a pencil, spanned by the Segre cubic and the six-nodal conference cubic and
+containing the Fermat and Klein cubics. We prove that every member is the
+Pfaffian of a skew matrix of linear forms equivariant for the binary
+icosahedral group, as Ballard, Duncan and Zhang expected; this gives a second
+proof that the smooth members are \(A_5\)-unirational. A smooth member has
+exactly three such presentations, and the number three is arithmetic: the
+presentations form a torsor under the \(A_5\)-fixed part of the intermediate
+Jacobian, a group of order three with the Galois structure of the kernel of a
+three-isogeny of elliptic curves parametrized by the modular curve
+\(X_0(3)\). The same curves govern the whole pencil. The intermediate Jacobian
+of each smooth member is isogenous to the fifth power of one of them, and the
+Fermat and Klein cubics are exactly the members at two complex multiplication
+points of \(X_0(3)\).
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Let \(A_5\cong\PSL_2(\F_5)\) act on the six points of
+\(\Omega=\PP^1(\F_5)\), and hence by permutation of coordinates on the
+hyperplane \(H=\{\sum_\omega x_\omega=0\}\) of \(k^\Omega\). The
+representation \(H\) is the five-dimensional irreducible representation of
+\(A_5\), and the invariant cubic forms on \(H\) form a pencil
+\[
+ X_t=\{\,s+t\,c=0\,\}\subset\PP(H)\cong\PP^4,\qquad
+ s=\sum_\omega x_\omega^3,\qquad
+ c=\sum_{\{i,j,k\}}S_{ij}S_{jk}S_{ki}\,x_ix_jx_k,
+\]
+where \(S\) is the Paley conference matrix of order six (defined in
+Section~\ref{sec:pencil}). The member \(X_0\) is the Segre cubic,
+\(X_\infty\) is the six-nodal cubic with automorphism group \(S_5\), and the
+pencil contains the Fermat cubic and Klein's cubic threefold. Ballard, Duncan
+and Zhang \cite[Rem.~5.6]{BDZ2026} expected every smooth member to be
+Pfaffian equivariantly for the binary icosahedral group, and observed that
+this would give a second proof of the \(A_5\)-unirationality of the smooth
+members \cite[Thm.~5.4]{BDZ2026}, adding that they did not know a
+conceptual reason why every smooth member should be equivariantly
+Pfaffian.
+
+We prove this for every member, singular or not, and we explain how many
+presentations there are. A smooth member has exactly three equivariant
+Pfaffian presentations, and they form a torsor under a group of order three
+whose Galois module is the kernel of a three-isogeny of elliptic curves
+parametrized by the modular curve \(X_0(3)\). The same isogeny governs the whole pencil: it
+determines every intermediate Jacobian up to isogeny, and it locates the
+Fermat and Klein cubics as complex multiplication points of \(X_0(3)\). Two
+consequences follow. The Pfaffian statement gives a second proof of the
+\(A_5\)-unirationality of the smooth members, along the route anticipated in
+\cite[Rem.~5.6]{BDZ2026}. And the pencil acquires an arithmetic coordinate in
+which structures studied in several earlier papers, at the primes \(2\), \(3\)
+and \(11\), sit on one modular curve.
+
+\subsection{Main results}
+
+Let \(\BI\cong\SL_2(\F_5)\) be the binary icosahedral group,
+\(U\) its two-dimensional representation through \(\BI\subset\SL_2(k)\),
+and \(V=\Sym^5U\) its irreducible six-dimensional representation; as
+representations of \(A_5\), \(H\cong\Sym^4U\). We call a
+\(\BI\)-equivariant linear map \(N\colon H\to\wedge^2V^\vee\), taken up to a
+non-zero scalar, a \emph{presentation} of the cubic \(\Pf N(x)\) when that
+Pfaffian is not identically zero. The \emph{chordal} members are the two
+members singular along a rational normal quartic curve, and the
+\emph{five-cusp} members are the two members with five singular points of
+type \(A_2\).
+
+\begin{theoremA}[Theorem~\ref{thm:pfaffian}]
+Let \(k\) be algebraically closed of characteristic \(0\) or \(p\ge 7\).
+The \(\BI\)-equivariant maps \(H\to\wedge^2V^\vee\) form a two-dimensional
+space, and the Pfaffian induces a map of degree three from its projective
+line onto the pencil, given by an explicit cubic rational function. So every
+member has a presentation. The map is branched exactly over the two chordal
+and the two five-cusp members, each simply: those four members have two
+presentations and every other member has three. A smooth member has no
+\(\BI\)-equivariant linear Pfaffian presentation on any other
+six-dimensional representation.
+\end{theoremA}
+
+Put \(z=9/t^2\). The member \(X_t\) carries an elliptic curve \(R_z\) with a
+rational three-isogeny \(\varphi\colon R_z\to E_z\)
+(Section~\ref{sec:modular}; \cite{RuddFamily2026,RuddSelmer2026}), and \(z\) is
+a Hauptmodul for \(X_0(3)\), that is, a coordinate identifying \(X_0(3)\) with
+\(\PP^1\), in which the cusps are the Segre and conference cubics.
+
+\begin{theoremB}[Theorem~\ref{thm:torsor}]
+Let \(X_t\) be a smooth member over a field \(k\) of characteristic \(0\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The fixed subgroup \(J(X_t)^{A_5}\) of the intermediate Jacobian is a
+  finite étale group scheme of order three. Its Galois module is isomorphic
+  to \(\ker\phihat\subset E_z\), the kernel of the dual isogeny.
+\item Through the second Chern classes of the corresponding instanton
+  bundles, the three presentations of \(X_t\) form a torsor under
+  \(J(X_t)^{A_5}\), compatibly with the Galois action.
+\item Over \(\Q(t)\), this torsor is, up to sign, the torsor
+  \(\phihat^{-1}(P_2)\) of preimages of an explicit section \(P_2\) of
+  \(R_z\), and it is non-trivial.
+\end{enumerate}
+\end{theoremB}
+
+The isomorphism in~(i) is an isomorphism of Galois modules; we do not
+construct a map between \(J(X_t)\) and \(E_z\) that realizes it.
+
+\begin{theoremC}[Proposition~\ref{prop:isogeny}, Proposition~\ref{prop:fermat}, Theorem~\ref{thm:klein}]
+For every smooth member over a field \(k\) of characteristic \(0\),
+\(J(X_t)\) is \(k\)-isogenous to \(R_z^5\). The member \(X_t\) is isomorphic to
+the Fermat cubic exactly when \(z=-3\), and to Klein's cubic exactly when
+\(z=5\pm8\sqrt{-11}\).
+\end{theoremC}
+
+Section~\ref{sec:special} also lists every member at which both curves have
+complex multiplication by orders of class number one, and shows that Klein's
+member reduces at the prime above \(11\) to a chordal member.
+
+\subsection{The idea}
+
+Theorem~A is a computation in classical invariant theory, done once in the
+binary model of \(\BI\) and translated to the six-point coordinates. The
+equivariant skew matrices form a pencil, and the Pfaffian map is a rational
+function of degree three with four simple branch points.
+
+Theorem~B explains the number three. By Beauville, the linear Pfaffian
+presentations of a smooth cubic threefold correspond to rank-two instanton
+bundles, and by Iliev--Markushevich, Druel and Beauville the second Chern
+class embeds their moduli space as an open subset of the torsor
+\(J^{(2)}\) of Abel--Jacobi classes of degree two. An equivariant presentation
+is therefore an \(A_5\)-fixed point of a torsor under \(J(X_t)\), and the
+fixed points of an affine action are a torsor under the fixed subgroup.
+Theorem~A counts them, so \(|J(X_t)^{A_5}|=3\). Independently,
+\(J(X_t)^{A_5}\cong H^1(A_5,H_1(J,\Z))\) is constant over the connected smooth
+locus, which shows conceptually that no smooth member is a branch value
+(Proposition~\ref{prop:no-smooth-branch}).
+
+The Galois structure needs no lattice computation, and it is visible in one
+cubic polynomial. Galois acts on the three-element torsor by affine
+permutations of \(\F_3\), and the sign of an affine permutation is its linear
+part. So the character of \(J(X_t)^{A_5}\) is the quadratic character of the
+discriminant of the fibre cubic of Theorem~A, which is
+\(-3(z-5)(z+27)\) up to squares. That is the character of \(\ker\phihat\).
+
+\subsection{Strategy and trust boundary}
+
+The identities behind Theorem~A, the location of the Fermat and Klein
+members, and Theorem~B(iii) are proved by exact computation; Theorem~A and
+the Klein location are also checked independently by a second method
+(Appendix~\ref{sec:verification}). The proof of Theorem~B(i)--(ii) uses
+three imported results on instanton bundles on a smooth cubic threefold over
+\(\C\), listed as~\ref{imp:beauville}--\ref{imp:blowup} in
+Section~\ref{sec:torsor}, and the Galois-equivariant model of the
+intermediate Jacobian of Achter, Casalaina-Martin and Vial \cite{ACMV}. In
+characteristic zero, Theorem~A and Theorem~B(i)--(ii) use nothing from the
+companion papers: Proposition~\ref{prop:no-smooth-branch} shows directly that
+the branch members are singular. Proposition~\ref{prop:isogeny} rests on the
+edge maps of \cite{RuddSelmer2026}.
+
+\subsection{Earlier work}
+
+The pencil, its two chordal members and its five-cusp members are described
+by Pinardin and Zhang \cite{PinardinZhang2025} and in \emph{Chordal and
+Conference Cubics: Golden Frame Determinants of the Icosahedral Pencil}
+\cite{RuddChordal2026}, which identifies \(c\) with the triangle cubic of the
+Paley two-graph. Cheltsov, Tschinkel and Zhang \cite{CTZ2025b} describe it as
+the pencil generated by the Segre and Klein cubics. Tschinkel and Zhang
+\cite[\S4, \S7]{TschinkelZhang2024} prove that Klein's cubic is
+\(\SL_2(\F_{11})\)-equivariantly Pfaffian and that the Segre and six-nodal
+cubics are Pfaffian equivariantly for a Schur cover of \(S_5\). Their
+criterion \cite[Prop.~3.7]{TschinkelZhang2024} is stated for groups, not for
+members of a family. Ballard, Duncan and Zhang \cite[Thm.~5.4]{BDZ2026} prove
+\(A_5\)-unirationality of every smooth member by another route and state the
+Pfaffian property as expected \cite[Rem.~5.6]{BDZ2026}. Restricted to
+\(\BI\), the decomposition \(\wedge^2V^\vee=V_1\oplus V_4\oplus V_5\oplus V_5'\)
+of \cite[\S7]{TschinkelZhang2024} for the Schur cover of \(S_5\) already gives
+the two-dimensionality of the space of equivariant matrices, with the Segre and
+six-nodal presentations as a basis; these are \(N_0\) and \(N_\infty\) below.
+We did not find in print the Pfaffian map, its branch locus, the
+presentations of the other members, or the classification for smooth
+members.
+
+Hartlieb \cite[Prop.~5.7, Rem.~5.8]{Hartlieb2023} proves that the
+intermediate Jacobians of the members are isogenous to \(E^5\) for an elliptic
+curve \(E\) and that their closure in \(\mathcal A_5\) is a special curve; the
+argument is credited there to B.~van~Geemen. The complex multiplication of
+the Fermat and Klein Jacobians is in Roulleau \cite{Roulleau2009} and
+van~Geemen and Yamauchi \cite{vanGeemenYamauchi}. The Hauptmodul \(z\), the curve \(R_z\) and the Fricke
+involution appear in \cite{RuddFamily2026} and in \emph{The Discriminant
+Resolvent of the \(A_5\)-Cubic Pencil} \cite{RuddResolvent2026}. New in
+Theorem~C and Section~\ref{sec:special} are the identification of the curve
+and its twist as functions of the member, the locations of the Fermat and
+Klein members with uniqueness, and the class-number-one table. Theorem~B is
+new.
+
+\section{The pencil}\label{sec:pencil}
+
+\emph{Conventions.} Groups act on \(H\) on the left and on forms by
+substitution; \(\PP(H)\) is the space of lines in \(H\), so a member is the zero
+set of a cubic form on \(H\). Isomorphisms of members are projective linear
+isomorphisms of \(\PP^4\), not required to respect the \(A_5\)-action unless we
+say so. A member over a field \(k\) is a member with \(t\in k\cup\{\infty\}\).
+Section~\ref{sec:pfaffian} works over an algebraically closed field of
+characteristic \(0\) or \(p\ge7\); the remaining sections work in
+characteristic \(0\). For an isogeny \(\psi\colon A\to B\) of elliptic curves
+over \(k\), \(\kappa_\psi\colon B(k)\to H^1(k,\ker\psi)\) is its descent (Kummer)
+map, sending \(P\) to the class of the torsor \(\psi^{-1}(P)\)
+\cite[\S X.4]{SilvermanAEC}; and \(a_p(E)=p+1-\#E(\F_p)\).
+
+\emph{Coordinates.} The Paley conference matrix is
+\(S_{ab}=\bigl(\tfrac{a-b}{5}\bigr)\) for \(a,b\in\F_5\),
+\(S_{a\infty}=S_{\infty a}=1\) and \(S_{\infty\infty}=0\). The triangle sign
+\(S_{ij}S_{jk}S_{ki}\) is constant on each of the two \(\PSL_2(\F_5)\)-orbits
+of three-element subsets, so \(c\) is invariant; an odd element of
+\(\PGL_2(\F_5)\) changes its sign. The pencil carries three coordinates:
+\(t\), used for the Pfaffian map; \(h=3/t\), used in the companion papers;
+and \(z=h^2=9/t^2\), the coordinate on \(X_0(3)\).
+We index members by \(t\) and speak of ``the member with \(z=27\)'' when the
+\(z\)-coordinate is meant. In the coordinates of
+\cite{RuddFamily2026,RuddSelmer2026}, a member is
+\((h-1)\sum x_\omega^3+6g_3=0\) with \(g_3\) the sum over the orbit of the
+triple \(\{\infty,0,1\}\), and \((h-1)\sum x_\omega^3+6g_3=hs+3c\) on \(H\).
+
+The list of singular members is used below only in characteristic \(p\ge7\);
+in characteristic zero Proposition~\ref{prop:no-smooth-branch} recovers what is
+needed of it.
+
+\begin{proposition}[{\cite[Prop.~``Singular members'', \S5]{RuddChordal2026}}]
+\label{prop:singular}
+In characteristic zero the singular members are exactly: the Segre cubic
+\(t=0\) (ten nodes, \(z=\infty\)); the conference cubic \(t=\infty\) (six
+nodes, \(z=0\)); the two chordal cubics \(t=\pm3/\sqrt5\), singular along a
+rational normal quartic curve (\(z=5\)); and the two members
+\(t=\pm1/\sqrt{-3}\), each with five cusps of type \(A_2\) (\(z=-27\)).
+\end{proposition}
+
+The odd elements of \(\PGL_2(\F_5)\) give isomorphisms \(X_t\cong X_{-t}\),
+so the isomorphism class of a member is a function of \(z\); when that function
+is injective is discussed in Proposition~\ref{prop:z-determined}. On \(X_0(3)\) the two
+cusps are the Segre and conference cubics, the elliptic point of order three
+is the five-cusp pair, and the chordal pair is the point \(z=5\), an ordinary
+point of \(X_0(3)\) at which the twist parameter \(d=z-5\) of \eqref{eq:Rz}
+vanishes.
+
+\section{Equivariant Pfaffian presentations}\label{sec:pfaffian}
+
+\subsection{Definitions}
+
+Let \(U'\) be the Galois conjugate of \(U\). The faithful irreducible
+representations of \(\BI\) are \(U\), \(U'\), \(\Sym^3U\cong\Sym^3U'\) and
+\(V=\Sym^5U\cong\Sym^5U'\), of dimensions \(2,2,4,6\); the irreducible
+representations of \(A_5\) are \(1,3,3',4\) and
+\(5\cong\Sym^4U\cong\Sym^4U'\cong H\).
+
+\begin{definition}\label{def:presentation}
+Let \(X\subset\PP(H)\) be an \(A_5\)-invariant cubic. A
+\emph{\(\BI\)-equivariant (linear) Pfaffian presentation} of \(X\) is a pair
+\((V',N)\) consisting of a six-dimensional representation \(V'\) of \(\BI\) and a
+\(\BI\)-equivariant linear map \(N\colon H\to\wedge^2V'^\vee\) such that
+\(\Pf N(x)\) is a non-zero multiple of the equation of \(X\). Two presentations
+are equivalent if they differ by an equivariant isomorphism of the
+representations and a non-zero scalar.
+\end{definition}
+
+If \(X\) is irreducible, the centre of \(\BI\) acts on \(V'\) by a scalar:
+otherwise \(V'=V'_+\oplus V'_-\) by central character, \(N\) is block diagonal,
+and \(\Pf N=\Pf N_+\cdot\Pf N_-\) is zero or reducible. For \(V'=V\), Schur's
+lemma gives \(\Aut_{\BI}(V)=k^\times\), so equivalence classes of
+presentations with \(V'\cong V\) are the points of
+\(\PP\Hom_{\BI}(H,\wedge^2V^\vee)\) whose Pfaffian is a multiple of the
+equation of \(X\); these are the presentations of the introduction.
+
+\subsection{The theorem}
+
+\begin{theorem}\label{thm:pfaffian}
+Let \(k\) be algebraically closed of characteristic \(0\) or \(p\ge7\).
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \(\Hom_{\BI}(H,\wedge^2V^\vee)\) has dimension two, with a basis
+  \(N_0,N_\infty\) of integral matrices such that
+  \begin{equation}\label{eq:pfaffian}
+   \Pf(aN_0+bN_\infty)=-\tfrac{8}{15}\bigl[\,5a(a^2-9b^2)\,s
+   +3\sqrt5\,b(3a^2+5b^2)\,c\,\bigr].
+  \end{equation}
+\item With \(\rho=\sqrt5\,b/a\), the Pfaffian map
+  \(\pi\colon\PP^1_\rho\to\PP^1_t\) is
+  \begin{equation}\label{eq:pfaffian-map}
+   t=\frac{3\rho(\rho^2+3)}{5-9\rho^2},\qquad\text{equivalently}\qquad
+   h=\frac{5-9\rho^2}{\rho(\rho^2+3)} .
+  \end{equation}
+  It has degree three and is onto, and \(\Pf(aN_0+bN_\infty)\ne0\) for every
+  \((a:b)\). Every member of the pencil is equivariantly Pfaffian.
+\item The fibre of \(\pi\) over \(t\) is cut out by
+  \(3\rho^3+9t\rho^2+9\rho-5t\), whose discriminant is
+  \begin{equation}\label{eq:discriminant}
+   972\,(3t^2+1)(5t^2-9)=-3\,(z-5)(z+27)\,\Bigl(\frac{54}{z}\Bigr)^2.
+  \end{equation}
+  The branch values are exactly the chordal pair \(t^2=9/5\) and the
+  five-cusp pair \(t^2=-1/3\), each simple. These four members have two
+  presentations with \(V'=V\); every other member has three.
+\item The monodromy group of \(\pi\) is \(S_3\). Its Galois closure is an
+  unramified cyclic triple cover of the genus-one curve
+  \(y^2=(5t^2-9)(3t^2+1)\), whose \(j\)-invariant is \(71^3/2160\).
+\item If \(X_t\) is smooth, every equivariant presentation of \(X_t\) has
+  \(V'\cong V\). A smooth member therefore has exactly three equivariant
+  presentations up to equivalence.
+\end{enumerate}
+\end{theorem}
+
+The square root \(\sqrt5=\zeta-\zeta^2-\zeta^3+\zeta^4\) is taken for the
+primitive fifth root of unity \(\zeta\) of the binary model below; replacing
+\(\zeta\) by \(\zeta^2\) changes the signs of \(\sqrt5\) and of \(c\) together,
+so \eqref{eq:pfaffian} does not depend on the choice. The map
+\eqref{eq:pfaffian-map} is odd in \((\rho,t)\) and does not involve \(\sqrt5\).
+
+\begin{corollary}\label{cor:unirational}
+Every smooth member of the pencil is \(\BI\)-equivariantly Pfaffian, as
+expected in \cite[Rem.~5.6]{BDZ2026}. Combined with \cite[Thm.~3.3]{BDZ2026},
+this gives a second proof that every smooth member is \(A_5\)-unirational
+\cite[Thm.~5.4]{BDZ2026}.
+\end{corollary}
+
+\begin{table}[ht]
+\centering
+\caption{Presentations of the special members. Each entry of the last column
+is a root of the fibre cubic \(3\rho^3+9t\rho^2+9\rho-5t\). The Fermat and
+Klein members are located in Section~\ref{sec:special}; for Klein's cubic the
+rational root \(\rho=(-2\pm\sqrt{-11})/3\) lies over \(t=(4\pm\sqrt{-11})/9\)
+(same sign).}
+\label{tab:fibres}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Member & \(t\) & Presentations \(\rho\) \\
+\midrule
+Segre cubic & \(0\) & \(0,\ \pm\sqrt{-3}\) \\
+conference cubic & \(\infty\) & \(\infty,\ \pm\sqrt5/3\) \\
+chordal pair & \(\pm3/\sqrt5\) & \(\mp\sqrt5\) (double), \(\pm1/\sqrt5\) \\
+five-cusp pair & \(t^2=-1/3\) & \(t\) (double), \(-5t\) \\
+Fermat cubic & \(t^2=-3\) & roots of a cyclic cubic over \(\Q(\sqrt{-3})\) \\
+Klein's cubic & \(\pm(4\pm\sqrt{-11})/9\) & one rational over \(\Q(\sqrt{-11})\), two conjugate \\
+member \(z=27\) & \(t^2=1/3\) & irreducible cubic over \(\Q(\sqrt3)\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Proof of Theorem~\ref{thm:pfaffian}}
+
+The proof has two parts. Items~(1)--(4) are an explicit computation: a basis
+of equivariant skew matrices is written down in the binary model, its
+Pfaffian is computed there, and the result is translated to the coordinates
+\(s,c\). Item~(5) is a classification of the representations \(V'\). The
+reader may skip the transvectant formulas; the outputs to retain are
+\eqref{eq:pfaffian} and \eqref{eq:pfaffian-map}.
+
+\emph{Dimension.} By Clebsch--Gordan,
+\(\wedge^2\Sym^5U\cong\Sym^8U\oplus\Sym^4U\oplus\Sym^0U\) as
+\(\SL_2\)-modules in characteristic zero. On the classes \(1,2,3,5,5'\) of
+\(A_5\) the character of \(\Sym^8U\) is \((9,1,0,-1,-1)\), the character of
+\(4\oplus5\). So \(H\cong5\) occurs twice in \(\wedge^2V\), and \(V\) is
+self-dual. In characteristic \(p\ge7\) the count is made for the finite group,
+whose order \(120\) is prime to \(p\), so ordinary character theory applies even
+where \(\Sym^8U\) is not \(\SL_2\)-irreducible.
+
+\emph{A basis.} Write a point of \(H\cong\Sym^4U\) as a binary quartic
+\(\xi=\sum_k x_k\binom4k u^{4-k}v^k\), let \(e_i=u^{5-i}v^i\) be the basis of
+\(V\), and let \((p,q)_r\) denote the \(r\)-th transvectant. Klein's form
+\(F_{12}=uv(u^{10}+11u^5v^5-v^{10})\) is \(\BI\)-invariant. The skew forms
+\[
+ Q_1(x)_{ij}=\bigl((e_i,e_j)_3,\xi\bigr)_4,\qquad
+ Q_2(x)_{ij}=\bigl((e_i,e_j)_1\cdot \xi,F_{12}\bigr)_{12}
+\]
+are equivariant: \(Q_1\) is \(\SL_2\)-equivariant and realizes the summand
+\(\Sym^4U\); \(Q_2\) realizes the summand \(\Sym^8U\) through the invariant
+\(F_{12}\in\Sym^{12}U\). They are linearly independent. We normalize them as
+primitive integral matrices with \((Q_1)_{03}=5x_4\) and \((Q_2)_{01}=28x_1\);
+the constants below refer to this normalization. By inspection
+\(Q_2\equiv2Q_1\) modulo \(7\), so \(N_0=(5Q_1+Q_2)/7\) and
+\(N_\infty=(3Q_1-5Q_2)/7\) are integral.
+
+\emph{The Pfaffian in the binary model.} Let \(\Cat\) be the catalecticant
+of \(\xi\), the \(\SL_2\)-invariant cubic, and \(\mathcal K\) the primitive
+multiple of \((\xi^3,F_{12})_{12}\). Then
+\begin{equation}\label{eq:binary-pfaffian}
+ \Pf(\alpha Q_1+\beta Q_2)=80(5\alpha^3-18\alpha\beta^2-45\beta^3)\,\Cat
+ -20\beta(3\alpha-\beta)^2\,\mathcal K .
+\end{equation}
+Two coefficients have a reason: the \(\alpha^3\) coefficient is
+\(\SL_2\)-invariant, hence a multiple of \(\Cat\), and the \(\alpha^2\beta\)
+coefficient is linear in \(F_{12}\), hence a multiple of \(\mathcal K\); the
+other coefficients are computed. The two binary cubics in \((\alpha,\beta)\)
+have no common root.
+
+\emph{Six-point coordinates.} The twelve roots of \(F_{12}\) form six
+antipodal pairs, the roots of \(q_\infty=uv\) and of
+\(q_a=(\zeta^{-a}u^2+uv-\zeta^av^2)/\sqrt5\) for \(a\in\F_5\), and
+\(uv\prod_a(\zeta^{-a}u^2+uv-\zeta^av^2)=F_{12}\). The linear forms
+\(\lambda_\omega(\xi)=(q_\omega^2,\xi)_4\) sum to zero, and any five of them form
+a basis of \(H^\vee\) (the determinant has norm \(2^8\cdot5^{10}\) from
+\(\Q(\zeta_5)\)). The group permutes the six pairs, and with
+\(x_\omega=\lambda_\omega\),
+\[
+ s=\tfrac{30}{7}(\mathcal K-10\Cat),\qquad
+ c=-\tfrac{10\sqrt5}{7}(\mathcal K+18\Cat).
+\]
+The group preserves \(c\) built with this labelling of the pairs by
+\(\Omega\), hence preserves the pattern of triangle signs up to a global sign.
+The stabilizer of that pattern in \(S_6\) is \(\PGL_2(\F_5)\), and the image of
+the perfect group \(\BI\) lies in \(\PSL_2(\F_5)\); so the action on the pairs is
+the \(\PSL_2(\F_5)\)-action on \(\Omega\). In particular \(\Cat\) is a multiple
+of the chordal cubic \(5s+3\sqrt5\,c\). Substituting
+\(\alpha=(5a+3b)/7\), \(\beta=(a-5b)/7\) into \eqref{eq:binary-pfaffian}
+gives \eqref{eq:pfaffian}.
+
+\emph{The map.} By \eqref{eq:pfaffian} the map is
+\(t=3\sqrt5\,b(3a^2+5b^2)/(5a(a^2-9b^2))\), which is \eqref{eq:pfaffian-map}
+in the coordinate \(\rho=\sqrt5 b/a\). Its numerator and denominator in \(\rho\)
+have resultant \(2^{10}\cdot3^2\cdot5\ne0\), so the map has degree three, is
+onto, and the Pfaffian never vanishes identically. Its Wronskian is
+\(-9(3\rho^2+1)(\rho^2-5)\), giving four simple ramification points over the
+four values in item~(3), and \eqref{eq:discriminant} is a direct
+substitution. A double root of a fibre is one presentation, which gives the
+counts. Four simple branch points make the monodromy group transitive and
+generated by transpositions, hence \(S_3\). The Galois closure is the
+composite of \(\PP^1_\rho\) with the quadratic resolvent
+\(y^2=(5t^2-9)(3t^2+1)\) up to a constant factor; over each branch value the
+ramification index two is absorbed by the resolvent, so the closure is an
+unramified cyclic triple cover of that genus-one curve. Its \(j\)-invariant
+is a direct computation.
+
+\emph{Characteristic.} The matrices \(N_0\), \(N_\infty\), the forms
+\(\lambda_\omega\), the cubics \(s\), \(c\) and the generators of \(\BI\) are
+defined over \(\Z[\zeta_5,1/5]\), and \eqref{eq:pfaffian} is a polynomial
+identity with coefficients in \(\Z[\zeta_5,1/30]\), true in characteristic
+zero and therefore in that ring. The resultant and the discriminant are units
+there. So items~(1)--(4) hold over every field of characteristic \(p\ge7\);
+the reductions of \(N_0\) and \(N_\infty\) are linearly independent because
+the Pfaffian of no combination vanishes. In characteristic \(p\) the chordal
+and five-cusp members mean the members with \(t^2=9/5\) and \(t^2=-1/3\);
+they are singular, as reductions of singular members.
+
+\emph{Classification.} Let \(V'\) be six-dimensional with the centre acting by
+\(\pm1\), and suppose \(N\in\Hom_{\BI}(H,\wedge^2V'^\vee)\) has Pfaffian a
+smooth cubic. If the centre acts by \(-1\), \(V'\) is a sum of faithful
+irreducibles of dimensions in \(\{2,2,4,6\}\).
+\begin{itemize}[leftmargin=1.5em]
+\item \(V'=V\): this is items~(1)--(3).
+\item \(V'=\Sym^3U\oplus U\): as an \(A_5\)-module
+  \(\wedge^2V'=\wedge^2\Sym^3U\oplus(\Sym^3U\otimes U)\oplus1
+  =(5\oplus1)\oplus(5\oplus3)\oplus1\), and both copies of \(5\) are the
+  \(\SL_2\)-summands \(\Sym^4U\). So \(N\) is \(\SL_2\)-equivariant and its
+  Pfaffian is an \(\SL_2\)-invariant cubic on \(\Sym^4U\): the catalecticant,
+  a chordal cubic, which is singular. For \(\Sym^3U\oplus U'\) the same
+  argument with \(U'\) in place of \(U\) gives the other chordal cubic.
+\item \(V'\) a sum of three copies of \(U\) or \(U'\): then \(\wedge^2V'\) is
+  a sum of copies of \(1\), \(\Sym^2U=3\), \(\Sym^2U'=3'\) and
+  \(U\otimes U'=4\), and contains no \(5\).
+\end{itemize}
+If the centre acts trivially, \(V'\) is a sum of \(A_5\)-irreducibles.
+If \(V'=5\oplus1\), the only copy of \(5\) in \(\wedge^2V'\) is
+\(5\otimes1\), the matrices have rank at most two, and the Pfaffian vanishes.
+If \(V'\) has a summand \(1\) and no summand \(5\), then \(\wedge^2V'\) contains
+no \(5\), since \(\wedge^24=3\oplus3'\) and \(\wedge^23=3\). Otherwise \(V'\) is
+\(3\oplus3\), \(3'\oplus3'\) or \(3\oplus3'\), and \(5\) occurs once in
+\(\wedge^2V'\), in the off-diagonal block. Then \(N(x)\) has the form
+\(\bigl(\begin{smallmatrix}0&A(x)\\-A(x)^T&0\end{smallmatrix}\bigr)\) and
+\(\Pf N=\pm\det A\) for a \(3\times3\) matrix \(A(x)\) of linear forms. A
+cubic threefold \(\det A=0\) is singular at each point where \(A\) has rank at
+most one. That locus is the intersection of \(\PP^4\) with the
+four-dimensional Segre variety \(\PP^2\times\PP^2\subset\PP^8\) (or a cone
+over such an intersection, if \(x\mapsto A(x)\) is not injective), and it is
+non-empty by the projective dimension theorem. Hence a smooth member admits
+only \(V'=V\), and by item~(3) it has exactly three presentations, because no
+smooth member is a branch value. \qed
+
+\begin{remark}[Singular members]
+For singular members the count of item~(3) refers to \(V'=V\). The
+classification shows which members other representations can present.
+\(\Sym^3U\oplus U\) and \(\Sym^3U\oplus U'\) present the two chordal members.
+For \(3\oplus3\), the block \(A(x)\) is a traceless symmetric matrix, since
+\(5\subset\Sym^23\), and \(\det A\) is the \(\mathrm{SO}_3\)-invariant cubic,
+singular along the rank-one conic embedded as a rational normal quartic: a
+chordal member; \(3'\oplus3'\) gives the other. For \(3\oplus3'\) the outer
+automorphism exchanges the two summands, so the member is fixed by
+\(t\mapsto-t\): it is the Segre or the conference cubic.
+\end{remark}
+
+\begin{remark}[The choice of a chordal member]\label{rem:chordal-sl2}
+At \(\beta=0\), that is \(a=5b\) and \(\rho=1/\sqrt5\), the presentation is
+\(Q_1\), the \(\SL_2(U)\)-equivariant one, and its Pfaffian is the
+catalecticant, the chordal member \(t=3/\sqrt5\). This is the simple point of
+that fibre in Table~\ref{tab:fibres}. The outer automorphism of \(A_5\),
+realized by an odd element of \(\PGL_2(\F_5)\), maps \(V\) to itself, acts by
+\((\rho,t)\mapsto(-\rho,-t)\) and exchanges \(U\) with \(U'\); so the simple
+presentation \(\rho=-1/\sqrt5\) of the other chordal member is the
+\(\SL_2(U')\)-equivariant one. Choosing one chordal member is therefore
+choosing one of the two embeddings \(\BI\subset\SL_2\). In
+\cite{RuddChordal2026} the same choice appears as a residual \(C_2\)-torsor,
+a square root of \(5\) twisted by the sign of the two-graph, and a single
+chordal cubic does not determine the six points: \(U\) alone determines an
+\(\SL_2\), not the icosahedral subgroup inside it. The presentations
+\(\rho=0,\infty\) of the Segre and conference cubics are the two fixed by the
+outer automorphism, which is why they extend to the Schur cover of \(S_5\) as in
+\cite[\S7]{TschinkelZhang2024}.
+\end{remark}
+
+\subsection{Fields of definition}\label{sec:fields}
+
+The set of equivariant presentations of a member carries an action of
+\(\Gal(\kbar/k)\) when the member is defined over \(k\).
+
+\begin{lemma}\label{lem:rational-rho}
+Let \(k\) be a field of characteristic \(0\) and \(t\in k\). The
+\(\Gal(\kbar/k)\)-set of equivariant presentations of \(X_t\) with
+\(V'\cong V\) is the set of roots of \(3\rho^3+9t\rho^2+9\rho-5t\) in
+\(\kbar\).
+\end{lemma}
+
+\begin{proof}
+The six-dimensional faithful irreducible representation of \(\BI\) is unique,
+so \(V^\sigma\cong V\) for every automorphism \(\sigma\) of \(\kbar\), and the
+isomorphism is unique up to a scalar. Conjugation therefore defines a
+descent datum on \(\PP\Hom_{\BI}(H,\wedge^2V^\vee)\) compatible with \(\pi\),
+because \(H\), the \(A_5\)-action and the pencil are defined over \(\Q\). This
+gives a \(\Q\)-form \(C\to\PP^1_t\) of the cover whose fibres are the Galois
+sets of presentations. The formula \eqref{eq:pfaffian-map} has rational
+coefficients, so \(\PP^1_\rho\to\PP^1_t\) is another \(\Q\)-form. Over
+\(\overline\Q\) the two forms are isomorphic, and the isomorphism is unique
+because a cover with monodromy \(S_3\) has no non-trivial automorphisms. A
+unique isomorphism is Galois-invariant, hence defined over \(\Q\).
+\end{proof}
+
+So for \(t\in k\) the presentations form the cubic étale algebra
+\(k[\rho]/(3\rho^3+9t\rho^2+9\rho-5t)\); the matrices themselves need the
+splitting field of \(V\), for instance \(k(\zeta_5)\).
+
+\section{The modular parameter}\label{sec:modular}
+
+\subsection{\texorpdfstring{The curves \(R_z\) and \(E_z\)}{The curves Rz and Ez}}
+
+The curve of \cite{RuddFamily2026,RuddSelmer2026} is
+\begin{equation}\label{eq:Rz}
+ R_z\colon y^2=x^3-27d^2(z+3)(z+27)\,x+54d^3(z+27)(z^2+18z-27),
+ \qquad d=z-5 .
+\end{equation}
+The point with \(x_0=3d(z+27)\) satisfies \(y_0^2=108^2d^3(z+27)\) and
+generates the kernel of a three-isogeny \(\varphi\colon R_z\to E_z\), with
+\(E_z\) given by Vélu's formulas \cite{Velu} as
+\[
+ E_z\colon y^2=x^3-27d^2(z+27)(z+243)\,x+54d^3(z+27)(z^2-486z-19683).
+\]
+As Galois modules over \(k(z)\), or over \(k\) at a given \(z\), \(\ker\varphi\)
+is \(\Z/3\) twisted by the quadratic character of \((z-5)(z+27)\), and
+\(\ker\phihat\cong\Hom(\ker\varphi,\mu_3)\) is \(\Z/3\) twisted by the
+character of \(-3(z-5)(z+27)\). The discriminants of \(R_z\) and \(E_z\) are
+proportional to \(z(z-5)^6(z+27)^2\) and to \(z^3(z-5)^6(z+27)^2\), so both
+curves are smooth exactly over the smooth members.
+
+\begin{proposition}[{\cite{RuddFamily2026,RuddResolvent2026}}]
+\label{prop:hauptmodul}
+\(j(R_z)=(z+27)(z+3)^3/z\) and \(j(E_z)=(z+27)(z+243)^3/z^3\). With
+\(z=(\eta(\tau)/\eta(3\tau))^{12}\) these are \(j(3\tau)\) and \(j(\tau)\),
+so \(z\mapsto(R_z\to E_z)\) identifies \(\PP^1_z\) with \(X_0(3)\). The Fricke
+involution is \(z\mapsto729/z\); it exchanges the cusp \(z=\infty\) (the Segre
+cubic) with the cusp \(z=0\) (the conference cubic), and fixes
+\(z=\pm27\).
+\end{proposition}
+
+The signed line \(\PP^1_t\) is the double cover \(z=9/t^2\) branched at the two
+cusps, and the Fricke involution is \(t\mapsto1/(3t)\). It does not lift to
+\(\PP^1_\rho\): the branch set \(t^2\in\{9/5,-1/3\}\) is not stable under it.
+This is consistent with Theorem~\ref{thm:torsor}, where the presentation torsor
+is attached to \(\ker\phihat\) and not to \(\ker\varphi\).
+
+\subsection{The intermediate Jacobian}
+
+\begin{proposition}\label{prop:isogeny}
+For every smooth member \(X_t\) over a field \(k\) of characteristic \(0\),
+\(J(X_t)\) is \(k\)-isogenous to \(R_z^5\), and so to \(E_z^5\).
+\end{proposition}
+
+\begin{proof}
+In \cite{RuddSelmer2026} the member is parametrized by \(s=h\). Its edge
+maps \cite[Prop.~``Edge maps'', \S2]{RuddSelmer2026} give a \(k\)-isogeny from
+the Albanese variety of the Fano surface of lines, which is \(J(X_t)\)
+\cite{ClemensGriffiths}, to \(R_z^5\), whenever \(X_t\) is smooth, an
+auxiliary genus-two curve \(D\) and \(R_z\) are nonsingular, and an auxiliary
+function \(f_{45}\) is non-constant; non-constancy holds for every such member
+\cite[Lem.~``Calibration'', \S3]{RuddSelmer2026}. This gives the isogeny over
+the generic member. Over the smooth locus of the pencil the relative
+intermediate Jacobian and \(R_z^5\) are abelian schemes, and a homomorphism of
+abelian schemes over a normal base extends from the generic fibre
+\cite[Prop.~I.2.7]{FaltingsChai} with constant degree; this crosses the members
+at which \(D\) degenerates.
+\end{proof}
+
+Point counts agree: for every prime \(7\le p\le23\) and every member over
+\(\F_p\) with \(z\notin\{0,5,-27\}\),
+\(\#X_t(\F_p)=1+p+p^2+p^3-5p\,a_p(R_z)\), while the same formula with the
+untwisted curve (equation~\eqref{eq:Rz} with \(d=1\)) fails at each of these
+primes (Appendix~\ref{sec:verification}).
+
+\subsection{The equivariant Siegel locus}
+
+The next proposition explains why one elliptic curve governs every member.
+The conclusions of~(2) for the pencil are Hartlieb's
+\cite[Prop.~5.7, Rem.~5.8]{Hartlieb2023}; the proof given here is a direct
+one.
+
+\begin{proposition}\label{prop:equivariant-siegel}
+Let \(L\) be a free \(\Z\)-module of rank \(10\) with a faithful action of
+\(A_5\) and an \(A_5\)-invariant unimodular alternating form, such that
+\(L_\Q\cong H_\Q\otimes M\) for the sum-zero representation \(H_\Q\) and a
+two-dimensional \(\Q\)-vector space \(M\) with trivial action. Call such an
+\(L\) a lattice of \emph{pencil type}.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item The centralizer of \(A_5\) in \(\Sp(L_\Q)\) is \(\SL(M)\cong\SL_2\),
+  and the \(A_5\)-fixed locus in the Siegel space of \(L\) is a copy of the
+  upper half-plane, homogeneous under \(\SL(M_\R)\).
+\item Every principally polarized abelian variety with \(A_5\)-action whose
+  first homology is of pencil type is isogenous to \(E^5\) for an elliptic
+  curve \(E\), and the locus of such varieties in \(\mathcal A_5\) is a finite
+  union of modular curves \(\Gamma\backslash\mathfrak H\), with
+  \(\Gamma\subset\SL_2(\Q)\) commensurable with \(\SL_2(\Z)\).
+\item \(H_1(J(X_t),\Z)\) is of pencil type for every smooth member, and the
+  intermediate Jacobians fill a dense open subset of one component.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) \(H_\Q\) is absolutely irreducible and carries an \(A_5\)-invariant
+positive definite symmetric form \(b\), unique up to a scalar. By Schur's
+lemma \(\End_{A_5}(L_\Q)=\End(M)\), and the invariant alternating forms on
+\(H_\Q\otimes M\) are the forms \(b\otimes\theta\) with
+\(\theta\in\wedge^2M^\vee\), because \(\wedge^2H_\Q\) contains no invariant.
+So the polarization is \(b\otimes\theta\), and its stabilizer in \(\GL(M)\)
+is \(\Sp(M,\theta)=\SL(M)\). A point of the Siegel space is a complex structure
+\(I\) on \(L_\R\) with \(I\in\Sp(L_\R)\) and \((b\otimes\theta)(v,Iv)>0\) for
+\(v\ne0\). It is \(A_5\)-fixed exactly when \(I\) commutes with \(A_5\), that is,
+\(I=1\otimes\iota\) with \(\iota\in\GL(M_\R)\) and \(\iota^2=-1\). Since \(b\) is
+positive definite, the positivity condition is \(\theta(m,\iota m)>0\) for
+\(m\ne0\), and these \(\iota\) form the upper half-plane
+\(\SL(M_\R)/\mathrm{SO}_2\).
+
+(2) With \(I=1\otimes\iota\), the complex torus is isogenous to
+\(\Lambda_0\otimes E\) for any \(A_5\)-stable lattice
+\(\Lambda_0\otimes M_\Z\subset L\) of finite index, where \(E=M_\R/M_\Z\) with
+complex structure \(\iota\); and \(\Lambda_0\otimes E\) is isogenous to
+\(E^5\). The
+arithmetic group \(\Gamma\) is the stabilizer of \(L\) in \(\SL(M)\), and by
+the Jordan--Zassenhaus theorem there are finitely many \(A_5\)-isomorphism
+classes of such \(L\).
+
+(3) By Griffiths' residue description \cite{Griffiths1969},
+\(H^{2,1}(X_t)\) is the degree-one part of the Jacobian ring, that is, the
+space of linear forms on \(H\). So \(H^{2,1}(X_t)\cong H\) and
+\(H^{1,2}(X_t)\cong\overline{H^{2,1}(X_t)}\cong H\) as \(A_5\)-modules; \(A_5\)
+is perfect and has no non-trivial character to twist by. Hence
+\(H^3(X_t,\Q)\cong H_\Q\otimes\Q^2\). The period map of the pencil is
+non-constant, because \(J(X_t)\sim R_z^5\) by Proposition~\ref{prop:isogeny}
+and \(j(R_z)\) is non-constant, so its image is a dense open subset of a
+one-dimensional component.
+\end{proof}
+
+The parameter \(z\) records the three-isogeny \(R_z\to E_z\), a point of
+\(X_0(3)\). We do not determine the arithmetic group \(\Gamma\) of the
+component. The extent to which the member determines \(z\), and so by the
+Torelli theorem \cite{ClemensGriffiths} the extent to which the period map is
+injective, is the following.
+
+\begin{proposition}\label{prop:z-determined}
+Let \(X_t\) and \(X_{t'}\) be smooth members over \(\C\) with
+\(X_t\cong X_{t'}\). If the subgroups of \(\Aut(X_{t'})\) isomorphic to \(A_5\)
+and acting irreducibly on \(\C^5\) form a single conjugacy class, then
+\(z=z'\). Klein's cubic has two such classes, and it is the member at the two
+values \(z=5\pm8\sqrt{-11}\) (Theorem~\ref{thm:klein}).
+\end{proposition}
+
+\begin{proof}
+Automorphisms and isomorphisms of smooth cubic threefolds are induced by
+\(\PGL_5\) \cite{MatsumuraMonsky}. Let \(g\in\PGL_5\) induce the isomorphism.
+Then \(gA_5g^{-1}\) is an irreducible \(A_5\) in \(\Aut(X_{t'})\), so by the
+hypothesis \(gA_5g^{-1}=aA_5a^{-1}\) with \(a\in\Aut(X_{t'})\); replacing \(g\)
+by \(a^{-1}g\), \(g\) normalizes \(A_5\). The normalizer of the irreducible
+\(A_5\) in \(\PGL_5\) maps to \(\Aut(A_5)=S_5\) with trivial kernel, by Schur's
+lemma, and it contains the odd elements of \(\PGL_2(\F_5)\), which realize the
+outer automorphism; so it is \(\PGL_2(\F_5)\). Its elements map \(X_t\) to
+\(X_{\pm t}\), so \(t'=\pm t\) and \(z'=z\).
+\end{proof}
+
+\begin{corollary}\label{cor:cm-dense}
+Every point of \(X_0(3)\) at which \(R_z\) has complex multiplication, other
+than \(z=-27\), is a smooth member \(X_t\) with \(J(X_t)\) isogenous to \(E^5\)
+for a CM elliptic curve \(E\). In particular infinitely many explicit cubic
+threefolds over \(\overline\Q\) have intermediate Jacobians of CM type.
+\end{corollary}
+
+The cusps are not CM points, and neither is \(z=5\): the point \(z=5\) of
+\(X_0(3)\) has \(j\)-invariant \(2^{14}/5\), which is not integral (only the
+model~\eqref{eq:Rz} degenerates there). The density of members with
+Jacobians of maximal Picard number is noted in \cite[Rem.~5.8]{Hartlieb2023};
+the parameter \(z\) makes them explicit.
+
+\section{The presentation torsor}\label{sec:torsor}
+
+\subsection{Fixed points of the Abel--Jacobi torsor}
+
+Let \(X\) be a smooth cubic threefold over \(\C\), \(J=J(X)\), and \(J^{(2)}\)
+the torsor under \(J\) of Abel--Jacobi classes of one-cycles of degree two,
+that is, of one-cycles of degree two modulo algebraic one-cycles of degree
+zero that are Abel--Jacobi equivalent to zero. Let \(\mathcal M_0\) be the
+moduli space of stable locally free sheaves of rank two with \(c_1=0\),
+\(c_2=2\) (instanton bundles), and \(\overline{\mathcal M}\) its closure in the
+moduli of semistable sheaves. We use three results.
+
+\begin{enumerate}[label=(I\arabic*)]
+\item \label{imp:beauville} Linear Pfaffian presentations of \(X\), up to
+  equivalence, correspond bijectively to the bundles in \(\mathcal M_0\): to a
+  presentation one attaches the cokernel of the skew matrix, suitably
+  twisted, and the minimal resolution of the bundle recovers the presentation
+  \cite[Thm.~B, Props.~8.2, 8.5]{BeauvilleDet},
+  \cite[Prop.~1.1, Cor.~1.3]{BeauvilleVB}.
+\item \label{imp:open} The second Chern class
+  \(c_2\colon\mathcal M_0\to J^{(2)}\) is an open immersion
+  \cite[Thm.~3.2, Cor.~5.1]{IlievMarkushevich}, \cite[Cor.~2.6]{Druel},
+  \cite[Prop.~5.2]{BeauvilleVB}, with image the complement of the divisor
+  \(F+F\) of sums of two lines \cite[Cor.~6.4]{BeauvilleVB}.
+\item \label{imp:blowup} \(c_2\colon\overline{\mathcal M}\to J^{(2)}\) is the
+  blow-up of \(J^{(2)}\) along a surface \(\Sigma\cong F(X)\), the Fano surface
+  of lines, contained in \(F+F\); the classes \(I_\ell\oplus I_{\ell'}\) of pairs of lines map onto
+  \(F+F\) \cite[Thm.~4.8]{Druel}, \cite[\S6, Thm.~6.3]{BeauvilleVB}.
+\end{enumerate}
+
+The constructions in~\ref{imp:beauville}--\ref{imp:blowup} commute with
+automorphisms of \(X\) by functoriality; the sources do not state this.
+
+\begin{lemma}\label{lem:fixed-instantons}
+Let \(X=X_t\) be a smooth member over \(\C\). Every \(A_5\)-fixed point of
+\(J^{(2)}\) is \(c_2\) of an \(A_5\)-invariant instanton bundle, and the
+\(A_5\)-invariant instanton bundles are exactly the bundles of the
+presentations of \(X_t\) with \(V'=V\); distinct presentations give
+non-isomorphic bundles.
+\end{lemma}
+
+\begin{proof}
+Let \(y\in J^{(2)}\) be fixed. If \(y\in\Sigma\), it corresponds to an \(A_5\)-invariant line of \(X\), that is, a two-dimensional invariant
+subspace of the irreducible representation \(H\); there is none. If
+\(y\in(F+F)\setminus\Sigma\), its unique preimage in \(\overline{\mathcal M}\) is
+a fixed class \(I_\ell\oplus I_{\ell'}\), so the pair \(\{\ell,\ell'\}\) is
+\(A_5\)-stable; since \(A_5\) has no subgroup of index two each line is
+invariant, which is again impossible. So \(y=c_2(\mathcal E)\) for a bundle
+\(\mathcal E\in\mathcal M_0\) whose class is \(A_5\)-fixed by~\ref{imp:open}.
+
+A stable bundle is simple, so the isomorphisms \(g^*\mathcal E\cong\mathcal E\)
+define a projective action, whose obstruction to linearization lies in
+\(H^2(A_5,\C^\times)=\Z/2\); it lifts to a linearization for \(\BI\), unique
+because \(\BI\) is perfect. The centre acts on \(\mathcal E\) by automorphisms,
+hence by a scalar; the line \(\wedge^2\mathcal E\cong\mathcal O_X\) carries
+the trivial action because \(\BI\) is perfect, and \(\mathcal O(1)\) is
+linearized because \(H\) is a linear representation. The minimal resolution
+of \(\mathcal E\) is then equivariant, and~\ref{imp:beauville} turns it into
+an equivariant presentation; by Theorem~\ref{thm:pfaffian}(5) its
+representation is \(V\). Conversely an equivariant presentation gives an
+invariant bundle. An isomorphism between the bundles of two presentations
+lifts to an isomorphism of minimal resolutions, which is equivariant by the
+uniqueness of the linearization, hence scalar on the irreducible \(V\); so
+distinct presentations give non-isomorphic bundles.
+\end{proof}
+
+\begin{proposition}\label{prop:no-smooth-branch}
+In characteristic zero, the number of presentations of a smooth member equals
+\(|J(X_t)^{A_5}|=|H^1(A_5,H_1(J(X_t),\Z))|\), which is constant over the smooth
+locus. Hence no smooth member is a branch value of \(\pi\), and the four branch
+members of Theorem~\ref{thm:pfaffian} are singular.
+\end{proposition}
+
+\begin{proof}
+Write \(J=V_J/L\) with \(L=H_1(J,\Z)\) and \(V_J=L\otimes\R\). Since
+\(V_J^{A_5}=0\) (proof of Proposition~\ref{prop:equivariant-siegel}) and
+\(H^1(A_5,V_J)=0\), the long exact sequence of group cohomology gives
+\(J^{A_5}\cong H^1(A_5,L)\). Over the connected smooth locus of the pencil,
+\(L\) is a local system of \(A_5\)-lattices, so \(|H^1(A_5,L)|\) is
+constant. The fixed set of \(A_5\) on \(J^{(2)}\) is
+empty or a torsor under \(J^{A_5}\). By Lemma~\ref{lem:fixed-instantons} and
+\ref{imp:open} it is in bijection with the set of presentations, which is the
+reduced fibre of \(\pi\) and is non-empty because \(\pi\) is onto. So the
+reduced fibre of \(\pi\) has constant cardinality over the smooth locus, equal
+to its generic value three. A branch value has a smaller reduced fibre, so it is
+a singular member.
+\end{proof}
+
+\subsection{The sections}
+
+The curve \(R_z\) has the two sections over \(\Q(h)\)
+\begin{align*}
+ P_1&=\bigl(3(h^2-5)(h^2-12h-9),\;-108\,h\,(h^2-5)^2\bigr),\\
+ P_2&=\Bigl(\frac{3(h-3)(h^2-5)(h^3+h^2+19h+3)}{(h-1)^2},\;
+     -\frac{864\,h\,(h^2-5)^2}{(h-1)^3}\Bigr),
+\end{align*}
+whose origin is explained in Remark~\ref{rem:p2-origin}.
+
+\subsection{The torsor theorem}
+
+\needspace{12\baselineskip}
+\begin{theorem}\label{thm:torsor}
+Let \(X_t\) be a smooth member over a field \(k\) of characteristic \(0\),
+\(h=3/t\) and \(z=h^2\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(J(X_t)^{A_5}\) is a finite étale group scheme of order three over
+  \(k\), isomorphic as a Galois module to \(\ker\phihat\).
+\item The second Chern class maps the three presentations of \(X_t\)
+  bijectively onto \(J^{(2)}(X_t)^{A_5}\), and \(J(X_t)^{A_5}\) acts simply
+  transitively on them, compatibly with the Galois action. As a \(k\)-torsor,
+  \(\Pres(X_t)\) has étale algebra \(k[\rho]/(3h\rho^3+27\rho^2+9h\rho-15)\).
+\item Over \(k=\Q(h)\), the class of \(\Pres(X_t)\) in
+  \(H^1(\Q(h),\ker\phihat)\) is \(\pm\kappa_{\phihat}(P_2)\), and it is
+  non-zero; \(\kappa_{\phihat}(P_1)\ne\pm\kappa_{\phihat}(P_2)\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Models over \(k\).} The member and the \(A_5\)-action are defined over
+\(\Q(t)\subset k\), and it suffices to work over a finitely generated subfield
+\(k_0\subset k\) containing \(t\), embedded in \(\C\), and to base-change. By
+\cite{ACMV}, the image of the Abel--Jacobi map on algebraically trivial
+one-cycles has a model over \(k_0\) for which that map is
+\(\Gal(\overline{k_0}/k_0)\)-equivariant. For a cubic threefold this image is
+all of \(J\), which is \(\mathrm{Alb}\,F(X_t)\) \cite{ClemensGriffiths}. The
+Abel--Jacobi map on differences of lines is then Galois-equivariant, so the
+induced isomorphism from the Albanese variety of the Fano surface, used in
+Proposition~\ref{prop:isogeny}, to this model is defined over \(k_0\). Since \(A_5\) acts on \(X_t\) over \(k_0\) and the Abel--Jacobi map
+is surjective and equivariant, \(A_5\) acts on this model over \(k_0\), so
+\(J^{A_5}\) is a \(k_0\)-group scheme. Homologically trivial one-cycles on
+\(X_t\) are algebraically trivial \cite[Thm.~1]{BlochSrinivas}, and the
+difference \(c_2(\mathcal E)-c_2(\mathcal E')\) of two instanton bundles is
+homologically trivial. We define \(\Pres(X_t)\) as the Galois set of
+presentations; no \(k\)-structure on \(J^{(2)}\) is needed, because only
+differences are transported, and the Galois action on presentations is
+compatible with the action of \(J(\overline{k_0})\) on differences.
+
+\emph{Order three.} By Lemma~\ref{lem:fixed-instantons}, \ref{imp:open} and
+Theorem~\ref{thm:pfaffian}(5), the three presentations map injectively onto
+the \(A_5\)-fixed set of \(J^{(2)}\), which is therefore non-empty with three
+elements. A non-empty fixed set of an affine action is a torsor under the fixed
+subgroup of the linear part, which is finite by the proof of
+Proposition~\ref{prop:no-smooth-branch}. So \(|J^{A_5}(\kbar)|=3\), and by the
+previous paragraph the three presentations form a \(k\)-torsor under
+\(J^{A_5}\).
+
+\emph{Galois structure.} A finite étale group scheme of order three over \(k\)
+is \(\Z/3\) twisted by a character \(\chi\colon\Gal(\kbar/k)\to\{\pm1\}\).
+The Galois group acts on the three-element torsor by affine permutations
+\(x\mapsto\chi(\sigma)x+b_\sigma\) of \(\F_3\). A translation is a three-cycle and
+\(x\mapsto-x+b\) is a transposition, so the sign of the permutation is
+\(\chi(\sigma)\). The sign character of the Galois action on the roots of a
+separable cubic is the quadratic character of its discriminant. By
+Lemma~\ref{lem:rational-rho} and \eqref{eq:discriminant}, \(\chi\) is the
+character of \(-3(z-5)(z+27)\), which is the character of \(\ker\phihat\).
+Hence \(J^{A_5}\cong\ker\phihat\). In terms of \(h=3/t\) the fibre cubic is
+\(3h\rho^3+27\rho^2+9h\rho-15\).
+
+\emph{The class over \(\Q(h)\).} Let \(\Delta(Y)\in\Q(h)[Y]\) be the
+polynomial whose roots are the \(x\)-coordinates on \(E_z\) of the three points
+of \(\phihat^{-1}(P_2)=\varphi([3]^{-1}P_2)\). It is cubic in \(Y\), of degree
+\(14\) in \(h\), and irreducible over \(\Q(h)\), so these three points have distinct
+\(x\)-coordinates and the étale algebra of the torsor \(\phihat^{-1}(P_2)\) is
+\(\Q(h)[Y]/(\Delta)\). After the substitution \(h=(5-9\rho^2)/(\rho(\rho^2+3))\),
+\(\Delta\) acquires a linear factor \(Y-\Xi(\rho)\) over \(\Q(\rho)\), where
+\(\Xi(\rho)\) is a rational function of degree \(14\) in \(\rho\) with denominator
+\(\rho^4(\rho^{10}+2\rho^9+13\rho^8+24\rho^7+66\rho^6+108\rho^5+162\rho^4
++216\rho^3+189\rho^2+162\rho+81)\); its numerator is recorded in the
+certificate. So the cubic extension \(\Q(\rho)/\Q(h)\) contains a root of
+\(\Delta\), and the two cubic étale algebras coincide. Two torsors under a group
+of order three with isomorphic étale algebras have classes that agree up to
+the automorphism \(-1\) of the group. The class is non-zero because the fibre
+cubic is irreducible over \(\Q(h)\). Finally, at \(h=3\) and \(h=7\) the
+presentation field is the field of \(\phihat^{-1}(P_2(h))\) and not that of
+\(\phihat^{-1}(P_1(h))\); since specialization respects the descent map,
+\(\kappa_{\phihat}(P_1)\ne\pm\kappa_{\phihat}(P_2)\).
+\end{proof}
+
+\begin{corollary}\label{cor:specialization}
+For rational \(h_0\ne0\), the étale algebra
+\(\Q[\rho]/(3h_0\rho^3+27\rho^2+9h_0\rho-15)\) is isomorphic to the algebra of
+the points of \(\phihat^{-1}(P_2(h_0))\) on \(E_{h_0^2}\); that is, the two
+torsors are isomorphic after possibly composing with \(-1\) on the group. If
+the algebra is a field, then \(P_2(h_0)\notin\phihat(E_{h_0^2}(\Q))\), and in
+particular \(R_{h_0^2}(\Q)/\phihat(E_{h_0^2}(\Q))\ne0\).
+\end{corollary}
+
+\begin{proof}
+Over the open set of the \(h\)-line where the member and both curves are
+smooth, which contains every rational \(h_0\ne0\), both torsors are finite
+étale; there \(P_2\) extends to a section of the elliptic scheme, equal to the
+origin at \(h=1\). A finite étale cover of a normal base is the
+normalization of the base in its generic fibre, so the isomorphism of
+Theorem~\ref{thm:torsor}(iii) extends over that open set and specializes. At
+\(h_0=1\) both torsors are trivial: \(P_2\) specializes to the origin, and the
+fibre cubic \(3\rho^3+27\rho^2+9\rho-15\) has the root \(\rho=-1\).
+\end{proof}
+
+\begin{remark}[The sections \(P_1\) and \(P_2\)]\label{rem:p2-origin}
+The lines of \(X_t\) meeting a fixed line \(\ell_0\) of \(X_t\) are
+parametrized, on one component, by the genus-two curve
+\(D_h\colon y^2=f_h(x^2)\) of \cite{RuddFamily2026}, whose quotient
+\(r^2=f_h(v)\), \(v=x^2\), maps onto \(R_z\) by an explicit change of
+coordinates. The curve \(D_h\) has the eight \(\Q(h)\)-points with
+\(x=\pm(h+1)/2\) and \(x=\pm2/(h-1)\); their images in \(R_z\) are \(\pm P_1\)
+and \(\pm P_2\). Among these images, Theorem~\ref{thm:torsor}(iii) singles out \(\pm P_2\).
+We do not know a geometric correspondence between presentations and lines
+that explains this; the statement is an equality of torsor classes.
+\end{remark}
+
+\begin{proposition}[Golden selection]\label{prop:golden}
+By \emph{Integral Divisor Products on the Nonstandard \(A_5\)-Invariant Cubic
+Pencil} \cite[Lem.~``Relative six-axis'', Prop.~``Principal gluing
+packet'']{RuddSixAxis2026}, \(H_1(J(X_t),\Z)\) is an \(A_5\)-stable unimodular
+overlattice \(L\supset H_1(E,\Z)\otimes\Z^\Omega/\Z\mathbf 1\) for an elliptic
+curve \(E\); the gluing kernel \(L/(H_1(E,\Z)\otimes\Z^\Omega/\Z\mathbf 1)\) has a
+two-primary part, which is one of the five points of \(\PP^1(\F_4)\), and a
+three-primary part, a line in \(E[3]\). Three of the five points are
+\(\F_2\)-rational; the other two, conjugate over \(\F_2\), are called exotic in
+that paper and golden here. For every choice of the three-primary part,
+\(J^{A_5}=\{x:(g-1)x\in L\ \text{for all }g\in A_5\}/L\) is \(\Z/3\) for the two
+golden points and \(\Z/6\) for the three rational ones. Hence
+Theorem~\ref{thm:torsor}(i) confirms, by Pfaffian geometry, that the two-primary
+gluing of every smooth member is golden, as \cite{RuddSixAxis2026} proves by
+other means.
+\end{proposition}
+
+\begin{proof}
+For each of the twenty choices of gluing kernel, an exact Smith normal form
+computation verifies that the overlattice is unimodular and \(A_5\)-stable and
+computes \(J^{A_5}\). Then \(|J^{A_5}|=3\) selects the golden points.
+\end{proof}
+
+\section{Special members}\label{sec:special}
+
+\subsection{\texorpdfstring{Complex multiplication points of \(X_0(3)\)}{Complex multiplication points of X0(3)}}
+
+\begin{proposition}\label{prop:cm-table}
+The points of \(X_0(3)\) at which \(R_z\) and \(E_z\) both have complex
+multiplication by orders of class number one are exactly the values of \(z\)
+in Table~\ref{tab:cm}.
+\end{proposition}
+
+\begin{proof}
+At such a point the two orders are related by a cyclic three-isogeny, so their
+conductors differ by a factor \(1\) or \(3\), and if they are equal the order
+contains an element of norm three. Among the thirteen class-number-one
+discriminants this leaves the pairs \(-3/{-3}\), \(-12/{-12}\), \(-3/{-27}\),
+\(-27/{-3}\), \(-11/{-11}\) and \(-8/{-8}\). For each, solving \(j(R_z)=j_{D_1}\) and
+\(j(E_z)=j_{D_2}\) by a resultant over \(\Q\) gives the listed values; for
+\(-11\) and \(-8\) there are two, one for each ideal of norm three.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{The members at which both curves of the three-isogeny
+\(R_z\to E_z\) have complex multiplication by orders of class number one: the
+discriminants of the two orders, \(t^2=9/z\), and the member. The last pair
+satisfies \(81w^2+46w+9=0\) with \(w=t^2\).}
+\label{tab:cm}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\(z\) & \(D(R_z)/D(E_z)\) & \(t^2\) & member \\
+\midrule
+\(-27\) & \(-3/{-3}\) & \(-1/3\) & five-cusp pair (singular); Fricke-fixed \\
+\(27\) & \(-12/{-12}\) & \(1/3\) & smooth; Fricke-fixed \\
+\(-3\) & \(-3/{-27}\) & \(-3\) & Fermat cubic \\
+\(-243\) & \(-27/{-3}\) & \(-1/27\) & smooth; Fricke image of Fermat \\
+\(5\pm8\sqrt{-11}\) & \(-11/{-11}\) & \((5\mp8\sqrt{-11})/81\) & Klein's cubic \\
+\(-23\pm10\sqrt{-2}\) & \(-8/{-8}\) & see caption & smooth pair \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the two conjugate pairs \(z=5\pm8\sqrt{-11}\) and \(z=-23\pm10\sqrt{-2}\),
+the Fricke image \(729/z\) is the complex conjugate of \(z\). By Proposition~\ref{prop:isogeny} each smooth member in the table has
+\(J(X_t)\) isogenous to the fifth power of a CM elliptic curve.
+
+\subsection{The Fermat cubic}
+
+\begin{proposition}\label{prop:fermat}
+The member \(X_t\) is isomorphic to the Fermat cubic if and only if \(z=-3\),
+that is, \(t^2=-3\).
+\end{proposition}
+
+\begin{proof}
+Let \(A_4<A_5\) and let \(\ell\in H^\vee\) be an eigenform of \(A_4\) with
+eigenvalue a primitive cube root of unity; it exists and is unique up to scale,
+since \(H|_{A_4}\cong\chi\oplus\bar\chi\oplus3\) for a character \(\chi\) of
+order three. Its five
+\(A_5\)-translates \(\ell_1,\dots,\ell_5\) are linearly independent on \(H\),
+and the invariant cubic \(\sum_i\ell_i^3\) is the member \(h=-\sqrt{-3}\), so
+\(z=-3\).
+
+Conversely, let \(X_t\) be isomorphic to the Fermat cubic. Its automorphism
+group is \(T\rtimes S_5\) with \(T=\mu_3^5/\mu_3\), and the image of the
+pencil's \(A_5\) is a subgroup \(G\cong A_5\) acting irreducibly on \(\C^5\).
+Since \(G\cap T\) is trivial, \(G\) maps isomorphically onto \(A_5<S_5\) and is
+a complement of \(T\) in \(T\rtimes A_5\). Complements up to \(T\)-conjugacy are
+classified by \(H^1(A_5,T)\). From \(0\to\F_3\to\F_3^5\to T\to0\), Shapiro's
+lemma and the vanishing of \(H^1\) and \(H^2\) of \(A_5\) with coefficients
+\(\F_3\), \(H^1(A_5,T)\cong H^1(A_5,\F_3^5)=H^1(A_4,\F_3)=\F_3\). The class \(0\) is the permutation representation
+\(4\oplus1\), which is reducible. The classes \(\pm1\) give the monomial
+representation \(\mathrm{Ind}_{A_4}^{A_5}\chi\cong H\) and its conjugate,
+exchanged by complex conjugation, which preserves the Fermat cubic. A
+complement determines a member: by Schur's lemma the intertwiner between
+\(H\) and \(\C^5\) is unique up to scale, and the identification of \(G\) with
+\(A_5\) is unique up to the outer automorphism, which replaces \(t\) by \(-t\)
+and does not change \(z\). One complement gives the member \(z=-3\) found
+above, so the other gives \(\bar z=-3\) as well.
+\end{proof}
+
+\subsection{Klein's cubic}
+
+\begin{theorem}\label{thm:klein}
+Klein's cubic \(\sum_{i\in\Z/5}x_i^2x_{i+1}=0\) is isomorphic to the member
+\(X_t\) exactly when \(z=5\pm8\sqrt{-11}\), that is, when
+\(t\in\{\pm(4-\sqrt{-11})/9,\ \pm(4+\sqrt{-11})/9\}\); the corresponding
+members are \(9s\pm(4\pm\sqrt{-11})\,c\).
+\end{theorem}
+
+\begin{proof}
+Realize \(\PSL_2(\F_{11})\) on the odd functions on \(\F_{11}\) by the Weil
+representation: \(u=\bigl(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\bigr)\)
+acts by \(T_u=\mathrm{diag}(\zeta_{11}^{5x^2})\) on the basis
+\(e_x=\delta_x-\delta_{-x}\), \(x=1,\dots,5\), the Weyl element \(w\) by
+\(T_w=(\zeta_{11}^{xy}-\zeta_{11}^{-xy})_{y,x}\), and \(l=wuw^{-1}\) by
+\(T_l=T_wT_uT_w^{-1}\). The relation \((T_uT_w)^3=\) scalar holds, so these
+matrices define a projective representation of \(\PSL_2(\F_{11})\). Among cubics
+semi-invariant under \(T_u\) and \(T_l\) there is exactly one up to scale; its
+monomials are \(x_a^2x_{\sigma(a)}\) for a five-cycle \(\sigma\), and a diagonal
+rescaling turns it into Klein's form. The elements \(g=ulu\) and
+\(g'=u^2l^6\) have orders two and three and \(gg'\) has order five, so they
+generate a subgroup \(A_5\). Normalizing the matrices by the character of \(H\)
+(trace \(1\) on involutions, \(-1\) on elements of order three), this \(A_5\)
+acts on \(\C^5\) as \(H\): the space of intertwiners with the permutation model
+is one-dimensional and spanned by an invertible matrix \(P\). Pulling Klein's
+cubic back by \(P\) gives a member of the pencil, and the exact computation over
+\(\Q(\zeta_{11})\) gives \((z-5)^2=-704\), so \(z=5+8\sqrt{-11}\) with
+\(\sqrt{-11}\) the quadratic Gauss sum.
+
+The group \(\PSL_2(\F_{11})\) has two conjugacy classes of subgroups \(A_5\);
+they are exchanged by complex conjugation, which preserves Klein's cubic and
+exchanges the two five-dimensional representations, so the other class gives
+\(\bar z\). As in the proof of Proposition~\ref{prop:fermat}, a subgroup
+determines the member up to \(t\mapsto-t\), and conjugate subgroups give the
+same member. Since the automorphism group of
+Klein's cubic is \(\PSL_2(\F_{11})\) \cite{Adler1978}, every isomorphism of a
+member with Klein's cubic carries the pencil's \(A_5\) to one of these classes.
+\end{proof}
+
+\begin{proposition}\label{prop:klein-11}
+The coefficients of the Klein members \(9s\pm(4\pm\sqrt{-11})\,c\) lie in
+the ring of integers \(\Z[(1+\sqrt{-11})/2]\), and their reductions at the prime
+\((\sqrt{-11})\) are the chordal members \(9s\pm4c\) over \(\F_{11}\), where
+\(t^2=16/81=9/5\). Equivalently, the minimal polynomial \(z^2-10z+729\) of the
+Klein parameter is \((z-5)^2\) modulo \(11\). In particular the cubic
+\(2s+7c\) over \(\F_{11}\) is one of these reductions.
+\end{proposition}
+
+By \cite[\S``Placement'']{RuddChordal2026}, the cubic \(2s+7c\) is the
+matching-quotient cubic of \emph{Quadratic Trade Rigidity and Cubic Orientation
+in Conic Matching Quotients} \cite{RuddFactorization2026}, placed in the Paley
+model; that identification is imported, not proved here.
+
+\begin{proof}
+Over \(\F_{11}\), \(4/9=9=-2\), \((\pm2)^2=4\) and \(9/5=4\); and
+\(2s+7c\) is proportional to \(s+9c=s-2c\). All of this is arithmetic in
+\(\F_{11}\).
+\end{proof}
+
+Klein's cubic has good reduction at every prime other than \(11\)
+\cite[\S4.5.2]{DLR2017}, \cite[Prop.~2.1]{OkazakiYamauchi}. The Klein fibre
+of the presentation map has a point rational over \(\Q(\sqrt{-11})\), so over
+that field the torsor of Theorem~\ref{thm:torsor} is trivial.
+
+\subsection{\texorpdfstring{The member \(z=27\)}{The member z=27}}
+
+The second Fricke-fixed point is the smooth member \(t^2=1/3\), with
+\(j(R_{27})=54000\), so \(J(X_t)\sim E^5\) for \(E\) with complex
+multiplication by \(\Z[\sqrt{-3}]\). Its Jacobian is therefore isogenous to that
+of the Fermat cubic, but by Proposition~\ref{prop:fermat} the member is not the
+Fermat cubic, so by the Torelli theorem \cite{ClemensGriffiths} the two
+principally polarized Jacobians are not isomorphic. Whether
+\(\Aut(X_t)=A_5\) for this member is open.
+
+\begin{remark}
+\cite[Lem.~5.5]{Hartlieb2023} states that the cubic with automorphism group
+\(C_3\times S_5\) lies in the family of \(A_5\)-invariant cubics with the
+irreducible action. It does not: the unique subgroup \(A_5\) of \(C_3\times S_5\)
+acts on \(\C^5\) as \(4\oplus1\). The results of \cite{Hartlieb2023} used here,
+Prop.~5.7 and Rem.~5.8, do not depend on that lemma.
+\end{remark}
+
+
+
+\section{Conclusion and open problems}\label{sec:open}
+
+One invariant, \(H^1(A_5,H_1(J,\Z))\), counts the equivariant Pfaffian
+presentations of the pencil. It is constant along the smooth locus, its
+order is the degree of the Pfaffian map, and its Galois structure can be read
+from the discriminant of a single cubic. A question about vector bundles,
+whether invariant instantons exist and how many there are, thus becomes a
+question about a three-isogeny of elliptic curves over \(X_0(3)\), and the same
+modular curve then organizes the intermediate Jacobians, the special members
+and their reductions.
+
+Two boundaries should be kept in view. The existence of presentations is
+proved by computation, not by the torsor argument, which counts them once one
+is known. And Theorem~B identifies Galois modules and torsor classes without a
+geometric map behind them. The argument does not use the icosahedral group
+beyond two features: \(A_5\) fixes no line and no pair of lines of the cubic,
+and \(H^3(X,\Q)\) has no invariants. For any finite group with these two
+properties acting on a smooth cubic threefold, the same proof shows that the
+presentations equivariant for a Schur cover of \(G\), if there are any, form a
+torsor under \(H^1(G,H_1(J,\Z))\).
+
+\begin{enumerate}[label=\arabic*.]
+\item \emph{A geometric mechanism.} Construct an isogeny carrying
+  \(J(X_t)^{A_5}\) onto \(\ker\phihat\), and a correspondence between
+  presentations and lines of \(X_t\) that explains why the section \(P_2\)
+  appears in Theorem~B(iii). The Mordell--Weil lattice of \(R_z\) over \(\Q(h)\),
+  and whether \(P_1\) and \(P_2\) generate it, is the natural place to start.
+\item \emph{Equivariant Torelli.} By Proposition~\ref{prop:z-determined}, the
+  member determines \(z\) unless \(\Aut(X_t)\) has several conjugacy classes of
+  irreducible subgroups \(A_5\), as Klein's cubic has. Is
+  \(\Aut(X_t)=A_5\) for every member other than the Fermat and Klein cubics,
+  for instance at \(z=27\)? What is the arithmetic group \(\Gamma\) of
+  Proposition~\ref{prop:equivariant-siegel}?
+\item \emph{Klein's cubic at \(11\).} Does the Weil representation of
+  \(\PSL_2(\F_{11})\) reduce, compatibly with Proposition~\ref{prop:klein-11},
+  to the stabilizer of a conic in \(\PGL_2(\F_{11})\), and is the singular
+  locus of the reduction the image of the conic through the six points of the
+  Clebsch hexagon studied in \cite{RuddRigidity2026}? Relatedly, is the
+  presentation of Klein's member at \(\rho=(-2\pm\sqrt{-11})/3\) the
+  restriction of the \(\SL_2(\F_{11})\)-equivariant presentation of
+  \cite[\S4]{TschinkelZhang2024}?
+\item \emph{Other groups.} Which finite groups acting on smooth cubic
+  threefolds satisfy the two conditions above, and for which of them is
+  \(H^1(G,H_1(J,\Z))\) the number of equivariant presentations? The
+  characteristics \(3\) and \(5\), where the map of Theorem~\ref{thm:pfaffian}
+  degenerates, raise the same question for the reductions of the pencil.
+\end{enumerate}
+
+\section*{Clebsch: Rigidity from Sparse Shadows}
+
+\begin{center}
+\begin{tabular}{@{}r@{\hskip 1.4em}l@{}}
+{\scriptsize I}   & From deep holes, a form arises;\\
+{\scriptsize II}  & beneath it, paired chords turn true;\\
+{\scriptsize III} & through paired veils, the two sheets exchange;\\
+{\scriptsize IV}  & from bare, whispered words, a plane rises;\\
+{\scriptsize V}   & beneath one form, two shadows, a hidden twist between;\\
+{\scriptsize VI}  & \textbf{in one line of forms, every shadow comes to rest.}
+\end{tabular}
+\end{center}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  paper/.style={draw,rounded corners=1.5pt,fill=black!2,align=center,
+    font=\footnotesize,text width=30mm,inner sep=2.5pt,minimum height=9mm},
+  active/.style={paper,very thick,fill=black!12},
+  carrier/.style={draw,circle,align=center,font=\footnotesize,inner sep=1.5pt}]
+\node[carrier] (c) at (0,0) {six points\\\(\Omega\), \(A_5\)};
+\node[paper]  (p1) at (90:3.3)  {\textbf{I}\\deep-hole conic\\over \(\F_{11}\)};
+\node[paper]  (p2) at (30:3.6)  {\textbf{II}\\matching cubic\\over \(\F_7,\F_{11}\)};
+\node[paper]  (p3) at (-30:3.6) {\textbf{III}\\Hitchin cover\\conference cubic};
+\node[paper]  (p4) at (-90:3.3) {\textbf{IV}\\conic of\\\(\mathrm{PG}(2,13)\)};
+\node[paper]  (p5) at (-150:3.6){\textbf{V}\\chordal and\\conference cubics};
+\node[active] (p6) at (150:3.6) {\textbf{VI}\\the pencil\\over \(X_0(3)\)};
+\draw (p1)--(p2)--(p3)--(p4)--(p5)--(p6)--(p1);
+\foreach \n in {p1,p2,p3,p4,p5,p6} \draw[black!55] (c)--(\n);
+\end{tikzpicture}
+\caption{Programme map. The six papers around their common carrier, the six
+points of \(\PP^1(\F_5)\) with the action of \(A_5\); this paper is shaded. The
+diagram records shared objects, not proof dependencies.}
+\label{fig:programme}
+\end{figure}
+
+This paper is the sixth of the series. The six papers are logically
+independent; the numbered sections above use Papers~II and~V only where they
+are cited.
+
+Papers~I and~III, \emph{Reconstructing the Clebsch Code from Its Deep-Hole
+Syndrome Locus} \cite{RuddRigidity2026} and \emph{The Clebsch Cubic: Hitchin's
+Icosahedral Double Cover and Conference-Matrix Rigidity}
+\cite{RuddPassages2026}, reach the conference cubic, the member \(t=\infty\) at
+the cusp \(z=0\) of \(X_0(3)\). Paper~II, \emph{Quadratic Trade Rigidity and
+Cubic Orientation in Conic Matching Quotients} \cite{RuddFactorization2026},
+produces over \(\F_{11}\) a cubic that is the reduction of Klein's member at the
+prime above \(11\) (Proposition~\ref{prop:klein-11}). Paper~IV,
+\emph{Reconstructing \(\mathrm{PG}(2,13)\), Its Conic, and Polarity from the
+Minimum Words of a Binary Conic Code} \cite{RuddPassant2026}, is an independent
+branch. Paper~V \cite{RuddChordal2026} shows that the chordal pair at \(z=5\)
+reconstructs the six points and that the choice of one chordal cubic is a
+residual \(C_2\)-torsor; Remark~\ref{rem:chordal-sl2} identifies that choice with
+the choice of an embedding \(\BI\subset\SL_2\), and Theorem~\ref{thm:torsor}
+adds a torsor of order three.
+
+Beyond the series, several papers study one structure each on the pencil
+(Table~\ref{tab:companions}).
+
+\begin{table}[ht]
+\centering
+\caption{Structures on the pencil studied in companion papers, by the order of
+the torsor involved.}
+\label{tab:companions}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.57\textwidth}>{\raggedright\arraybackslash}p{0.35\textwidth}@{}}
+\toprule
+Structure on the pencil & Paper \\
+\midrule
+The five gluing sheets of \(J\): root and discriminant resolvents of the
+ordered \(E[2]\)-torsor, over \(X_0(6)\); the golden sheet (torsors of order
+two) & \emph{The Discriminant Resolvent of the \(A_5\)-Cubic Pencil}
+\cite{RuddResolvent2026}; \cite{RuddSixAxis2026} \\
+The presentation torsor under \(\ker\phihat\), class \(\pm\kappa_{\phihat}(P_2)\)
+(order three) & this paper \\
+Abel--Jacobi classes of Fano-surface cycles over \(X_0(3)\), giving torsors
+modulo primes \(\ell\) with full affine monodromy (order \(\ell\)) &
+\cite{RuddSelmer2026}; \emph{Infinite-Dimensional Symmetric-Fifth Griffiths
+Groups for All but Finitely Many Rational \(j\)-Invariants}
+\cite{RuddExceptional2026} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\appendix
+\section{Verification}\label{sec:verification}
+
+The computations below are exact unless stated otherwise. Every certificate
+directory carries a list of SHA-256 hashes, and the replay commands are in
+the verification guide of the repository. The SymPy computations
+(SymPy~1.14.0, NumPy~2.5.4) and the PARI/GP computations (PARI/GP~2.17.3) are
+trusted executions of exact polynomial arithmetic; irreducibility claims rest
+on their factorization over the stated field. The randomized independent check
+of Theorem~\ref{thm:pfaffian} uses a fixed seed.
+
+\begin{table}[ht]
+\centering
+\caption{Evidence for the computational statements.}
+\label{tab:evidence}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.54\textwidth}@{}}
+\toprule
+Statement & Evidence \\
+\midrule
+Invariance of \(s,c\); dimension of invariant cubics; the model identity;
+\eqref{eq:discriminant}; the Fricke identity &
+\texttt{dictionary/dictionary.py} \\
+Theorem~\ref{thm:pfaffian}(1)--(4), Table~\ref{tab:fibres} &
+\texttt{theorem-a/theorem\_a.py}, over \(\Q(\zeta_5)\); independent check
+\texttt{check\_modp.py} over seven primes by a different method (the group as
+\(120\) explicit matrices, the Hom space by linear algebra, Pfaffians fitted
+to \(s,c\) at random points) \\
+Proposition~\ref{prop:hauptmodul}, Proposition~\ref{prop:cm-table} &
+\texttt{modular/modular.py}: identities, \(q\)-expansions to \(q^{41}\), the
+class-number-one search \\
+Proposition~\ref{prop:fermat} (location) & \texttt{modular/fermat.py} \\
+Point counts after Proposition~\ref{prop:isogeny} &
+\texttt{modular/pointcount.py}, brute force over \(\F_p\), \(p\le23\);
+evidence, not proof \\
+Proposition~\ref{prop:golden}; the member \(z=27\) &
+\texttt{modular/lattice.py}, \texttt{modular/cm27.py}, Smith normal forms in
+the model of \cite{RuddSixAxis2026} \\
+Theorem~\ref{thm:klein} (location) & \texttt{klein/klein.py}, over
+\(\Q(\zeta_{11})\); independent check \texttt{klein/klein\_count.py} (point
+counts over \(\F_{23}\), \(\F_{31}\)) \\
+Theorem~\ref{thm:torsor}(iii), the sections \(P_1,P_2\) &
+\texttt{universal-section/generic.gp}, \texttt{sections.gp},
+\texttt{specialize.gp}, over \(\Q(h)\), \(\Q(\rho)\) and at \(h=3,7\) \\
+Proposition~\ref{prop:klein-11} & \texttt{prime11/prime11.py} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI assistance disclosure}
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
+
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem{ACMV}
+J.~D.~Achter, S.~Casalaina-Martin, and C.~Vial,
+\newblock Distinguished models of intermediate Jacobians,
+\newblock \emph{J. Inst. Math. Jussieu} \textbf{19} (2020), 891--918.
+
+\bibitem{Adler1978}
+A.~Adler,
+\newblock On the automorphism group of a certain cubic threefold,
+\newblock \emph{Amer. J. Math.} \textbf{100} (1978), 1275--1280.
+
+\bibitem{BDZ2026}
+M.~Ballard, A.~Duncan, and Z.~Zhang,
+\newblock Equivariant unirationality of cubic threefolds,
+\newblock preprint (2026), arXiv:2610.09962v1.
+
+\bibitem{BeauvilleDet}
+A.~Beauville,
+\newblock Determinantal hypersurfaces,
+\newblock \emph{Michigan Math. J.} \textbf{48} (2000), 39--64.
+
+\bibitem{BeauvilleVB}
+A.~Beauville,
+\newblock Vector bundles on the cubic threefold,
+\newblock in \emph{Symposium in Honor of C.~H.~Clemens}, Contemp. Math.
+\textbf{312}, Amer. Math. Soc., 2002, 71--86.
+
+\bibitem{BlochSrinivas}
+S.~Bloch and V.~Srinivas,
+\newblock Remarks on correspondences and algebraic cycles,
+\newblock \emph{Amer. J. Math.} \textbf{105} (1983), 1235--1253.
+
+\bibitem{ClemensGriffiths}
+C.~H.~Clemens and P.~A.~Griffiths,
+\newblock The intermediate Jacobian of the cubic threefold,
+\newblock \emph{Ann. of Math.} \textbf{95} (1972), 281--356.
+
+\bibitem{CTZ2025b}
+I.~Cheltsov, Y.~Tschinkel, and Z.~Zhang,
+\newblock Equivariant unirationality of Fano threefolds,
+\newblock preprint (2025), arXiv:2502.19598v2.
+
+\bibitem{DLR2017}
+O.~Debarre, A.~Laface, and X.~Roulleau,
+\newblock Lines on cubic hypersurfaces over finite fields,
+\newblock in \emph{Geometry over Nonclosed Fields}, Simons Symposia, Springer,
+2017; arXiv:1510.05803v5.
+
+\bibitem{Druel}
+S.~Druel,
+\newblock Espace des modules des faisceaux de rang 2 semi-stables de classes
+de Chern \(c_1=0\), \(c_2=2\) et \(c_3=0\) sur la cubique de \(\PP^4\),
+\newblock \emph{Int. Math. Res. Not.} \textbf{2000} (2000), 985--1004.
+
+\bibitem{FaltingsChai}
+G.~Faltings and C.-L.~Chai,
+\newblock \emph{Degeneration of Abelian Varieties},
+\newblock Springer, 1990.
+
+\bibitem{Griffiths1969}
+P.~A.~Griffiths,
+\newblock On the periods of certain rational integrals.~I,
+\newblock \emph{Ann. of Math.} \textbf{90} (1969), 460--495.
+
+\bibitem{Hartlieb2023}
+J.~Hartlieb,
+\newblock Special subvarieties in the locus of intermediate Jacobians of
+cubic threefolds,
+\newblock preprint (2023), arXiv:2304.03214v2.
+
+\bibitem{IlievMarkushevich}
+A.~Iliev and D.~Markushevich,
+\newblock The Abel--Jacobi map for a cubic threefold and periods of Fano
+threefolds of degree 14,
+\newblock \emph{Doc. Math.} \textbf{5} (2000), 23--47.
+
+\bibitem{MatsumuraMonsky}
+H.~Matsumura and P.~Monsky,
+\newblock On the automorphisms of hypersurfaces,
+\newblock \emph{J. Math. Kyoto Univ.} \textbf{3} (1964), 347--361.
+
+\bibitem{OkazakiYamauchi}
+T.~Okazaki and T.~Yamauchi,
+\newblock Endoscopic lifts to the Siegel modular threefold related to Klein's
+cubic threefold,
+\newblock preprint (2012), arXiv:1008.2052v7.
+
+\bibitem{PinardinZhang2025}
+A.~Pinardin and Z.~Zhang,
+\newblock \(A_5\)-equivariant geometry of quadric threefolds,
+\newblock preprint (2025), arXiv:2508.11496v1.
+
+\bibitem{Roulleau2009}
+X.~Roulleau,
+\newblock The Fano surface of the Klein cubic threefold,
+\newblock \emph{J. Math. Kyoto Univ.} \textbf{49} (2009), 113--129.
+
+\bibitem{RuddChordal2026}
+T.~Rudd,
+\newblock Chordal and Conference Cubics: Golden Frame Determinants of the
+Icosahedral Pencil,
+\newblock preprint (2026), doi:10.5281/zenodo.21895530.
+
+\bibitem{RuddExceptional2026}
+T.~Rudd,
+\newblock Infinite-Dimensional Symmetric-Fifth Griffiths Groups for All but
+Finitely Many Rational \(j\)-Invariants,
+\newblock preprint (2026), doi:10.5281/zenodo.24942644.
+
+\bibitem{RuddFactorization2026}
+T.~Rudd,
+\newblock Quadratic Trade Rigidity and Cubic Orientation in Conic Matching
+Quotients,
+\newblock preprint (2026), doi:10.5281/zenodo.21682217.
+
+\bibitem{RuddFamily2026}
+T.~Rudd,
+\newblock Selmer Rank in a Symmetric Fifth-Power Family,
+\newblock preprint (2026), doi:10.5281/zenodo.24882643.
+
+\bibitem{RuddPassages2026}
+T.~Rudd,
+\newblock The Clebsch Cubic: Hitchin's Icosahedral Double Cover and
+Conference-Matrix Rigidity,
+\newblock preprint (2026), doi:10.5281/zenodo.21682515.
+
+\bibitem{RuddPassant2026}
+T.~Rudd,
+\newblock Reconstructing \(\mathrm{PG}(2,13)\), Its Conic, and Polarity from the
+Minimum Words of a Binary Conic Code,
+\newblock preprint (2026), doi:10.5281/zenodo.21783970.
+
+\bibitem{RuddResolvent2026}
+T.~Rudd,
+\newblock The Discriminant Resolvent of the \(A_5\)-Cubic Pencil,
+\newblock preprint (2026), doi:10.5281/zenodo.22051120.
+
+\bibitem{RuddRigidity2026}
+T.~Rudd,
+\newblock Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus,
+\newblock preprint (2026), doi:10.5281/zenodo.21652792.
+
+\bibitem{RuddSelmer2026}
+T.~Rudd,
+\newblock Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for
+the Symmetric Fifth Power of an Elliptic Curve,
+\newblock preprint (2026), doi:10.5281/zenodo.24802771.
+
+\bibitem{RuddSixAxis2026}
+T.~Rudd,
+\newblock Integral Divisor Products on the Nonstandard \(A_5\)-Invariant
+Cubic Pencil,
+\newblock companion to \emph{One-Stabilization Irrationality and Hodge
+Conservation for Fano Threefolds}, preprint (2026),
+doi:10.5281/zenodo.21909943.
+
+\bibitem{SilvermanAEC}
+J.~H.~Silverman,
+\newblock \emph{The Arithmetic of Elliptic Curves}, 2nd ed.,
+\newblock Graduate Texts in Math. \textbf{106}, Springer, 2009.
+
+\bibitem{TschinkelZhang2024}
+Y.~Tschinkel and Z.~Zhang,
+\newblock Stable equivariant birationalities of cubic and degree 14 Fano
+threefolds,
+\newblock preprint (2024), arXiv:2409.08392v1.
+
+\bibitem{vanGeemenYamauchi}
+B.~van~Geemen and T.~Yamauchi,
+\newblock On intermediate Jacobians of cubic threefolds admitting an
+automorphism of order five,
+\newblock \emph{Pure Appl. Math. Q.} \textbf{12} (2016); arXiv:1506.05346v3.
+
+\bibitem{Velu}
+J.~V\'elu,
+\newblock Isog\'enies entre courbes elliptiques,
+\newblock \emph{C. R. Acad. Sci. Paris S\'er. A--B} \textbf{273} (1971),
+A238--A241.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,65 @@
+{
+ "alpha": [
+  [
+   0,
+   -3
+  ],
+  [
+   1,
+   0
+  ]
+ ],
+ "K3 line": "ker(alpha mod 3) = (0:1)",
+ "sheets": {
+  "(1:0)": {
+   "preserved": {
+    "alpha": false,
+    "1+alpha": false,
+    "2 alpha": true,
+    "(1+alpha)/2": false,
+    "alpha/2": false
+   },
+   "ring": "Z[2 sqrt(-3)], discriminant -48"
+  },
+  "(0:1)": {
+   "preserved": {
+    "alpha": false,
+    "1+alpha": false,
+    "2 alpha": true,
+    "(1+alpha)/2": false,
+    "alpha/2": false
+   },
+   "ring": "Z[2 sqrt(-3)], discriminant -48"
+  },
+  "(1:1)": {
+   "preserved": {
+    "alpha": true,
+    "1+alpha": true,
+    "2 alpha": true,
+    "(1+alpha)/2": false,
+    "alpha/2": false
+   },
+   "ring": "Z[sqrt(-3)], discriminant -12"
+  },
+  "(1:phi) golden": {
+   "preserved": {
+    "alpha": false,
+    "1+alpha": false,
+    "2 alpha": true,
+    "(1+alpha)/2": false,
+    "alpha/2": false
+   },
+   "ring": "Z[2 sqrt(-3)], discriminant -48"
+  },
+  "(1:phi2) golden": {
+   "preserved": {
+    "alpha": false,
+    "1+alpha": false,
+    "2 alpha": true,
+    "(1+alpha)/2": false,
+    "alpha/2": false
+   },
+   "ring": "Z[2 sqrt(-3)], discriminant -48"
+  }
+ }
+}

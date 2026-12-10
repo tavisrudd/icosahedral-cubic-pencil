@@ -1,0 +1,443 @@
+{
+  "content_sha256": "b54e2cf8a2c61da2ad64d306d7df7b7a6585aefd5194f261d524d201ffca9755",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 1721,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ebfe5d8cabc433400ea7a78db124c8517f461cc00d45d8ba64452d04158dd736",
+      "source_blob": "a138b45e4fc0617d9000d4744db1f44b47d382e9"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 1958,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [
+        {
+          "expected_count": 1,
+          "new": ".PHONY: all check evidence hashes manuscript warnings clean distclean",
+          "old": ".PHONY: all check evidence hashes lint manuscript warnings clean distclean",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "all: manuscript\n\ncheck: hashes evidence manuscript warnings",
+          "old": "all: lint manuscript\n\ncheck: hashes evidence lint manuscript warnings",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "",
+          "old": "lint:\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE)\n\n",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "manuscript: $(SOURCE)\n",
+          "old": "manuscript: $(SOURCE)\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE)\n",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        }
+      ],
+      "role": "support",
+      "sha256": "4d6187cbaeacdf3a162511b1301ea5383fbcc2d1554a0f2a73fc4d28717f7501",
+      "source_blob": "8a3ecaa33cfbb97ebf57be159f87ff5982990b1a"
+    },
+    {
+      "bytes": 510,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "00f5f0e30e7cc5bc8a12bd3cfb9db4c3846dbef2531ef61dfd33a7cccefaa699",
+      "source_blob": null
+    },
+    {
+      "bytes": 5881,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "41626119f28f4a97f27bbc42ac511e56057633ec7117bd6b7b66c0124a28b041",
+      "source_blob": "17b68990d5271349014e8ace5ea81c19f5e288b5"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 2629,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8c6e68012ee70585c3df5d4fdf7bd4dd3565c89ff019158545026ff230cd6cff",
+      "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
+    },
+    {
+      "bytes": 191201,
+      "mode": "100644",
+      "path": "icosahedral_cubic_pencil.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "2d0e929a41c1079403563c12df6bd1b27add17c0de7c797d0e6bb8952cf221d1",
+      "source_blob": "53d22d8139cab04d5c885964e3849d0ff7f79a73"
+    },
+    {
+      "bytes": 78017,
+      "mode": "100644",
+      "path": "icosahedral_cubic_pencil.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "0c1463605e20d2a17202334d3a89721b005731627a67c1c0a17866d537656371",
+      "source_blob": "e8e321b7841392eaa14c545a0f69159f90ecd7c8"
+    },
+    {
+      "bytes": 4190,
+      "mode": "100644",
+      "path": "verification/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b57a580d77109ddd2385d8daeb3925572d18d6dbadabc05a5c0e80084244a399",
+      "source_blob": "31599bbe1ba5d458dad821ee32e19b2d6c147021"
+    },
+    {
+      "bytes": 162,
+      "mode": "100644",
+      "path": "verification/dictionary/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "6269b28d52583b1586928889183d08788d1762e06b77d74fc396138645a6fe1b",
+      "source_blob": "8e2f1069fbc68be7ae3c890822b5122619165eda"
+    },
+    {
+      "bytes": 234,
+      "mode": "100644",
+      "path": "verification/dictionary/dictionary.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "50c6a83c49cc34181ace5bfe5b1784b341141148797b08453bc8afcc1522f4ab",
+      "source_blob": "aede49f4f3031fffe7fb605001300bb6084f67c1"
+    },
+    {
+      "bytes": 4284,
+      "mode": "100644",
+      "path": "verification/dictionary/dictionary.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "23009d4e0571c58297e5a4e798681d07183ccab6e572bd6d5058c4a92a40c5e0",
+      "source_blob": "5436db1eea787ef645b7063c498e3812a63d43e3"
+    },
+    {
+      "bytes": 316,
+      "mode": "100644",
+      "path": "verification/klein/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "4159793306b0dd7ea1c14db6ddc53af384865796f99a3e409fefb84119067066",
+      "source_blob": "b35f8d1b1a4f9f2bdc281d25dd10626af77cb341"
+    },
+    {
+      "bytes": 968,
+      "mode": "100644",
+      "path": "verification/klein/klein.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "26df7de43456e5cb4903708e276512a4cc6683c0c1902045954e834e73703fa9",
+      "source_blob": "50d13acbb749852efa2bee3b5f803226e2098a71"
+    },
+    {
+      "bytes": 11737,
+      "mode": "100644",
+      "path": "verification/klein/klein.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "7b85560cd70866534684fc672569d694fd6c1340c615bf82603bc306c8886c3d",
+      "source_blob": "0adfc0f6e2fceaa19ebef4dffc7928a07cc9af49"
+    },
+    {
+      "bytes": 1183,
+      "mode": "100644",
+      "path": "verification/klein/klein_count.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "a37ef930aa5562fe2807b9554278678ad4d59a409715ee061d30d65c9be3d043",
+      "source_blob": "305261ba7bcd5bc3cd5ec8a1ffcf9bbf59141808"
+    },
+    {
+      "bytes": 2796,
+      "mode": "100644",
+      "path": "verification/klein/klein_count.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "625ae625c5240a6d9bf72164b40d5ac8555449aef351ccde600bb7c588fcc518",
+      "source_blob": "32477b40f6c1775b0f09a3e7a8fce0856813f28c"
+    },
+    {
+      "bytes": 778,
+      "mode": "100644",
+      "path": "verification/modular/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "790608f2fcedb8f9b5e3f7ff24c2be943645ece82648648f4c9872d5594d42c9",
+      "source_blob": "126c0d2da119e806051727aad91e9ed99031aa34"
+    },
+    {
+      "bytes": 1115,
+      "mode": "100644",
+      "path": "verification/modular/cm27.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c353ed342f9806070bf84f022bfbb9be4bf58ed72efef99a838b4697e0cba3c2",
+      "source_blob": "e47fe5ef0dd39c4992fae834e198fe8be21a566b"
+    },
+    {
+      "bytes": 2911,
+      "mode": "100644",
+      "path": "verification/modular/cm27.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1ea461d0386bbd3378bb13351499024f637e0853d82b4fb12b616717292c4421",
+      "source_blob": "b12ea7401d283ec3cffdf689392947f7d388ec21"
+    },
+    {
+      "bytes": 292,
+      "mode": "100644",
+      "path": "verification/modular/fermat.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "3c0762b867e15375f5cf3e3a6bd9f3039a5cd20bc71aad2744f279651e20d05c",
+      "source_blob": "4ad01fba103a570613b94ba1b78a5d361c7e106d"
+    },
+    {
+      "bytes": 4813,
+      "mode": "100644",
+      "path": "verification/modular/fermat.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0f3c6555d6f2f0d72f734785ae7162a3f590c54c9630c7a46ca87300b5cde934",
+      "source_blob": "f1968c1d99942e1fc99c2e0cd2c1d2a9f1fe8078"
+    },
+    {
+      "bytes": 1227,
+      "mode": "100644",
+      "path": "verification/modular/lattice.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "97b0339e40288180b645ec459fffc11f957b46979f1d846664aedab6324b0a57",
+      "source_blob": "01ced7f44c21da62366892237888081c202e6db8"
+    },
+    {
+      "bytes": 15323,
+      "mode": "100644",
+      "path": "verification/modular/lattice.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "dbb1527562b9c91f35026ffada9f523a4311a7a9364a6d297d71f82e39086cce",
+      "source_blob": "27b7565ab418a6e32a60dc854ee698d6c2d0724b"
+    },
+    {
+      "bytes": 3070,
+      "mode": "100644",
+      "path": "verification/modular/modular.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f0b09f53e7f66ecb99bdd79308327ff2ecf1eab93ab602d89e0ed5df941dda34",
+      "source_blob": "bebac9f4a6564d855b3c70d8150a979fc0f4abb7"
+    },
+    {
+      "bytes": 7514,
+      "mode": "100644",
+      "path": "verification/modular/modular.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0d369b24eb855f63a8a92b103b52f865ee310da641e20b7acf4e0cdc4a8fca12",
+      "source_blob": "cb6157005ddb1852ebe8131c6880b05a49bf17aa"
+    },
+    {
+      "bytes": 15510,
+      "mode": "100644",
+      "path": "verification/modular/pointcount.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "e27a07094117b21e25a89a8e3962f771ed6b725878420341025f6c7af642ff3a",
+      "source_blob": "30bfa0cd0de315c23e95f58f65154c08cd8d41ba"
+    },
+    {
+      "bytes": 4347,
+      "mode": "100644",
+      "path": "verification/modular/pointcount.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "75ba7ba370e8c4ce8ebd11532f8efdc65472953499392a6791927f1cf36ce8d3",
+      "source_blob": "bf4e4e0e94e4c9f47e014d121883069030c2f4c6"
+    },
+    {
+      "bytes": 156,
+      "mode": "100644",
+      "path": "verification/prime11/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "4ac6e7dea1c843105d528f87c21e20341a753916b8106d00273d911ecc1c077a",
+      "source_blob": "02c17b296c11c297580b76947001cf0768eb28a5"
+    },
+    {
+      "bytes": 272,
+      "mode": "100644",
+      "path": "verification/prime11/prime11.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b3560b5a8b760479c8fea99a24c7a3bc2fcee6bc7b5a9b6133aa86dd75835af4",
+      "source_blob": "745d829d0c575770d44d3e9de4288631a14e4df3"
+    },
+    {
+      "bytes": 2018,
+      "mode": "100644",
+      "path": "verification/prime11/prime11.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "7aa585e048055ccf5932c8433cf247962cc466b4ce02856acda148d3f565a9a6",
+      "source_blob": "f4ed001a04a7f2a7da5e3db9d52c07e5bec4a516"
+    },
+    {
+      "bytes": 322,
+      "mode": "100644",
+      "path": "verification/theorem-a/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "3aaad126f4bc0a07f640d058f538aa4a1ad2c76eeeed1d0125a357f86f97037a",
+      "source_blob": "b868427576dc93d0523f81301fd0fbc839103aef"
+    },
+    {
+      "bytes": 2143,
+      "mode": "100644",
+      "path": "verification/theorem-a/check_modp.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1b8652973a72d41dbe98be488bfa44f15971e55f7ccf7be0624184dac97a05a8",
+      "source_blob": "1a4e77026f68020fe06e98875a76f1fa25581d55"
+    },
+    {
+      "bytes": 10752,
+      "mode": "100644",
+      "path": "verification/theorem-a/check_modp.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1efc2d17fd0c01afcae505656c160121e8bb412e880566da6c65dabcd3ec1919",
+      "source_blob": "e9781f584fe060e5f050fa3f69f4a9bdd51b581b"
+    },
+    {
+      "bytes": 10309,
+      "mode": "100644",
+      "path": "verification/theorem-a/theorem_a.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c15327928841a9f9fbe157e0d553f28bd0d479413a610e0360ae9231de23e235",
+      "source_blob": "e78c8d7ec5b3253a558cdcc90b0bb59c8d438e82"
+    },
+    {
+      "bytes": 16407,
+      "mode": "100644",
+      "path": "verification/theorem-a/theorem_a.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "d50c89b5e195f2b8e506c710fa0705ead7f2036b1a95f1d76630fe90c92140d3",
+      "source_blob": "acc64c3e01eab848394fd080b944352c58079452"
+    },
+    {
+      "bytes": 473,
+      "mode": "100644",
+      "path": "verification/universal-section/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "67e3217bd698fa51b46499caae4692ae443eacb20c386ba1d68b3afc13e5e3ca",
+      "source_blob": "4ed6ae753ecb1ec732678fc2c104101c6b4c7396"
+    },
+    {
+      "bytes": 3287,
+      "mode": "100644",
+      "path": "verification/universal-section/generic.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "db61eac1f8d63b9951e9dc604bba54f830bdcc2d470d1a7c3b06192a30c1594c",
+      "source_blob": "0798b8405b3172f32acd5f5dcc01a74691fd1aab"
+    },
+    {
+      "bytes": 579,
+      "mode": "100644",
+      "path": "verification/universal-section/generic.out",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ec51e3202297cf0f998986e83ea11d2596e5753e461e80c4eee6f43ecfaf05b8",
+      "source_blob": "198f9604924dcd77363b1ef5f1b141119e23cfaf"
+    },
+    {
+      "bytes": 1438,
+      "mode": "100644",
+      "path": "verification/universal-section/sections.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "7c5b13ae527c6508d0faf51c988b60ccf37915794cdb1c336273c8ab98e04368",
+      "source_blob": "f82303f934aa0937d56190322e1f1a031611e2e2"
+    },
+    {
+      "bytes": 58,
+      "mode": "100644",
+      "path": "verification/universal-section/sections.out",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c4ae7ccfd13dac50725b0a0c47841e439f268d4089b6eafeb4fbe4de7e8a9d37",
+      "source_blob": "c5142c867ff176f974305b79566acd1c60b3cde1"
+    },
+    {
+      "bytes": 1619,
+      "mode": "100644",
+      "path": "verification/universal-section/specialize.gp",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "c6d6ebc339c68f4378e17643628f6530e08f1e728ae78581076d85a813c556ec",
+      "source_blob": "e38a793f9f660c893631a3adda58ee77480232e4"
+    },
+    {
+      "bytes": 152,
+      "mode": "100644",
+      "path": "verification/universal-section/specialize.out",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "d132cac751b4d96862d0ec7c0fea2f8caeb9489d8591764b94fcb63e8648b537",
+      "source_blob": "104fc2897b1d7dc9fe78544d02a68a6832f80216"
+    }
+  ],
+  "github": "tavisrudd/icosahedral-cubic-pencil",
+  "main_sources": [
+    "icosahedral_cubic_pencil.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "icosahedral-cubic-pencil",
+  "schema_version": 1
+}

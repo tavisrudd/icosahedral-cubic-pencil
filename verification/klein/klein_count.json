@@ -1,0 +1,83 @@
+{
+ "23": {
+  "#Klein": 13755,
+  "members": [
+   {
+    "sqrt(-11)": 9,
+    "z": 8,
+    "h": 10,
+    "#X_h": 13755,
+    "R_z prediction": 13755
+   },
+   {
+    "sqrt(-11)": 9,
+    "z": 8,
+    "h": 13,
+    "#X_h": 13755,
+    "R_z prediction": 13755
+   },
+   {
+    "sqrt(-11)": 14,
+    "z": 2,
+    "h": 5,
+    "#X_h": 13755,
+    "R_z prediction": 13755
+   },
+   {
+    "sqrt(-11)": 14,
+    "z": 2,
+    "h": 18,
+    "#X_h": 13755,
+    "R_z prediction": 13755
+   }
+  ],
+  "a_p(R_z)": [
+   -9
+  ],
+  "chi_5(g) values matching #Klein": [
+   5
+  ],
+  "members match R_z prediction": true
+ },
+ "31": {
+  "#Klein": 30784,
+  "members": [
+   {
+    "sqrt(-11)": 12,
+    "z": 8,
+    "h": 15,
+    "#X_h": 31559,
+    "R_z prediction": 31559
+   },
+   {
+    "sqrt(-11)": 12,
+    "z": 8,
+    "h": 16,
+    "#X_h": 31559,
+    "R_z prediction": 31559
+   },
+   {
+    "sqrt(-11)": 19,
+    "z": 2,
+    "h": 8,
+    "#X_h": 31559,
+    "R_z prediction": 31559
+   },
+   {
+    "sqrt(-11)": 19,
+    "z": 2,
+    "h": 23,
+    "#X_h": 31559,
+    "R_z prediction": 31559
+   }
+  ],
+  "a_p(R_z)": [
+   -5
+  ],
+  "chi_5(g) values matching #Klein": [
+   0
+  ],
+  "members match R_z prediction": true
+ },
+ "verdict": "PASS"
+}

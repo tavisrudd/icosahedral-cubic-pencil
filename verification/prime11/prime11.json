@@ -1,0 +1,10 @@
+{
+ "chordal_t_squared_mod_11": 4,
+ "klein_member_reduces_to_chordal": true,
+ "matching_quotient_cubic_is_klein_reduction": true,
+ "matching_quotient_cubic_t": 9,
+ "minimal_polynomial_square_mod_11": true,
+ "t_reduction": 9,
+ "t_reduction_squared": 4,
+ "verdict": "PASS"
+}

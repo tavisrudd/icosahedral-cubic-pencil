@@ -1,0 +1,28 @@
+{
+  "title": "Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil",
+  "description": "The cubic threefolds invariant under the icosahedral group A5, acting irreducibly on P^4, form a pencil, spanned by the Segre cubic and the six-nodal conference cubic and containing the Fermat and Klein cubics. We prove that every member is the Pfaffian of a skew matrix of linear forms equivariant for the binary icosahedral group, as Ballard, Duncan and Zhang expected; this gives a second proof that the smooth members are A5-unirational. A smooth member has exactly three such presentations, and the number three is arithmetic: the presentations form a torsor under the A5-fixed part of the intermediate Jacobian, a group of order three with the Galois structure of the kernel of a three-isogeny of elliptic curves parametrized by the modular curve X0(3). The same curves govern the whole pencil. The intermediate Jacobian of each smooth member is isogenous to the fifth power of one of them, and the Fermat and Klein cubics are exactly the members at two complex multiplication points of X0(3).",
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "cubic threefolds",
+    "Pfaffian representations",
+    "instanton bundles",
+    "intermediate Jacobians",
+    "icosahedral group",
+    "modular curve X0(3)",
+    "three-isogeny",
+    "complex multiplication",
+    "Klein cubic threefold",
+    "equivariant birational geometry"
+  ],
+  "notes": "Correspondence: tavis@damnsimple.com"
+}
