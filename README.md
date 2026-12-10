@@ -1,5 +1,7 @@
 # Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25031479-blue.svg)](https://doi.org/10.5281/zenodo.25031479) · Originally published 2026-12-10 ([10.5281/zenodo.25031480](https://doi.org/10.5281/zenodo.25031480))
+
 Tavis Rudd · December 2026
 
 [Manuscript (PDF)](icosahedral_cubic_pencil.pdf) · [TeX source](icosahedral_cubic_pencil.tex) · [Verification guide](verification/README.md)
