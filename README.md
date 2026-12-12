@@ -10,7 +10,7 @@ Tavis Rudd · December 2026
 
 ## Visual companion
 
-Equivariant Pfaffian presentations and their three-isogeny arithmetic. Read the [print guide](visual_proof/guide.pdf) or the [interactive edition](visual_proof/interactive.html). For offline use, download the interactive HTML file and open it in a browser. `make -C visual_proof check` verifies these files.
+Equivariant Pfaffian presentations and their three-isogeny arithmetic. Read the [print guide](visual_proof/guide.pdf).
 
 [![Cover. A cubic in the pencil and its three presentation parameters.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
 
