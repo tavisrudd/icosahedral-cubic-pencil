@@ -1,5 +1,5 @@
 {
-  "content_sha256": "73ce6c276138a7bbf252509d8340164dd2b99970bc92c48b9fbf8ab840000a00",
+  "content_sha256": "875449180c4dcefd91616c9efad60dfe42712aed6a86cfe58962e5d92d45dfdd",
   "excluded_path_count": 94,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -69,7 +69,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "47fae4e9475c60412c5adba0f05bf888717084df468aa58a699ebbac91177c39",
+      "sha256": "92f8ed369702b95af47842b99e2c4388dbef101558b23241696afd5125d2df8d",
       "source_blob": null
     },
     {
@@ -433,58 +433,58 @@
       "source_blob": "104fc2897b1d7dc9fe78544d02a68a6832f80216"
     },
     {
-      "bytes": 117581,
+      "bytes": 117414,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "f652119b1c19141e7805eaf780ada42bac6b7129dae25fa045654dc1a4748397",
-      "source_blob": "11767b69742fe0d4c4a7c47b1458f1d9d1bc43c1"
+      "sha256": "656bd2c8a544aa5d39d9166a8456796f02029b70059f3b71f521224821e9a763",
+      "source_blob": "0d2473d6e69d55824797aa65dbaca2d93a8465f0"
     },
     {
-      "bytes": 168831,
+      "bytes": 171008,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "1dbe96c18ba77ec43be716a9e52a89a1c08dfbaf06449a18dc36ef09ad4adda7",
-      "source_blob": "fdcd6d274cdb2153fee20b67a25b5f96dc5df56f"
+      "sha256": "0d7dfcb513527e8c8bcd75a8073c723bd7153dc75075931599a03d9cb6b3f927",
+      "source_blob": "a4653c4886244a66d94d76815afa2d1131f34297"
     },
     {
-      "bytes": 360132,
+      "bytes": 360845,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "83d4fef299ca3389df45f13660683a2018051a1c32995d2cfbc0be0bd041952f",
-      "source_blob": "b271fceb3be7794b7ac9c9dc5e920ebc1d0f4eb8"
+      "sha256": "0b2915dcf4b7a09f148fb9e3a8c825ade8532fe7fb97b154423a54f69e2d24b6",
+      "source_blob": "7bdd36be78c5a67d7b9c31cddb74b3aec9d2483a"
     },
     {
-      "bytes": 313818,
+      "bytes": 318434,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "4e7e2ec5c51bea27b2aa8509b412af0ad194a88f9e1153b390491d3fb4c9f5e6",
-      "source_blob": "90580685102208029d7e013f6f94986b825eb53a"
+      "sha256": "bc4a98a6344867a6d0cede076379b5fe2fba9ad33f265d810a87459ada1b88fa",
+      "source_blob": "b7dd43a14ee381d1d341cab62eb6dc35b98e47f8"
     },
     {
-      "bytes": 355851,
+      "bytes": 357091,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "7079f855e7544f343f82bff7a16f4bab9070cb97579cb095f03f6d702bfabfe0",
-      "source_blob": "184b02e007090f4b8cc68b01919859bc063794a4"
+      "sha256": "92a0aa8d83f8dc8ae7fddf7aec468cc455ba9a48e08232f147160f3117fac138",
+      "source_blob": "3b266132b48e3dc3f19e7f3c07504df8e4405458"
     },
     {
-      "bytes": 350400,
+      "bytes": 360220,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "b91aa54ac52784b96e1fb00fffe6e2842c9f1aa90afd2953b01cd92267986112",
-      "source_blob": "c6c26af4d0eb4c20449d2b7678b5579663cd28ef"
+      "sha256": "e2508e3691c1ca9d479c2a903885823bb1bdce096ae69e0bb4a20f4cab270791",
+      "source_blob": "9bef9ffbf37201adea5ed8164f3c9fa83000b7b8"
     }
   ],
   "github": "tavisrudd/icosahedral-cubic-pencil",
