@@ -4,9 +4,23 @@
 
 Tavis Rudd · December 2026
 
-[Manuscript (PDF)](icosahedral_cubic_pencil.pdf) · [TeX source](icosahedral_cubic_pencil.tex) · [Verification guide](verification/README.md)
+[Manuscript (PDF)](icosahedral_cubic_pencil.pdf) · [TeX source](icosahedral_cubic_pencil.tex) · [Verification guide](verification/README.md) · [Visual companion (PDF)](visual_proof/guide.pdf)
 
 **The cubic threefolds invariant under the icosahedral group A₅, acting irreducibly on ℙ⁴, form a pencil, spanned by the Segre cubic and the six-nodal conference cubic and containing the Fermat and Klein cubics. We prove that every member is the Pfaffian of a skew matrix of linear forms equivariant for the binary icosahedral group, as Ballard, Duncan and Zhang expected; this gives a second proof that the smooth members are A₅-unirational. A smooth member has exactly three such presentations, and the number three is arithmetic: the presentations form a torsor under the A₅-fixed part of the intermediate Jacobian, a group of order three with the Galois structure of the kernel of a three-isogeny of elliptic curves parametrized by the modular curve X₀(3). The same curves govern the whole pencil. The intermediate Jacobian of each smooth member is isogenous to the fifth power of one of them, and the Fermat and Klein cubics are exactly the members at two complex multiplication points of X₀(3).**
+
+## Visual companion
+
+Equivariant Pfaffian presentations and their three-isogeny arithmetic. Read the [print guide](visual_proof/guide.pdf) or the [interactive edition](visual_proof/interactive.html). For offline use, download the interactive HTML file and open it in a browser. `make -C visual_proof check` verifies these files.
+
+[![Cover. A cubic in the pencil and its three presentation parameters.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
+
+[![Plate 1. Pairings of six indices make a cubic Pfaffian.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
+
+[![Plate 2. A degree-three Pfaffian map gives three presentations away from branch points.](visual_proof/pages/page-3.png)](visual_proof/guide.pdf)
+
+[![Plate 3. The presentations form a three-point torsor without a preferred origin.](visual_proof/pages/page-4.png)](visual_proof/guide.pdf)
+
+[![Plate 4. The presentation map and a three-isogeny share the same translation character.](visual_proof/pages/page-5.png)](visual_proof/guide.pdf)
 
 ## Method
 
