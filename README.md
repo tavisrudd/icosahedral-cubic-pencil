@@ -14,13 +14,34 @@ Equivariant Pfaffian presentations and their three-isogeny arithmetic. Read the 
 
 [![Cover. A cubic in the pencil and its three presentation parameters.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
 
+<p>
+<a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
+<a href="#user-content-proof-plate-1"><img src="visual_proof/pages/page-2.png" width="150" alt="Go to proof plate 1"></a>
+<a href="#user-content-proof-plate-2"><img src="visual_proof/pages/page-3.png" width="150" alt="Go to proof plate 2"></a>
+<a href="#user-content-proof-plate-3"><img src="visual_proof/pages/page-4.png" width="150" alt="Go to proof plate 3"></a>
+<a href="#user-content-proof-plate-4"><img src="visual_proof/pages/page-5.png" width="150" alt="Go to proof plate 4"></a>
+</p>
+
+<details>
+<summary><strong>Show or hide all 4 plates</strong></summary>
+
+<a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
 [![Plate 1. Pairings of six indices make a cubic Pfaffian.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
+
+<a id="proof-plate-2" name="proof-plate-2"></a><a name="user-content-proof-plate-2"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
 [![Plate 2. A degree-three Pfaffian map gives three presentations away from branch points.](visual_proof/pages/page-3.png)](visual_proof/guide.pdf)
 
+<a id="proof-plate-3" name="proof-plate-3"></a><a name="user-content-proof-plate-3"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
 [![Plate 3. The presentations form a three-point torsor without a preferred origin.](visual_proof/pages/page-4.png)](visual_proof/guide.pdf)
 
+<a id="proof-plate-4" name="proof-plate-4"></a><a name="user-content-proof-plate-4"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
 [![Plate 4. The presentation map and a three-isogeny share the same translation character.](visual_proof/pages/page-5.png)](visual_proof/guide.pdf)
+
+</details>
 
 ## Method
 
