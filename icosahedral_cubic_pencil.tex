@@ -67,10 +67,11 @@ exactly three such presentations, and the number three is arithmetic: the
 presentations form a torsor under the \(A_5\)-fixed part of the intermediate
 Jacobian, a group of order three with the Galois structure of the kernel of a
 three-isogeny of elliptic curves parametrized by the modular curve
-\(X_0(3)\). The same curves govern the whole pencil. The intermediate Jacobian
-of each smooth member is isogenous to the fifth power of one of them, and the
-Fermat and Klein cubics are exactly the members at two complex multiplication
-points of \(X_0(3)\).
+\(X_0(3)\). The intermediate Jacobian is
+isogenous to the fifth power of one of these curves. We locate the Fermat
+and Klein cubics at two Galois orbits of CM points. For any finite list
+of nonzero rational parameters \(t\) up to sign, we prove that one suitably
+chosen prime distinguishes all the corresponding members by point count.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -160,14 +161,24 @@ construct a map between \(J(X_t)\) and \(E_z\) that realizes it.
 
 \begin{theoremC}[Proposition~\ref{prop:isogeny}, Proposition~\ref{prop:fermat}, Theorem~\ref{thm:klein}]
 For every smooth member over a field \(k\) of characteristic \(0\),
-\(J(X_t)\) is \(k\)-isogenous to \(R_z^5\). The member \(X_t\) is isomorphic to
-the Fermat cubic exactly when \(z=-3\), and to Klein's cubic exactly when
+\(J(X_t)\) is \(k\)-isogenous to \(R_z^5\). Over \(\kbar\), the member \(X_t\)
+is isomorphic to the Fermat cubic exactly when \(z=-3\), and to Klein's cubic exactly when
 \(z=5\pm8\sqrt{-11}\).
 \end{theoremC}
 
 Section~\ref{sec:special} also lists every member at which both curves have
 complex multiplication by orders of class number one, and shows that Klein's
 member reduces at the prime above \(11\) to a chordal member.
+
+How much of the member can we recover from the elliptic curve?
+Over \(\C\), the integral period with its \(A_5\)-action remembers the
+sign of \(t\). Its group is the index-two subgroup of \(\Gamma_0(3)\)
+acting evenly on the nonzero two-torsion
+(Theorem~\ref{thm:marked-period}). Over \(\Q\), given any finite list of
+distinct \(z=9/t^2\) with \(t\in\Q^\times\), we can choose one prime
+\(p\equiv2\pmod3\) at which the point counts distinguish every entry.
+Taking absolute deviations from \(1+p+p^2+p^3\) identifies exactly
+the pairs \(z,729/z\) present in the list (Theorem~\ref{thm:one-prime}).
 
 \subsection{The idea}
 
@@ -180,9 +191,12 @@ Theorem~B explains the number three. By Beauville, the linear Pfaffian
 presentations of a smooth cubic threefold correspond to rank-two instanton
 bundles, and by Iliev--Markushevich, Druel and Beauville the second Chern
 class embeds their moduli space as an open subset of the torsor
-\(J^{(2)}\) of Abel--Jacobi classes of degree two. An equivariant presentation
-is therefore an \(A_5\)-fixed point of a torsor under \(J(X_t)\), and the
-fixed points of an affine action are a torsor under the fixed subgroup.
+\(J^{(2)}\) of Abel--Jacobi classes of degree two. An equivariant presentation gives
+an \(A_5\)-fixed point. Conversely, no line or unordered pair of lines
+is fixed, so every fixed point lies in the instanton locus. The invariant
+bundle lifts to the binary cover (Lemma~\ref{lem:fixed-instantons}).
+The fixed points thus parametrize the presentations and form a torsor
+under the fixed subgroup.
 Theorem~A counts them, so \(|J(X_t)^{A_5}|=3\). Independently,
 \(J(X_t)^{A_5}\cong H^1(A_5,H_1(J,\Z))\) is constant over the connected smooth
 locus, which shows conceptually that no smooth member is a branch value
@@ -483,7 +497,8 @@ is a direct computation.
 \(\lambda_\omega\), the cubics \(s\), \(c\) and the generators of \(\BI\) are
 defined over \(\Z[\zeta_5,1/5]\), and \eqref{eq:pfaffian} is a polynomial
 identity with coefficients in \(\Z[\zeta_5,1/30]\), true in characteristic
-zero and therefore in that ring. The resultant and the discriminant are units
+zero and therefore in that ring. The resultant of the two forms in the Pfaffian map and the
+discriminant of the branch polynomial \((3t^2+1)(5t^2-9)\) are units
 there. So items~(1)--(4) hold over every field of characteristic \(p\ge7\);
 the reductions of \(N_0\) and \(N_\infty\) are linearly independent because
 the Pfaffian of no combination vanishes. In characteristic \(p\) the chordal
@@ -581,7 +596,7 @@ because a cover with monodromy \(S_3\) has no non-trivial automorphisms. A
 unique isomorphism is Galois-invariant, hence defined over \(\Q\).
 \end{proof}
 
-So for \(t\in k\) the presentations form the cubic étale algebra
+For \(t\in k\) off the branch locus the presentations correspond to the cubic étale algebra
 \(k[\rho]/(3\rho^3+9t\rho^2+9\rho-5t)\); the matrices themselves need the
 splitting field of \(V\), for instance \(k(\zeta_5)\).
 
@@ -713,11 +728,83 @@ and \(j(R_z)\) is non-constant, so its image is a dense open subset of a
 one-dimensional component.
 \end{proof}
 
-The parameter \(z\) records the three-isogeny \(R_z\to E_z\), a point of
-\(X_0(3)\). We do not determine the arithmetic group \(\Gamma\) of the
-component. The extent to which the member determines \(z\), and so by the
-Torelli theorem \cite{ClemensGriffiths} the extent to which the period map is
-injective, is the following.
+\subsection{What the marking remembers}
+
+The parameter \(z\) records the isogeny \(R_z\to E_z\). Its two lifts
+\(t,-t\) differ by an outer automorphism of \(A_5\). We first keep the
+action of the abstract group fixed. Thus an isomorphism of polarized
+Jacobians must commute with every element of \(A_5\).
+
+\begin{theorem}\label{thm:marked-period}
+In a suitable basis of the multiplicity space, the integral centralizer
+for the pencil in Proposition~\ref{prop:equivariant-siegel} is
+\[
+ \Gamma=\{g\in\Gamma_0(3):\operatorname{sgn}(g\bmod 2)=1\},
+\]
+where the sign is taken on the three nonzero vectors of \(\F_2^2\).
+The marked period map extends to an isomorphism
+\(\PP^1_t\simeq X(\Gamma)\) of compactified coarse curves. Allowing
+automorphisms of \(A_5\) gives the quotient \(\PP^1_z\simeq X_0(3)\).
+\end{theorem}
+
+\begin{proof}
+We use the relative six-axis construction and principal gluing packet of
+\emph{Integral Divisor Products on the Nonstandard \(A_5\)-Invariant
+Cubic Pencil} \cite[\S2]{RuddSixAxis2026}. Let \(\mathcal E\) be the
+elliptic curve on one axis, \(M_0=H_1(\mathcal E,\Z)\),
+\(\Lambda=\Z^\Omega/\Z\mathbf1\), and \(\kappa=6I-J_6\), where \(J_6\)
+is the all-ones matrix. The isogeny from the six axes identifies
+\[
+ N=\Lambda\otimes M_0\ \subset\ L=H_1(J(X_t),\Z)\
+ \subset\ N^\vee=\Lambda^\vee\otimes M_0
+\]
+with the tensor product pairing given by \(\kappa\) and the intersection
+form. The rational commutant in the symplectic group acts on the second
+factor. Why must an element preserving \(L\) already preserve \(M_0\)?
+For distinct coordinate classes \(e,e'\) we have \(\kappa(e,e')=-1\).
+Contraction against \(-e'\) carries \(L\) into \(M_0\) and sends
+\(e\otimes m\) to \(m\). Apply it to \(e\otimes gm\) for \(m\in M_0\).
+This gives integrality, and \(\det g=1\).
+
+It remains to preserve \(L/N\). Omitting one axis gives inverse Gram
+matrix \((I+J_5)/6\), so only two primes enter. At three the kernel
+is the coefficient discriminant modulo three tensored with a line
+in \(M_0/3M_0\). Choose an integral symplectic basis putting that line
+first. Its stabilizer is \(\Gamma_0(3)\). At two the kernel is a
+golden graph \(\{(x,\omega x)\}\) on the two copies of the coefficient
+discriminant, where \(\omega^2+\omega+1=0\) in its endomorphism field
+\(\F_4\). For \(g\) with rows \((a,b),(c,d)\), preservation says
+\[
+ c+d\omega=\omega(a+b\omega)
+ \quad\Longleftrightarrow\quad c=b,\quad d=a+b\pmod 2.
+\]
+The three invertible solutions are the even permutations. In particular
+the translation by one exchanges the two graphs. An outer relabelling
+acts on the coefficient field by Frobenius and exchanges them too.
+Pairing it with any odd reduction in \(\Gamma_0(3)\) preserves the lattice.
+This accounts for the full normalizer since \(A_5\) has just one
+nontrivial outer automorphism and inner automorphisms fix the period.
+
+To check the degree, project the marked period to \(j(\mathcal E)\).
+The projection on \(X(\Gamma)\) has degree
+\([\SL_2(\Z):\Gamma]=4\cdot2=8\), by reduction at three and two.
+The cubic--modular resolvent theorem of \cite{RuddResolvent2026}
+identifies the \emph{actual} norm axis. In its notation,
+\[
+ T=81t^2=729/z,\qquad
+ j(\mathcal E)=(T+27)(T+3)^3/T.
+\]
+Thus the composite already has degree eight. The period extends over
+the missing points by finiteness over the compactified \(j\)-line
+and has degree one. The deck involution \(t\mapsto-t\) now gives the
+asserted quotient. The coordinate change \(T=729/z\) reverses the
+choice of elliptic endpoint. It does not identify Fricke partners
+on the quotient.
+\end{proof}
+
+Forgetting the subgroup altogether is a different question. By
+Torelli \cite{ClemensGriffiths} it amounts to asking when the cubics
+are isomorphic.
 
 \begin{proposition}\label{prop:z-determined}
 Let \(X_t\) and \(X_{t'}\) be smooth members over \(\C\) with
@@ -850,6 +937,7 @@ The curve \(R_z\) has the two sections over \(\Q(h)\)
 \end{align*}
 whose origin is explained in Remark~\ref{rem:p2-origin}.
 
+\needspace{12\baselineskip}
 \subsection{The torsor theorem}
 
 \needspace{12\baselineskip}
@@ -990,9 +1078,10 @@ computes \(J^{A_5}\). Then \(|J^{A_5}|=3\) selects the golden points.
 \subsection{\texorpdfstring{Complex multiplication points of \(X_0(3)\)}{Complex multiplication points of X0(3)}}
 
 \begin{proposition}\label{prop:cm-table}
-The points of \(X_0(3)\) at which \(R_z\) and \(E_z\) both have complex
+The noncuspidal points of \(X_0(3)\) at which both elliptic curves have complex
 multiplication by orders of class number one are exactly the values of \(z\)
-in Table~\ref{tab:cm}.
+in Table~\ref{tab:cm}. At \(z=-27\) we use the modular invariants
+\(j=0\) at both ends, since the displayed models are singular.
 \end{proposition}
 
 \begin{proof}
@@ -1007,8 +1096,7 @@ discriminants this leaves the pairs \(-3/{-3}\), \(-12/{-12}\), \(-3/{-27}\),
 
 \begin{table}[ht]
 \centering
-\caption{The members at which both curves of the three-isogeny
-\(R_z\to E_z\) have complex multiplication by orders of class number one: the
+\caption{The modular points at which both ends of the three-isogeny have complex multiplication by orders of class number one: the
 discriminants of the two orders, \(t^2=9/z\), and the member. The last pair
 satisfies \(81w^2+46w+9=0\) with \(w=t^2\).}
 \label{tab:cm}
@@ -1031,6 +1119,9 @@ the Fricke image \(729/z\) is the complex conjugate of \(z\). By Proposition~\re
 \(J(X_t)\) isogenous to the fifth power of a CM elliptic curve.
 
 \subsection{The Fermat cubic}
+
+In the classifications of the Fermat and Klein members we work over
+an algebraic closure.
 
 \begin{proposition}\label{prop:fermat}
 The member \(X_t\) is isomorphic to the Fermat cubic if and only if \(z=-3\),
@@ -1148,6 +1239,188 @@ Prop.~5.7 and Rem.~5.8, do not depend on that lemma.
 
 
 
+\section{Recovering a rational member from one point count}\label{sec:recover}
+
+Suppose we know that the member belongs to a finite list. Can we
+choose one prime, before seeing the count, at which every entry has
+a different number of points? Here the sign of the deviation from
+\(\#\PP^3(\F_p)\) matters.
+
+\begin{theorem}\label{thm:one-prime}
+Let \(S\) be any finite set of nonzero rational squares \(z=9/t^2\).
+For a set of primes \(p\equiv2\pmod3\) of positive lower density,
+all the members have good reduction and the integers
+\[
+ b_p(z)=\frac{\#\PP^3(\F_p)-\#X_t(\F_p)}{5p}=a_p(R_z)
+\]
+are distinct on \(S\). At the same primes,
+\[
+ |b_p(z)|=|b_p(w)|\quad\Longleftrightarrow\quad
+ w\in\{z,729/z\}\qquad(z,w\in S).
+\]
+Conversely, Fricke partners have equal absolute traces at every common
+good prime of the elliptic curves. Thus the sequence of counts at almost
+all primes \(p\equiv2\pmod3\) determines \(z\), and absolute deviations
+determine its Fricke orbit.
+\end{theorem}
+
+The two choices of \(t\) give isomorphic cubics over \(\Q\).
+The equality defining \(b_p\) holds at common good primes
+by Proposition~\ref{prop:isogeny} and smooth proper base change. Indeed the third Frobenius polynomial
+of a smooth cubic threefold is the first of its Fano surface with
+variable multiplied by \(p\) \cite[Thm.~4.1]{DLR2017}, and the Albanese
+gives the same first polynomial. The trace formula gives the stated sign.
+
+For example, take \(z=1,9,729\). At \(p=17\) the three traces are
+\(-3,-6,3\), respectively. The two extremes of the list are Fricke
+partners. Their counts lie on opposite sides of \(\#\PP^3(\F_{17})\)
+at the same distance.
+
+The proof has two parts. First we find the unavoidable collisions of
+absolute traces. Then we make all the corresponding quadratic twists
+change sign at once. Throughout, rationality of \(t\) is essential.
+For example, over a common finite extension the CM rows \(27\) and
+\(-3\) of Table~\ref{tab:cm} give isogenous elliptic curves since
+their orders lie in the same imaginary quadratic field.
+
+\begin{lemma}\label{lem:fricke-only}
+For nonzero rational squares \(z,w\), the curves \(R_z,R_w\)
+are geometrically isogenous exactly when \(w=z\) or \(w=729/z\).
+In the second case \(R_w\) is the quadratic twist of \(E_z\) by
+\[
+ D_z=\left(\frac{3}{z}\right)^2\frac{5z-729}{z-5},
+ \qquad [D_z]=[5]\quad\text{in }\Q_2^\times/\Q_2^{\times2}.
+\]
+\end{lemma}
+
+\begin{proof}
+Substitution in the short equations multiplies the two coefficients
+of \(E_z\) by \(D_z^2,D_z^3\). The ratio in \(D_z\) is
+\(5-704/(z-5)\), congruent to \(5\bmod 8\) since \(v_2(z-5)\le2\)
+for a square. This proves sufficiency and the local assertion.
+
+For necessity, neither curve has CM. Otherwise both ends of its
+three-isogeny would have rational CM invariants and hence occur in
+Table~\ref{tab:cm}, which contains no rational square. Also
+\[
+ j(R_z)-1728=(z^2+18z-27)^2/z.
+\]
+Thus the discriminant is square, since \(c_6^2=(j-1728)\Delta\).
+Galois acts evenly on the three nonzero two-torsion points.
+This property passes across odd isogenies.
+
+Suppose the curves are geometrically isogenous. A generator of their
+geometric Hom group has cyclic kernel, since a noncyclic kernel contains
+the full \(q\)-torsion for some prime \(q\) and permits division by
+\([q]\). Galois acts on this rank-one group by signs. The kernel is
+therefore rational, giving a rational cyclic isogeny of degree \(n\)
+from \(R_z\) to a curve of invariant \(j(R_w)\).
+We use the rational cyclic isogeny classification
+\cite[Thm.~9.5 and Table~4]{Lozano}. Its allowed multiples of three
+are \(3,6,9,12,15,21,27\).
+
+\emph{Removing factors prime to three.}
+If \(n\) is even, take its two-power part first. Both ends of this
+part have even Galois action on two-torsion, by the odd remaining
+degree. Each has a rational two-line and hence full rational two-torsion.
+Extend the chain by one rational two-isogeny at each end, avoiding
+the dual of the adjacent edge. The composite is cyclic. Indeed, at
+each step the image of the initial two-torsion is the preceding dual
+kernel, so it cannot be killed by a different edge. This gives a
+cyclic subgroup of order eight and, by transporting the original
+three-line to the new start, one of order three. Their product would
+give degree \(24\).
+
+A prime \(q\ge5\) dividing \(n\) would give degree \(3q\), hence
+\(15\) or \(21\). The reduced denominators of the four \(j\)'s for
+each degree in \cite[Table~4]{Lozano} have respective two-adic
+valuations \(1,3,5,15\) and \(3,1,21,7\). Then \(v_2(j-1728)\)
+is odd, impossible.
+
+\emph{Uniqueness of the three-line.}
+At any vertex of this odd chain choose a rational three-line.
+Its modular parameter \(v\) gives the model \(R_v\) up to quadratic
+twist, by Proposition~\ref{prop:hauptmodul}. The formula for \(j-1728\)
+shows that \(v\) is square. A second rational line would give a second
+rational root of the three-division polynomial, a condition unchanged
+by twisting. Write \(S_0=v+27\) and \(x=3(v-5)(S_0+u)\).
+Removing the known root \(u=0\) and the leading coefficient from
+\(3x^4+6Ax^2+12Bx-A^2\) for \(y^2=x^3+Ax+B\) gives
+\[
+ u^3+4S_0(u^2+36u+432)=0,\qquad
+ vu^3=S_0(u+36)^3.
+\]
+Thus \(729/v+27=(3u/(u+36))^3\), giving a rational point with
+\(Y\ne0\) on \(Y^2=U^3-27\).
+
+For completeness, translate \(U=X+3\). The two-isogeny descent
+\cite[\S X.4]{SilvermanAEC} uses the two right sides
+\(X(X^2+9X+27)\) and \(X(X^2-18X-27)\). The images under the
+square class of \(X\) are supported on \(-1,3\), with the point
+\((0,0)\) mapping to the class of the linear coefficient.
+The first image is \(\{1,3\}\) by positivity. The second contains
+\(\{1,-3\}\). Class \(-1\) requires coprime integers \(M,e\) with
+\(N^2=-M^4-18M^2e^2+27e^4\). Reduction modulo three forces
+\(3\mid M\), making the right side of valuation three. Thus the
+product of the image sizes is \(4=4\cdot2^{\mathrm{rank}}\).
+Reduction at five and seven gives orders six and twelve, respectively.
+The three-division polynomial \(3U(U^3-108)\) gives no rational
+three-torsion. Only infinity and \((3,0)\) remain.
+
+This excludes a cyclic path of length two at three, whose middle
+vertex would have two rational lines. Hence \(n=1\) or \(3\).
+Uniqueness of the line at the target identifies its marked isogeny
+with the original one or its dual, giving \(w=z\) or \(729/z\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:one-prime}]
+Fix a prime \(\ell\), write \(G=\Gal(\overline\Q/\Q)\), and let
+\(f_z\) be the trace on the rational \(\ell\)-adic Tate module of \(R_z\).
+On every open subgroup \(U\subset G\) these representations remain
+absolutely irreducible by semisimplicity and the endomorphism theorem
+of Faltings \cite{Faltings}, since the curves have no CM.
+For curves in different Fricke orbits the restrictions are inequivalent
+by the same theorem and Lemma~\ref{lem:fricke-only}.
+
+No \(f_z\) vanishes on an open coset \(gU\). Indeed the matrices of
+\(U\) span the full matrix algebra by irreducibility over
+\(\overline{\Q}_\ell\), and taking trace against the invertible matrix
+of \(g\) is a nonzero linear functional. Likewise neither
+\(f_z+f_w\) nor \(f_z-f_w\) vanishes on any open coset for different
+orbits. The joint span is then the product of the two matrix algebras,
+by the semisimple algebra theorem applied to the image of the group
+algebra on the sum of the two inequivalent simple modules.
+
+For a Fricke pair, \(f_{729/z}=\chi_{D_z}f_z\), where \(\chi_D\)
+is the quadratic character for \(D\). All these characters and
+\(\chi_{-3}\) take value \(-1\) on a single element of \(G\).
+Indeed \(5\) and \(-3\) define the same unramified quadratic extension
+of \(\Q_2\), so take a lift of Frobenius in a decomposition group
+at two. In the resulting nonempty open set of simultaneous minus
+signs, remove the finitely many trace zero sets and the equality
+sets up to sign for distinct orbits. Each is closed with empty
+interior by the preceding paragraph. The remaining open set contains
+a coset of an open normal subgroup and all its conjugates. Chebotarev
+gives a positive-density set of primes in that finite quotient.
+Discarding finitely many bad primes proves the assertion.
+\end{proof}
+
+\begin{remark}\label{rem:lookup}
+For a height bound on \(h=3/t\), list its positive reduced fractions
+and square them. Test successive good primes \(p\equiv2\pmod3\) on
+the elliptic equations until the signed traces separate the list
+and the absolute traces separate its Fricke orbits. This terminates
+by Theorem~\ref{thm:one-prime}. One count then suffices. The prime
+may be large. The rational three-line makes the two diagonal entries
+of Frobenius modulo three opposite, so every trace is divisible by
+three. Hasse's bound gives
+\[
+ |S|\le 2\lfloor 2\sqrt p/3\rfloor+1.
+\]
+No fixed finite set of primes works without a height bound, since
+one may vary a rational parameter in the same good residue classes.
+\end{remark}
+
 \section{Conclusion and open problems}\label{sec:open}
 
 One invariant, \(H^1(A_5,H_1(J,\Z))\), counts the equivariant Pfaffian
@@ -1162,25 +1435,23 @@ and their reductions.
 Two boundaries should be kept in view. The existence of presentations is
 proved by computation, not by the torsor argument, which counts them once one
 is known. And Theorem~B identifies Galois modules and torsor classes without a
-geometric map behind them. The argument does not use the icosahedral group
-beyond two features: \(A_5\) fixes no line and no pair of lines of the cubic,
-and \(H^3(X,\Q)\) has no invariants. For any finite group with these two
-properties acting on a smooth cubic threefold, the same proof shows that the
-presentations equivariant for a Schur cover of \(G\), if there are any, form a
-torsor under \(H^1(G,H_1(J,\Z))\).
+geometric map behind them. Two geometric features enter the count.
+The group fixes no line or unordered pair of lines of the cubic, and
+\(H^3(X,\Q)\) has no invariants. Passing from invariant bundles to
+equivariant presentations also uses the absence of nontrivial characters
+of the binary group.
 
 \begin{enumerate}[label=\arabic*.]
-\item \emph{A geometric mechanism.} Construct an isogeny carrying
+\item \emph{A geometric mechanism.} Construct a homomorphism carrying
   \(J(X_t)^{A_5}\) onto \(\ker\phihat\), and a correspondence between
   presentations and lines of \(X_t\) that explains why the section \(P_2\)
   appears in Theorem~B(iii). The Mordell--Weil lattice of \(R_z\) over \(\Q(h)\),
   and whether \(P_1\) and \(P_2\) generate it, is the natural place to start.
-\item \emph{Equivariant Torelli.} By Proposition~\ref{prop:z-determined}, the
+\item \emph{Forgetting the action.} By Proposition~\ref{prop:z-determined}, the
   member determines \(z\) unless \(\Aut(X_t)\) has several conjugacy classes of
   irreducible subgroups \(A_5\), as Klein's cubic has. Is
-  \(\Aut(X_t)=A_5\) for every member other than the Fermat and Klein cubics,
-  for instance at \(z=27\)? What is the arithmetic group \(\Gamma\) of
-  Proposition~\ref{prop:equivariant-siegel}?
+  \(\Aut(X_t)=A_5\) for every smooth member other than the Fermat and Klein cubics,
+  for instance at \(z=27\)?
 \item \emph{Klein's cubic at \(11\).} Does the Weil representation of
   \(\PSL_2(\F_{11})\) reduce, compatibly with Proposition~\ref{prop:klein-11},
   to the stabilizer of a conic in \(\PGL_2(\F_{11})\), and is the singular
@@ -1302,7 +1573,7 @@ trusted executions of exact polynomial arithmetic; irreducibility claims rest
 on their factorization over the stated field. The randomized independent check
 of Theorem~\ref{thm:pfaffian} uses a fixed seed.
 
-\begin{table}[ht]
+\begin{table}[H]
 \centering
 \caption{Evidence for the computational statements.}
 \label{tab:evidence}
@@ -1322,6 +1593,7 @@ Proposition~\ref{prop:hauptmodul}, Proposition~\ref{prop:cm-table} &
 \texttt{modular/modular.py}: identities, \(q\)-expansions to \(q^{41}\), the
 class-number-one search \\
 Proposition~\ref{prop:fermat} (location) & \texttt{modular/fermat.py} \\
+Example after Theorem~\ref{thm:one-prime} & \texttt{modular/reconstruct.py}, elliptic counts and smoothness at \(17\) \\
 Point counts after Proposition~\ref{prop:isogeny} &
 \texttt{modular/pointcount.py}, brute force over \(\F_p\), \(p\le23\);
 evidence, not proof \\
@@ -1349,6 +1621,7 @@ arguments, computations, code, and cited sources, reviewed and edited all
 AI-assisted material, and assumes responsibility for all content.
 
 \begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
 \raggedright
 
 \bibitem{ACMV}
@@ -1404,6 +1677,12 @@ S.~Druel,
 de Chern \(c_1=0\), \(c_2=2\) et \(c_3=0\) sur la cubique de \(\PP^4\),
 \newblock \emph{Int. Math. Res. Not.} \textbf{2000} (2000), 985--1004.
 
+\bibitem{Faltings}
+G.~Faltings,
+\newblock Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern,
+\newblock \emph{Invent. Math.} \textbf{73} (1983), 349--366.
+Erratum, \textbf{75} (1984), 381.
+
 \bibitem{FaltingsChai}
 G.~Faltings and C.-L.~Chai,
 \newblock \emph{Degeneration of Abelian Varieties},
@@ -1425,6 +1704,12 @@ A.~Iliev and D.~Markushevich,
 \newblock The Abel--Jacobi map for a cubic threefold and periods of Fano
 threefolds of degree 14,
 \newblock \emph{Doc. Math.} \textbf{5} (2000), 23--47.
+
+\bibitem{Lozano}
+\'A.~Lozano-Robledo,
+\newblock On the field of definition of \(p\)-torsion points on elliptic
+curves over the rationals,
+\newblock \emph{Math. Ann.} \textbf{357} (2013), 279--305.
 
 \bibitem{MatsumuraMonsky}
 H.~Matsumura and P.~Monsky,

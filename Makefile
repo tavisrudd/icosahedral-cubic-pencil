@@ -24,6 +24,7 @@ evidence:
 	cd verification/theorem-a && $(UVPY) theorem_a.py --check
 	cd verification/theorem-a && $(UVPY) check_modp.py | cmp - check_modp.json
 	cd verification/modular && for f in modular fermat lattice cm27; do $(UVPY) $$f.py | cmp - $$f.json || exit 1; done
+	cd verification/modular && $(UVPY) reconstruct.py --h 1 3 27 --limit 17 --count 4965 | cmp - reconstruct.json
 	cd verification/modular && $(UVNP) pointcount.py | cmp - pointcount.json
 	cd verification/klein && $(UVPY) klein.py | cmp - klein.json
 	cd verification/klein && $(UVNP) klein_count.py | cmp - klein_count.json

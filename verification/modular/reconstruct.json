@@ -1,0 +1,27 @@
+{
+  "decoded_z": "729",
+  "prime": 17,
+  "rows": [
+    {
+      "count": 5475,
+      "h": "1",
+      "residue": 1,
+      "trace": -3,
+      "z": "1"
+    },
+    {
+      "count": 5730,
+      "h": "3",
+      "residue": 3,
+      "trace": -6,
+      "z": "9"
+    },
+    {
+      "count": 4965,
+      "h": "27",
+      "residue": 10,
+      "trace": 3,
+      "z": "729"
+    }
+  ]
+}

@@ -21,3 +21,37 @@ program and compares its output with the stored certificate byte for byte.
 
 Programs without `--check` print their certificate; compare with the stored `.json` or `.out` file.
 Trust boundary: SymPy and PARI/GP polynomial arithmetic and factorization are trusted executions.
+
+## Recover a member from a finite list
+
+Work in `verification/modular`. Specify the candidate values of h = 3/t
+or replace `--h 1 3 27` by `--height H` for all positive reduced fractions
+with numerator and denominator at most H. Opposite signs represent the
+same z = h². First run without `--count` to select a prime. Then supply
+the projective count at that prime with the same candidate list.
+
+```sh
+uv run --no-project --with sympy==1.14.0 python -I reconstruct.py --h 1 3 27 --limit 17
+uv run --no-project --with sympy==1.14.0 python -I reconstruct.py --h 1 3 27 --limit 17 --count 4965 | cmp - reconstruct.json
+```
+
+At p = 17 the counts for z = 1, 9, 729 are 5475, 5730, 4965.
+The signed traces are −3, −6, 3. The absolute traces identify the
+Fricke pair 1 and 729. The direct cubic counts in `pointcount.json`
+provide an independent check at residues h = 1, 3, 10.
+
+The program scans primes from 7 through the inclusive limit with
+p ≡ 2 mod 3. It skips poles and excluded elliptic parameters, sums
+the quadratic character of the cubic on the right of the elliptic
+equation, and requires distinct traces and distinct absolute traces
+across different Fricke orbits. It checks smoothness of the cubic
+threefolds by reducing the five partial derivatives times every
+degree-four monomial over the prime field. Rank 210 means the entire
+degree-six piece of the polynomial ring belongs to the Jacobian ideal,
+so there is no projective singularity. Conversely, for smooth reduction
+the five quadrics form a regular sequence with quotient Hilbert series
+(1 + x)⁵, so degree six suffices. The trace formula then applies by
+smooth proper base change. Output is a lookup table for the given
+list only. Failure through the limit makes no assertion about larger
+primes. The finite example illustrates the theorem, whose proof uses
+no search.
