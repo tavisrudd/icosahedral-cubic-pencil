@@ -10,20 +10,22 @@ Tavis Rudd · December 2026
 
 ## Visual companion
 
-Equivariant Pfaffian presentations and their three-isogeny arithmetic. Read the [print guide](https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf).
+Why are there three presentations of a smooth cubic? Follow the three roots to an elliptic curve, then fold the point counts at p = 17 to see what distinguishes a Fricke pair. Read the [print guide](https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf).
 
 [![Cover. A cubic in the pencil and its three presentation parameters.](visual_proof/pages/page-1.png)](https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf)
 
 <p>
 <a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
-<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=2"><img src="visual_proof/pages/page-2.png" width="150" alt="Go to proof plate 1"></a>
-<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=3"><img src="visual_proof/pages/page-3.png" width="150" alt="Go to proof plate 2"></a>
-<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=4"><img src="visual_proof/pages/page-4.png" width="150" alt="Go to proof plate 3"></a>
-<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=5"><img src="visual_proof/pages/page-5.png" width="150" alt="Go to proof plate 4"></a>
+<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=2"><img src="visual_proof/pages/page-2.png" width="128" alt="Go to proof plate 1"></a>
+<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=3"><img src="visual_proof/pages/page-3.png" width="128" alt="Go to proof plate 2"></a>
+<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=4"><img src="visual_proof/pages/page-4.png" width="128" alt="Go to proof plate 3"></a>
+<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=5"><img src="visual_proof/pages/page-5.png" width="128" alt="Go to proof plate 4"></a>
+<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=6"><img src="visual_proof/pages/page-6.png" width="128" alt="Go to proof plate 5"></a>
+<a href="https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=7"><img src="visual_proof/pages/page-7.png" width="128" alt="Go to proof plate 6"></a>
 </p>
 
 <details>
-<summary><strong>Show or hide all 4 plates</strong></summary>
+<summary><strong>Show or hide all 6 plates</strong></summary>
 
 <a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
@@ -40,6 +42,14 @@ Equivariant Pfaffian presentations and their three-isogeny arithmetic. Read the 
 <a id="proof-plate-4" name="proof-plate-4"></a><a name="user-content-proof-plate-4"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
 [![Plate 4. The presentation map and a three-isogeny share the same translation character.](visual_proof/pages/page-5.png)](https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=5)
+
+<a id="proof-plate-5" name="proof-plate-5"></a><a name="user-content-proof-plate-5"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 5. An even cycle fixes the golden slope and a swap exchanges the two gluings. Four lines with two choices each give degree eight.](visual_proof/pages/page-6.png)](https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=6)
+
+<a id="proof-plate-6" name="proof-plate-6"></a><a name="user-content-proof-plate-6"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 6. At p = 17 the counts 4965 and 5475 fold onto the same distance from 5220, while 5730 stays separate.](visual_proof/pages/page-7.png)](https://tavisrudd.github.io/icosahedral-cubic-pencil/visual_proof/guide.pdf#page=7)
 
 </details>
 
