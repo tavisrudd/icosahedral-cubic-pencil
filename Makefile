@@ -18,6 +18,8 @@ check: hashes evidence manuscript warnings
 
 hashes:
 	cd verification && for d in dictionary theorem-a modular klein universal-section prime11; do (cd $$d && sha256sum -c --quiet SHA256SUMS) || exit 1; done
+	sha256sum -c --quiet verification/SHA256SUMS
+	grep -qF "$$(sha256sum verification/SHA256SUMS | cut -d' ' -f1)" $(SOURCE)
 
 evidence:
 	cd verification/dictionary && $(UVPY) dictionary.py --check

@@ -20,7 +20,40 @@ program and compares its output with the stored certificate byte for byte.
 | `prime11`            | `prime11.py`       | Klein's member reduces at the prime above 11 to a chordal member; 2s + 7c is one such reduction             | `python3 -I prime11.py --check`                                                        |
 
 Programs without `--check` print their certificate; compare with the stored `.json` or `.out` file.
-Trust boundary: SymPy and PARI/GP polynomial arithmetic and factorization are trusted executions.
+
+## What each statement rests on
+
+The computations are exact unless stated otherwise. The SymPy computations (SymPy 1.14.0, NumPy 2.5.4)
+and the PARI/GP computations (PARI/GP 2.17.3) are trusted executions of exact polynomial arithmetic.
+Irreducibility claims rest on their factorization over the stated field. Statements are named by their
+labels in the LaTeX source.
+
+| Statement                                                                                                   | Evidence                                                                                                                                                                                                                                        |
+|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| invariance of s and c; dimension of invariant cubics; the model identity; `eq:discriminant`; Fricke identity | `dictionary/dictionary.py`                                                                                                                                                                                                                      |
+| `thm:pfaffian` (1)–(4), `tab:fibres`                                                                        | `theorem-a/theorem_a.py`, over ℚ(ζ₅); independent check `theorem-a/check_modp.py` over seven primes by a different method (the group as 120 explicit matrices, the Hom space by linear algebra, Pfaffians fitted to s, c at random points, with a fixed seed) |
+| `prop:hauptmodul`, `prop:cm-table`                                                                          | `modular/modular.py`: identities, q-expansions to q⁴¹, the class-number-one search                                                                                                                                                              |
+| `prop:fermat` (location)                                                                                    | `modular/fermat.py`                                                                                                                                                                                                                             |
+| the example after `thm:one-prime`                                                                           | `modular/reconstruct.py`, elliptic counts and smoothness at 17                                                                                                                                                                                  |
+| the point counts after `prop:isogeny`                                                                       | `modular/pointcount.py`, brute force over 𝔽_p for p ≤ 23; evidence, not proof                                                                                                                                                                   |
+| `prop:golden`; the member z = 27                                                                            | `modular/lattice.py`, `modular/cm27.py`, Smith normal forms in the six-axis lattice model                                                                                                                                                       |
+| `thm:klein` (location)                                                                                      | `klein/klein.py`, over ℚ(ζ₁₁); independent check `klein/klein_count.py` (point counts over 𝔽₂₃ and 𝔽₃₁)                                                                                                                                         |
+| `thm:torsor` (iii), the sections P₁ and P₂                                                                  | `universal-section/generic.gp`, `sections.gp`, `specialize.gp`, over ℚ(h), ℚ(ρ) and at h = 3, 7                                                                                                                                                 |
+| `prop:klein-11`                                                                                             | `prime11/prime11.py`                                                                                                                                                                                                                            |
+
+The proof of `thm:torsor` (i)–(ii) uses the imported results on instanton bundles on a smooth cubic
+threefold over ℂ listed in the section that proves it, and the Galois-equivariant model of the
+intermediate Jacobian of Achter, Casalaina-Martin and Vial. No program here checks them.
+In characteristic zero, Theorem A and Theorem B (i)–(ii) use nothing from the companion papers:
+`prop:no-smooth-branch` shows directly that the branch members are singular. `prop:isogeny` rests on the
+edge maps of *Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for the Symmetric Fifth
+Power of an Elliptic Curve*.
+
+## Evidence manifest
+
+The paper prints the SHA-256 of `SHA256SUMS` in this directory, which lists this guide and every program
+and certificate. It does not list the manuscript or its PDF. `make hashes` checks the list and compares
+its hash with the one in the paper.
 
 ## Recover a member from a finite list
 

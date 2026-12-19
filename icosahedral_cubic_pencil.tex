@@ -209,20 +209,15 @@ part. So the character of \(J(X_t)^{A_5}\) is the quadratic character of the
 discriminant of the fibre cubic of Theorem~A, which is
 \(-3(z-5)(z+27)\) up to squares. That is the character of \(\ker\phihat\).
 
-\subsection{Strategy and trust boundary}
+\subsection{Strategy}
 
-The identities behind Theorem~A, the location of the Fermat and Klein
-members, and Theorem~B(iii) are proved by exact computation; Theorem~A and
-the Klein location are also checked independently by a second method
-(Appendix~\ref{sec:verification}). The proof of Theorem~B(i)--(ii) uses
-three imported results on instanton bundles on a smooth cubic threefold over
-\(\C\), listed as~\ref{imp:beauville}--\ref{imp:blowup} in
-Section~\ref{sec:torsor}, and the Galois-equivariant model of the
-intermediate Jacobian of Achter, Casalaina-Martin and Vial \cite{ACMV}. In
-characteristic zero, Theorem~A and Theorem~B(i)--(ii) use nothing from the
-companion papers: Proposition~\ref{prop:no-smooth-branch} shows directly that
-the branch members are singular. Proposition~\ref{prop:isogeny} rests on the
-edge maps of \cite{RuddSelmer2026}.
+We prove the identities behind Theorem~A, Theorem~B(iii) and the location of
+the Fermat and Klein members by exact computation
+(Appendix~\ref{sec:verification}).
+Theorem~B(i)--(ii) combines the count in Theorem~A with three known results
+on instanton bundles, listed in Section~\ref{sec:torsor}, and the
+Galois-equivariant model of the intermediate Jacobian \cite{ACMV}. The isogeny
+in Theorem~C comes from the edge maps of \cite{RuddSelmer2026}.
 
 \subsection{Earlier work}
 
@@ -1565,51 +1560,22 @@ Groups for All but Finitely Many Rational \(j\)-Invariants}
 \appendix
 \section{Verification}\label{sec:verification}
 
-The computations below are exact unless stated otherwise. Every certificate
-directory carries a list of SHA-256 hashes, and the replay commands are in
-the verification guide of the repository. The SymPy computations
-(SymPy~1.14.0, NumPy~2.5.4) and the PARI/GP computations (PARI/GP~2.17.3) are
-trusted executions of exact polynomial arithmetic; irreducibility claims rest
-on their factorization over the stated field. The randomized independent check
-of Theorem~\ref{thm:pfaffian} uses a fixed seed.
-
-\begin{table}[H]
-\centering
-\caption{Evidence for the computational statements.}
-\label{tab:evidence}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.54\textwidth}@{}}
-\toprule
-Statement & Evidence \\
-\midrule
-Invariance of \(s,c\); dimension of invariant cubics; the model identity;
-\eqref{eq:discriminant}; the Fricke identity &
-\texttt{dictionary/dictionary.py} \\
-Theorem~\ref{thm:pfaffian}(1)--(4), Table~\ref{tab:fibres} &
-\texttt{theorem-a/theorem\_a.py}, over \(\Q(\zeta_5)\); independent check
-\texttt{check\_modp.py} over seven primes by a different method (the group as
-\(120\) explicit matrices, the Hom space by linear algebra, Pfaffians fitted
-to \(s,c\) at random points) \\
-Proposition~\ref{prop:hauptmodul}, Proposition~\ref{prop:cm-table} &
-\texttt{modular/modular.py}: identities, \(q\)-expansions to \(q^{41}\), the
-class-number-one search \\
-Proposition~\ref{prop:fermat} (location) & \texttt{modular/fermat.py} \\
-Example after Theorem~\ref{thm:one-prime} & \texttt{modular/reconstruct.py}, elliptic counts and smoothness at \(17\) \\
-Point counts after Proposition~\ref{prop:isogeny} &
-\texttt{modular/pointcount.py}, brute force over \(\F_p\), \(p\le23\);
-evidence, not proof \\
-Proposition~\ref{prop:golden}; the member \(z=27\) &
-\texttt{modular/lattice.py}, \texttt{modular/cm27.py}, Smith normal forms in
-the model of \cite{RuddSixAxis2026} \\
-Theorem~\ref{thm:klein} (location) & \texttt{klein/klein.py}, over
-\(\Q(\zeta_{11})\); independent check \texttt{klein/klein\_count.py} (point
-counts over \(\F_{23}\), \(\F_{31}\)) \\
-Theorem~\ref{thm:torsor}(iii), the sections \(P_1,P_2\) &
-\texttt{universal-section/generic.gp}, \texttt{sections.gp},
-\texttt{specialize.gp}, over \(\Q(h)\), \(\Q(\rho)\) and at \(h=3,7\) \\
-Proposition~\ref{prop:klein-11} & \texttt{prime11/prime11.py} \\
-\bottomrule
-\end{tabular}
-\end{table}
+Exact computation supplies the identities behind Theorem~A, Theorem~B(iii),
+the location of the Fermat and Klein members, and
+Propositions~\ref{prop:hauptmodul}, \ref{prop:golden}, \ref{prop:cm-table}
+and~\ref{prop:klein-11}. These SymPy and PARI/GP runs are trusted, not checked
+by a proof assistant. Theorem~A and the Klein location are also checked by a
+second method. The point counts after Proposition~\ref{prop:isogeny} are
+evidence, not proof. In characteristic zero, Theorem~A and
+Theorem~B(i)--(ii) use nothing from the companion papers. The file
+\nolinkurl{verification/README.md} in the
+\href{https://github.com/tavisrudd/icosahedral-cubic-pencil}{paper repository}
+gives the evidence for each statement, and \texttt{make evidence} replays it.
+The evidence files are listed in \nolinkurl{verification/SHA256SUMS}, whose
+SHA-256 is
+\begin{center}
+\small\texttt{f1cb8c0c3dc8cb58902efa21c4d8d27d87084e5b3bc909105a79b34341cfd471}.
+\end{center}
 
 \section*{AI assistance disclosure}
 
