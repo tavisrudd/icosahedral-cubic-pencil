@@ -1,0 +1,2877 @@
+% Reader notation for icosahedral-cubic-pencil. Read as data by the Reader and reader_audit.py; never input into the manuscript.
+% Scope IDs are the Reader anchors: paper-start is the title and abstract, the others are sections of the paper,
+% the appendix and the series coda. Each entry takes its meaning from this manuscript.
+
+% ---------------------------------------------------------------- Title and abstract
+\ReaderSymbol{paper-start}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group $A_5$ of degree five, acting irreducibly on the projective four-space $\PP^4$ that contains the pencil.}
+  {Not the symmetric group $S_5$.}
+  {sec:intro}
+\ReaderSymbol{paper-start}{\PP}
+  {Projective space}
+  {Variety}
+  {The abstract uses it for the projective four-space $\PP^4$ in which the invariant cubic threefolds lie.}
+  {The pencil itself is defined in Section 1.}
+  {sec:intro}
+\ReaderSymbol{paper-start}{X_0(3)}
+  {Modular curve}
+  {Curve}
+  {The modular curve of level three that parametrizes the pencil; the three-isogeny of elliptic curves in the abstract varies over it.}
+  {Its two cusps are the Segre and conference cubics.}
+  {sec:modular}
+\ReaderSymbol{paper-start}{t}
+  {Rational parameter}
+  {Parameter}
+  {A nonzero rational parameter that indexes a member of the pencil, taken up to sign.}
+  {The list of values is arbitrary; one prime is chosen afterwards to separate them by point count.}
+  {thm:one-prime}
+
+% ---------------------------------------------------------------- 1 Introduction
+\ReaderSymbol{sec:intro}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group $A_5\cong\PSL_2(\F_5)$, acting on the six points of $\Omega$ and on $H$.}
+  {Not the symmetric group $S_5$, which is written separately.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{A_2}
+  {Cusp type}
+  {Singularity type}
+  {The type of each of the five singular points of a five-cusp member.}
+  {A name for a singularity, not an alternating group.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{S_5}
+  {Symmetric group}
+  {Group}
+  {The automorphism group of the six-nodal member $X_\infty$.}
+  {Not the alternating group $A_5$ of the pencil.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\Omega}
+  {Six points}
+  {Set}
+  {The projective line $\PP^1(\F_5)$, six points permuted by $A_5$.}
+  {It indexes the coordinates of $k^\Omega$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\F_5}
+  {Field with five elements}
+  {Field}
+  {The field over which $\PSL_2(\F_5)$ acts on $\Omega$.}
+  {Its quadratic character defines the Paley conference matrix $S$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\F_3}
+  {Field with three elements}
+  {Field}
+  {The field on which the three presentations of a smooth member are permuted by affine maps.}
+  {Translations are three-cycles and $x\mapsto-x+b$ is a transposition.}
+  {sec:idea}
+\ReaderSymbol{sec:intro}{\F_{11}}
+  {Field with eleven elements}
+  {Field}
+  {The residue field of the prime above $11$ at which Klein’s member reduces.}
+  {The reduction is a chordal member.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\Q}
+  {Rational numbers}
+  {Field}
+  {The field of rational numbers, over which the pencil and its $A_5$-action are defined.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\C}
+  {Complex numbers}
+  {Field}
+  {The complex numbers, over which the Fermat and Klein cubics are located and the instanton results are used.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\Z}
+  {Integers}
+  {Ring}
+  {The coefficients of the first homology $H_1(J,\Z)$ of the Jacobian.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{k^\Omega}
+  {Coordinate space}
+  {Vector space}
+  {The space of functions from $\Omega$ to the field $k$, with coordinates $x_\omega$; $A_5$ acts by permuting them.}
+  {$H$ is its hyperplane $\sum_\omega x_\omega=0$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{k}
+  {Field}
+  {Field}
+  {A field over which the member and its presentations are defined.}
+  {Theorem A needs characteristic $0$ or $p\ge7$; Theorem B needs characteristic $0$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{H}
+  {Irreducible representation}
+  {Representation}
+  {The hyperplane $\{\sum_\omega x_\omega=0\}$ of $k^\Omega$, the five-dimensional irreducible representation of $A_5$.}
+  {As a representation of $A_5$ it is also $\Sym^4U$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\PP}
+  {Projective space}
+  {Variety}
+  {The space of lines in a vector space, so $\PP(H)\cong\PP^4$ is the ambient space of the pencil.}
+  {$\PP^1$ is the line with coordinate $t$ or $z$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{X_t}
+  {Member}
+  {Cubic threefold}
+  {The invariant cubic threefold $\{s+tc=0\}\subset\PP(H)$.}
+  {Other subscripts name special members, as in $X_0$ and $X_\infty$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{X_0(3)}
+  {Modular curve}
+  {Curve}
+  {The modular curve of level three, with coordinate $z$.}
+  {It is not the Segre cubic $X_0$.}
+  {sec:modular}
+\ReaderSymbol{sec:intro}{X_0}
+  {Segre cubic}
+  {Cubic threefold}
+  {The member $t=0$, the Segre cubic, with ten nodes.}
+  {Not the modular curve $X_0(3)$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{X_\infty}
+  {Six-nodal cubic}
+  {Cubic threefold}
+  {The member $t=\infty$, the six-nodal conference cubic, with automorphism group $S_5$.}
+  {It lies at the cusp $z=0$ of $X_0(3)$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{t}
+  {Pencil parameter}
+  {Parameter}
+  {The coordinate on the pencil, with $X_t=\{s+tc=0\}$.}
+  {The coordinates $h=3/t$ and $z=9/t^2$ are introduced in Section 2.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$, a Hauptmodul that identifies $X_0(3)$ with $\PP^1$.}
+  {The cusps $z=\infty$ and $z=0$ are the Segre and conference cubics.}
+  {sec:modular}
+\ReaderSymbol{sec:intro}{s}
+  {Cube sum}
+  {Cubic form}
+  {The invariant cubic $\sum_\omega x_\omega^3$ on $H$.}
+  {It defines the Segre cubic.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{c}
+  {Triangle cubic}
+  {Cubic form}
+  {The invariant cubic built from the signs $S_{ij}S_{jk}S_{ki}$ of triangles in the Paley matrix.}
+  {An odd element of $\PGL_2(\F_5)$ changes its sign.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{x_\omega}
+  {Coordinate}
+  {Linear form}
+  {The coordinate of $k^\Omega$ at the point $\omega$ of $\Omega$.}
+  {On $H$ the coordinates sum to zero.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{x_ix_jx_k}
+  {Product of three coordinates}
+  {Monomial}
+  {The monomial in the coordinates at the three points of a triangle $\{i,j,k\}$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\sum_\omega}
+  {Sum over the six points}
+  {Operator}
+  {The sum over the six points $\omega$ of $\Omega$, as in the definition of $H$ and of $s$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{i,j,k}
+  {Triangle}
+  {Set}
+  {A three-element subset $\{i,j,k\}$ of $\Omega$ over which $c$ is summed.}
+  {Each term carries the triangle sign $S_{ij}S_{jk}S_{ki}$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{S}
+  {Conference matrix}
+  {Matrix}
+  {The Paley conference matrix of order six, defined in Section 2.}
+  {Its entries are written $S_{ij}$.}
+  {sec:pencil}
+\ReaderSymbol{sec:intro}{S_{ij}}
+  {Matrix entry}
+  {Number}
+  {The entry of the conference matrix $S$ at the points $i$ and $j$.}
+  {It is $\pm1$ off the diagonal.}
+  {sec:pencil}
+\ReaderAlias{sec:intro}{S_{ij}}{S_{jk},S_{ki}}
+\ReaderSymbol{sec:intro}{\BI}
+  {Binary icosahedral group}
+  {Group}
+  {The group $2.A_5\cong\SL_2(\F_5)$, mapping into $\SL_2(k)$.}
+  {It is perfect, so it has no non-trivial character.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{U}
+  {Two-dimensional representation}
+  {Representation}
+  {The defining representation of $\BI$ through $\BI\subset\SL_2(k)$.}
+  {Its Galois conjugate is written $U'$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{V}
+  {Six-dimensional representation}
+  {Representation}
+  {The irreducible representation $\Sym^5U$ of $\BI$.}
+  {It is self-dual and is not a representation of $A_5$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{V^\vee}
+  {Dual representation}
+  {Representation}
+  {The dual of $V$; the skew forms $\wedge^2V^\vee$ receive the map $N$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{V_1}
+  {Summand of the skew forms}
+  {Representation}
+  {A summand in the decomposition $\wedge^2V^\vee=V_1\oplus V_4\oplus V_5\oplus V_5'$ for the Schur cover of $S_5$, quoted from earlier work.}
+  {Restricted to $\BI$ it gives the two-dimensional space of equivariant matrices.}
+  {sec:earlier}
+\ReaderAlias{sec:intro}{V_1}{V_4,V_5,V_5'}
+\ReaderSymbol{sec:intro}{\Sym}
+  {Symmetric power}
+  {Functor}
+  {The symmetric power of a representation, so that $V=\Sym^5U$ and $H\cong\Sym^4U$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\wedge}
+  {Exterior power}
+  {Functor}
+  {The exterior power; $\wedge^2V^\vee$ is the space of skew forms on $V$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{N}
+  {Equivariant map}
+  {Linear map}
+  {A $\BI$-equivariant linear map $N\colon H\to\wedge^2V^\vee$, taken up to a nonzero scalar.}
+  {Its Pfaffian $\Pf N(x)$ is the cubic of the presentation.}
+  {def:presentation}
+\ReaderSymbol{sec:intro}{N_0}
+  {Segre presentation}
+  {Linear map}
+  {The basis element of the equivariant maps whose Pfaffian is the Segre cubic.}
+  {The pair $N_0,N_\infty$ is defined in Section 3.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:intro}{N_\infty}
+  {Conference presentation}
+  {Linear map}
+  {The basis element of the equivariant maps whose Pfaffian is the conference cubic.}
+  {Together with $N_0$ it spans the two-dimensional space of equivariant maps.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:intro}{\Pf}
+  {Pfaffian}
+  {Polynomial}
+  {The Pfaffian of the skew matrix $N(x)$ of linear forms, a cubic in $x$.}
+  {It is not identically zero for any combination $aN_0+bN_\infty$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\SL_2}
+  {Special linear group}
+  {Group}
+  {The group of two-by-two matrices of determinant one.}
+  {$\SL_2(k)$ contains $\BI$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\PSL_2}
+  {Projective special linear group}
+  {Group}
+  {The group $\PSL_2(\F_5)$, isomorphic to $A_5$.}
+  {$\PSL_2(\F_{11})$ occurs for Klein’s cubic.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\Gamma_0}
+  {Congruence subgroup}
+  {Group}
+  {The congruence subgroup $\Gamma_0(3)$ of level three, whose index-two subgroup is the group of the marked period.}
+  {That group is defined in Theorem 4.4.}
+  {thm:marked-period}
+\ReaderSymbol{sec:intro}{\kbar}
+  {Algebraic closure}
+  {Field}
+  {The algebraic closure $\kbar$ of $k$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{p}
+  {Prime}
+  {Number}
+  {The characteristic of the field, or a prime $p\equiv2\pmod3$ at which points are counted.}
+  {Both uses are local to the statement in which $p$ appears.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{R_z}
+  {Elliptic curve}
+  {Curve}
+  {The elliptic curve attached to the member, with a rational three-isogeny $\varphi\colon R_z\to E_z$.}
+  {For a smooth member, $J(X_t)$ is isogenous to $R_z^5$.}
+  {eq:Rz}
+\ReaderSymbol{sec:intro}{E_z}
+  {Isogenous curve}
+  {Curve}
+  {The image of $R_z$ under the three-isogeny $\varphi$.}
+  {Defined by Vélu’s formulas in Section 4.}
+  {eq:Rz}
+\ReaderSymbol{sec:intro}{E}
+  {Elliptic curve}
+  {Curve}
+  {A general elliptic curve, as in the fifth power $E^5$ to which the Jacobian is isogenous.}
+  {Not the specific curve $E_z$.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{\varphi}
+  {Three-isogeny}
+  {Isogeny}
+  {The rational three-isogeny from $R_z$ to $E_z$.}
+  {Its kernel has order three.}
+  {eq:Rz}
+\ReaderSymbol{sec:intro}{\phihat}
+  {Dual isogeny}
+  {Isogeny}
+  {The dual of $\varphi$, from $E_z$ to $R_z$.}
+  {Its kernel is isomorphic to $J(X_t)^{A_5}$ as a Galois module.}
+  {thm:torsor}
+\ReaderSymbol{sec:intro}{\ker}
+  {Kernel}
+  {Operator}
+  {The kernel of an isogeny, here a group of order three.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{J}
+  {Intermediate Jacobian}
+  {Abelian variety}
+  {The intermediate Jacobian $J(X_t)$ of the member $X_t$.}
+  {$J^{(2)}$ is a torsor under it.}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{J^{(2)}}
+  {Torsor of classes}
+  {Torsor}
+  {The torsor under $J$ of Abel–Jacobi classes of one-cycles of degree two.}
+  {Defined in Section 5.}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:intro}{H^1}
+  {First cohomology}
+  {Group}
+  {Group cohomology in degree one, as in $H^1(A_5,H_1(J,\Z))$.}
+  {Its order is the number of presentations of a smooth member.}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:intro}{H_1}
+  {First homology}
+  {Group}
+  {The first integral homology $H_1(J,\Z)$ of the intermediate Jacobian.}
+  {}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:intro}{P_2}
+  {Section}
+  {Point}
+  {An explicit section of $R_z$ over $\Q(h)$.}
+  {The class of the torsor of presentations is the image of $P_2$ under the descent map.}
+  {rem:p2-origin}
+\ReaderSymbol{sec:intro}{x}
+  {Point of the representation}
+  {Variable}
+  {A point of $H$, as in $\Pf N(x)$.}
+  {}
+  {sec:intro}
+
+% ---------------------------------------------------------------- 2 The pencil
+\ReaderUse{sec:pencil}{sec:intro}{A_5}
+\ReaderUse{sec:pencil}{sec:intro}{A_2}
+\ReaderUse{sec:pencil}{sec:intro}{\F_5}
+\ReaderUse{sec:pencil}{sec:intro}{\PP}
+\ReaderUse{sec:pencil}{sec:intro}{X_t}
+\ReaderUse{sec:pencil}{sec:intro}{t}
+\ReaderUse{sec:pencil}{sec:intro}{z}
+\ReaderUse{sec:pencil}{sec:intro}{c}
+\ReaderUse{sec:pencil}{sec:intro}{s}
+\ReaderUse{sec:pencil}{sec:intro}{H}
+\ReaderUse{sec:pencil}{sec:intro}{k}
+\ReaderSymbol{sec:pencil}{X_0(3)}
+  {Modular curve}
+  {Curve}
+  {The modular curve of level three, whose cusps are the Segre and conference cubics.}
+  {The five-cusp pair is its elliptic point of order three.}
+  {sec:modular}
+\ReaderSymbol{sec:pencil}{\PGL_2}
+  {Projective general linear group}
+  {Group}
+  {The group $\PGL_2(\F_5)$, containing $\PSL_2(\F_5)$ with index two; its odd elements change the sign of $c$.}
+  {Its odd elements give isomorphisms $X_t\cong X_{-t}$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{\PSL_2}
+  {Projective special linear group}
+  {Group}
+  {The group $\PSL_2(\F_5)\cong A_5$.}
+  {The triangle sign is constant on each of its two orbits of three-element subsets.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{\F_p}
+  {Prime field}
+  {Field}
+  {The field with $p$ elements, used in the point count $a_p(E)=p+1-\#E(\F_p)$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{p}
+  {Prime}
+  {Number}
+  {A prime, as in the condition $p\ge7$ and the trace $a_p$.}
+  {The list of singular members is used only in characteristic $p\ge7$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{a}
+  {Index in the field of five elements}
+  {Index}
+  {A point of $\F_5$ in the definition of the conference matrix, as in $a,b\in\F_5$.}
+  {Different from the coefficient $a$ of Section 3.}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{a}{b}
+\ReaderSymbol{sec:pencil}{S_{ab}}
+  {Conference entry}
+  {Number}
+  {The Legendre symbol $\bigl(\tfrac{a-b}{5}\bigr)$, for $a,b\in\F_5$.}
+  {Row and column $\infty$ have entries $1$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{S_{a\infty}}
+  {Entry at infinity}
+  {Number}
+  {The entry $1$ of the conference matrix between a point $a$ and $\infty$.}
+  {}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{S_{a\infty}}{S_{\infty a}}
+\ReaderSymbol{sec:pencil}{S_{\infty\infty}}
+  {Diagonal entry}
+  {Number}
+  {The entry of the conference matrix at $\infty$ with itself, equal to $0$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{S_{ij}}
+  {Triangle entry}
+  {Number}
+  {An entry of the conference matrix; the triangle sign $S_{ij}S_{jk}S_{ki}$ is a product of three.}
+  {The triangle sign is constant on each of the two $\PSL_2(\F_5)$-orbits of three-element subsets.}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{S_{ij}}{S_{jk},S_{ki}}
+\ReaderSymbol{sec:pencil}{x_\omega}
+  {Coordinate}
+  {Linear form}
+  {The coordinate at the point $\omega$ of $\Omega$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:pencil}{\infty}
+  {Point at infinity}
+  {Value}
+  {The point $\infty$ of the projective line $\PP^1(\F_5)$, and the value $t=\infty$ of the conference cubic.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{h}
+  {Companion coordinate}
+  {Parameter}
+  {The coordinate $h=3/t$ used in the companion papers.}
+  {Then $z=h^2=9/t^2$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{g_3}
+  {Orbit sum}
+  {Cubic form}
+  {The sum of $x_ax_bx_c$ over the orbit of the triple $\{\infty,0,1\}$.}
+  {In these coordinates a member is $(h-1)\sum_\omega x_\omega^3+6g_3=0$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{d}
+  {Twist parameter}
+  {Parameter}
+  {The difference $d=z-5$ that twists the curve $R_z$.}
+  {It vanishes at the chordal pair, where $z=5$.}
+  {eq:Rz}
+\ReaderSymbol{sec:pencil}{X_{-t}}
+  {Opposite member}
+  {Cubic threefold}
+  {The member with the opposite sign of $t$, isomorphic to $X_t$ by an odd element of $\PGL_2(\F_5)$.}
+  {So the isomorphism class of a member is a function of $z$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{A}
+  {Source curve}
+  {Elliptic curve}
+  {The source $A$ of an isogeny $\psi\colon A\to B$ in the convention for the descent map.}
+  {Not the group $A_5$.}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{A}{B}
+\ReaderSymbol{sec:pencil}{\psi}
+  {Isogeny}
+  {Isogeny}
+  {An isogeny of elliptic curves over $k$, with kernel $\ker\psi$ and descent map $\kappa_\psi$.}
+  {Specialized to the dual isogeny $\phihat$ in Section 5.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{\kappa_\psi}
+  {Descent map}
+  {Map}
+  {The Kummer map $B(k)\to H^1(k,\ker\psi)$, sending $P$ to the class of the torsor $\psi^{-1}(P)$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{P}
+  {Point}
+  {Point}
+  {A point of $B(k)$ whose preimage $\psi^{-1}(P)$ is a torsor.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{\ker}
+  {Kernel}
+  {Operator}
+  {The kernel of an isogeny.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{H^1}
+  {Galois cohomology}
+  {Group}
+  {The first Galois cohomology $H^1(k,\ker\psi)$ of $k$ with coefficients in $\ker\psi$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{a_p}
+  {Trace of Frobenius}
+  {Integer}
+  {The integer $p+1-\#E(\F_p)$ for an elliptic curve $E$.}
+  {The point counts of $X_t$ in Section 4 are expressed through $a_p(R_z)$.}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{E}
+  {Elliptic curve}
+  {Curve}
+  {An elliptic curve over a field, in the definition of $a_p$.}
+  {Not the curve $E_z$.}
+  {sec:pencil}
+
+% ---------------------------------------------------------------- 3 Equivariant Pfaffian presentations
+\ReaderUse{sec:pfaffian}{sec:intro}{A_5}
+\ReaderUse{sec:pfaffian}{sec:intro}{\BI}
+\ReaderUse{sec:pfaffian}{sec:intro}{U}
+\ReaderUse{sec:pfaffian}{sec:intro}{V}
+\ReaderUse{sec:pfaffian}{sec:intro}{V^\vee}
+\ReaderUse{sec:pfaffian}{sec:intro}{H}
+\ReaderUse{sec:pfaffian}{sec:intro}{\PP}
+\ReaderUse{sec:pfaffian}{sec:intro}{\Sym}
+\ReaderUse{sec:pfaffian}{sec:intro}{\wedge}
+\ReaderUse{sec:pfaffian}{sec:intro}{\Pf}
+\ReaderUse{sec:pfaffian}{sec:intro}{\SL_2}
+\ReaderUse{sec:pfaffian}{sec:intro}{\PSL_2}
+\ReaderUse{sec:pfaffian}{sec:intro}{\F_5}
+\ReaderUse{sec:pfaffian}{sec:intro}{\Q}
+\ReaderUse{sec:pfaffian}{sec:intro}{\Z}
+\ReaderUse{sec:pfaffian}{sec:intro}{\kbar}
+\ReaderUse{sec:pfaffian}{sec:intro}{\Omega}
+\ReaderUse{sec:pfaffian}{sec:intro}{S_5}
+\ReaderUse{sec:pfaffian}{sec:intro}{X_t}
+\ReaderUse{sec:pfaffian}{sec:intro}{N}
+\ReaderUse{sec:pfaffian}{sec:intro}{N_0}
+\ReaderUse{sec:pfaffian}{sec:intro}{t}
+\ReaderUse{sec:pfaffian}{sec:intro}{s}
+\ReaderUse{sec:pfaffian}{sec:intro}{c}
+\ReaderUse{sec:pfaffian}{sec:intro}{x}
+\ReaderUse{sec:pfaffian}{sec:intro}{k}
+\ReaderUse{sec:pfaffian}{sec:intro}{x_\omega}
+\ReaderSymbol{sec:pfaffian}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$ on $X_0(3)$; it appears here in the discriminant of the fibre cubic.}
+  {The discriminant vanishes at $z=5$ and $z=-27$, the chordal and five-cusp pairs.}
+  {sec:modular}
+\ReaderUse{sec:pfaffian}{sec:pencil}{h}
+\ReaderUse{sec:pfaffian}{sec:pencil}{\PGL_2}
+\ReaderSymbol{sec:pfaffian}{U'}
+  {Conjugate representation}
+  {Representation}
+  {The Galois conjugate of $U$, another faithful two-dimensional representation of $\BI$.}
+  {It differs from $U$ by the outer automorphism; $\Sym^3U\cong\Sym^3U'$.}
+  {sec:definitions}
+\ReaderSymbol{sec:pfaffian}{V'}
+  {Six-dimensional representation}
+  {Representation}
+  {A six-dimensional representation of $\BI$, as in a presentation $(V',N)$.}
+  {It equals $V$ for every presentation of a smooth member.}
+  {def:presentation}
+\ReaderSymbol{sec:pfaffian}{V'_+}
+  {Central summand}
+  {Representation}
+  {The part of $V'$ on which the centre of $\BI$ acts by $+1$; $V'_-$ is the part with $-1$.}
+  {If both occur, $V'=V'_+\oplus V'_-$ by central character.}
+  {sec:definitions}
+\ReaderAlias{sec:pfaffian}{V'_+}{V'_-}
+\ReaderSymbol{sec:pfaffian}{V^\sigma}
+  {Galois conjugate of the six-dimensional representation}
+  {Representation}
+  {The conjugate of $V$ by an automorphism $\sigma$ of $\kbar$.}
+  {It is isomorphic to $V$ because $V$ is the only faithful six-dimensional irreducible representation of $\BI$.}
+  {lem:rational-rho}
+\ReaderSymbol{sec:pfaffian}{V'^\vee}
+  {Dual of a presentation representation}
+  {Representation}
+  {The dual of $V'$, on which the skew forms defined by $N$ live.}
+  {}
+  {def:presentation}
+\ReaderSymbol{sec:pfaffian}{N_+}
+  {Block of the equivariant map}
+  {Linear map}
+  {The part of $N$ on $V'_+$; when both central characters occur, $N$ is block diagonal.}
+  {Then $\Pf N=\Pf N_+\cdot\Pf N_-$ is zero or reducible.}
+  {sec:definitions}
+\ReaderAlias{sec:pfaffian}{N_+}{N_-}
+\ReaderSymbol{sec:pfaffian}{N_\infty}
+  {Conference presentation}
+  {Linear map}
+  {The second basis element of the equivariant maps, whose Pfaffian is the conference cubic.}
+  {$N_0$ and $N_\infty$ are integral matrices.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{X}
+  {Cubic}
+  {Cubic threefold}
+  {An $A_5$-invariant cubic threefold in $\PP(H)$, as in the definition of a presentation.}
+  {Not a specific member $X_t$.}
+  {def:presentation}
+\ReaderSymbol{sec:pfaffian}{k^\times}
+  {Nonzero scalars}
+  {Group}
+  {The group of nonzero elements of $k$, equal to $\Aut_{\BI}(V)$ by Schur’s lemma.}
+  {}
+  {def:presentation}
+\ReaderSymbol{sec:pfaffian}{\Aut_{\BI}}
+  {Equivariant automorphisms}
+  {Group}
+  {The automorphisms of a representation that commute with $\BI$.}
+  {}
+  {def:presentation}
+\ReaderSymbol{sec:pfaffian}{\Hom_{\BI}}
+  {Equivariant maps}
+  {Vector space}
+  {The space of equivariant linear maps, here from $H$ to $\wedge^2V^\vee$.}
+  {It has dimension two.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{p}
+  {Characteristic}
+  {Number}
+  {The characteristic of the field, taken to be $0$ or at least $7$.}
+  {Not the form $p$ of a transvectant $(p,q)_r$.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{a}
+  {Coefficient}
+  {Parameter}
+  {The coefficient of $N_0$ in the combination $aN_0+bN_\infty$.}
+  {Different from the index $a\in\F_5$ of the six-point coordinates.}
+  {thm:pfaffian}
+\ReaderAlias{sec:pfaffian}{a}{b}
+\ReaderSymbol{sec:pfaffian}{\rho}
+  {Presentation coordinate}
+  {Parameter}
+  {The coordinate $\rho=\sqrt5\,b/a$ on the projective line of presentations.}
+  {The fibre of $\pi$ over $t$ is cut out by $3\rho^3+9t\rho^2+9\rho-5t$.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{\pi}
+  {Pfaffian map}
+  {Map}
+  {The map $\pi\colon\PP^1_\rho\to\PP^1_t$ of degree three from the line of presentations to the pencil.}
+  {Onto, with four simple branch values.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{y}
+  {Resolvent coordinate}
+  {Coordinate}
+  {A coordinate on the genus-one curve $y^2=(5t^2-9)(3t^2+1)$, the quadratic resolvent of the fibre cubic.}
+  {The $j$-invariant of that curve is $71^3/2160$.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{S_3}
+  {Monodromy group}
+  {Group}
+  {The symmetric group on three letters, the monodromy group of $\pi$.}
+  {The Galois closure of $\pi$ is an unramified cyclic triple cover of the genus-one curve.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{\zeta}
+  {Fifth root of unity}
+  {Number}
+  {A primitive fifth root of unity of the binary model, with $\sqrt5=\zeta-\zeta^2-\zeta^3+\zeta^4$.}
+  {Replacing $\zeta$ by $\zeta^2$ changes the signs of $\sqrt5$ and of $c$ together.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\zeta_5}
+  {Fifth root of unity}
+  {Number}
+  {The primitive fifth root of unity that defines the cyclotomic field $\Q(\zeta_5)$.}
+  {The matrices $N_0,N_\infty$ are defined over $\Z[\zeta_5,1/5]$.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\sigma}
+  {Field automorphism}
+  {Automorphism}
+  {An automorphism of the algebraic closure $\kbar$, used to conjugate $V$.}
+  {}
+  {lem:rational-rho}
+\ReaderSymbol{sec:pfaffian}{\Gal}
+  {Galois group}
+  {Group}
+  {The Galois group $\Gal(\kbar/k)$, acting on the set of presentations.}
+  {That set is the set of roots of the fibre cubic.}
+  {sec:fields}
+\ReaderSymbol{sec:pfaffian}{C}
+  {Descent form}
+  {Curve}
+  {The $\Q$-form of the cover obtained from the descent datum on the presentations.}
+  {It is isomorphic over $\overline\Q$ to $\PP^1_\rho$.}
+  {lem:rational-rho}
+\ReaderSymbol{sec:pfaffian}{C_2}
+  {Cyclic group of order two}
+  {Group}
+  {The group of the residual torsor that records the choice of a chordal member.}
+  {The choice amounts to choosing one of the two embeddings $\BI\subset\SL_2$.}
+  {rem:chordal-sl2}
+\ReaderSymbol{sec:pfaffian}{S_6}
+  {Symmetric group}
+  {Group}
+  {The symmetric group on the six points of $\Omega$, containing the stabilizer of the sign pattern.}
+  {That stabilizer is $\PGL_2(\F_5)$.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{u}
+  {Binary variable}
+  {Variable}
+  {A variable of the binary forms on which $\SL_2$ acts, used with $v$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{u}{v}
+\ReaderSymbol{sec:pfaffian}{\xi}
+  {Binary quartic}
+  {Binary form}
+  {A point of $H\cong\Sym^4U$ written as the binary quartic $\sum_kx_k\binom4k u^{4-k}v^k$ in $u$ and $v$.}
+  {The index $k$ is a summation index, not the field.}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{\xi}{\xi=\sum_k x_k\binom4k u^{4-k}v^k}
+\ReaderSymbol{sec:pfaffian}{e_i}
+  {Basis of the six-dimensional representation}
+  {Basis}
+  {The basis element $u^{5-i}v^i$ of $V=\Sym^5U$.}
+  {The index $i$ runs from $0$ to $5$.}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{e_i}{e_i=u^{5-i}v^i,e_j}
+\ReaderSymbol{sec:pfaffian}{(p,q)_r}
+  {Transvectant}
+  {Operator}
+  {The $r$-th transvectant of two binary forms $p$ and $q$.}
+  {The letters are placeholders for forms, not the characteristic.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{F_{12}}
+  {Klein’s form}
+  {Binary form}
+  {The binary form $uv(u^{10}+11u^5v^5-v^{10})$ of degree twelve, invariant under $\BI$.}
+  {Its twelve roots form six antipodal pairs, and $F_{12}$ is the product of the six quadratics $q_\omega$.}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{F_{12}}{uv\prod_a(\zeta^{-a}u^2+uv-\zeta^av^2)=F_{12}}
+\ReaderSymbol{sec:pfaffian}{Q_1(x)_{ij}}
+  {Entry of the first equivariant matrix}
+  {Linear form}
+  {The $(i,j)$ entry of the skew matrix $Q_1(x)$, defined by a transvectant with $\xi$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{Q_1(x)_{ij}}{Q_2(x)_{ij}}
+\ReaderSymbol{sec:pfaffian}{Q_1}
+  {First equivariant matrix}
+  {Linear map}
+  {The $\SL_2$-equivariant skew matrix realizing the summand $\Sym^4U$ of $\wedge^2V$.}
+  {Normalized with $(Q_1)_{03}=5x_4$.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{Q_2}
+  {Second equivariant matrix}
+  {Linear map}
+  {The skew matrix realizing the summand $\Sym^8U$ through the invariant $F_{12}$.}
+  {Normalized with $(Q_2)_{01}=28x_1$.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{x_1}
+  {Coordinate}
+  {Linear form}
+  {A coordinate of $H$ as a binary quartic; $x_1$ and $x_4$ normalize $Q_2$ and $Q_1$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{x_1}{x_4}
+\ReaderSymbol{sec:pfaffian}{\Cat}
+  {Catalecticant}
+  {Cubic form}
+  {The $\SL_2$-invariant cubic on binary quartics, the catalecticant of $\xi$.}
+  {It is a multiple of the chordal cubic $5s+3\sqrt5\,c$.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\mathcal K}
+  {Second invariant cubic}
+  {Cubic form}
+  {The primitive multiple of $(\xi^3,F_{12})_{12}$.}
+  {Linear in $F_{12}$.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\alpha}
+  {Coefficient of the first equivariant matrix}
+  {Parameter}
+  {The coefficient of $Q_1$ in the combination $\alpha Q_1+\beta Q_2$.}
+  {Related to $a,b$ by $\alpha=(5a+3b)/7$ and $\beta=(a-5b)/7$.}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{\alpha}{\beta}
+\ReaderSymbol{sec:pfaffian}{q_\infty}
+  {Quadratic form at infinity}
+  {Binary form}
+  {The quadratic $uv$, whose roots are one of the six antipodal pairs of roots of $F_{12}$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{q_a}
+  {Quadratic form}
+  {Binary form}
+  {The binary quadratic $(\zeta^{-a}u^2+uv-\zeta^av^2)/\sqrt5$ whose roots are an antipodal pair of roots of $F_{12}$, indexed by $a\in\F_5$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{q_a}{q_a=(\zeta^{-a}u^2+uv-\zeta^av^2)/\sqrt5}
+\ReaderSymbol{sec:pfaffian}{a\in\F_5}
+  {Index of the six points}
+  {Index}
+  {The index $a$ of $q_a$, running over $\F_5$; the sixth point is $\infty$.}
+  {Different from the coefficient $a$ of the combination.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\lambda_\omega}
+  {Linear form}
+  {Linear form}
+  {The linear form $(q_\omega^2,\xi)_4$ on $H$; the six forms sum to zero and any five form a basis of $H^\vee$.}
+  {With $x_\omega=\lambda_\omega$ they are the six-point coordinates.}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{q_\omega}
+  {Quadratic form at a point}
+  {Binary form}
+  {The quadratic whose roots are the antipodal pair attached to the point $\omega$ of $\Omega$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{H^\vee}
+  {Dual of the five-dimensional representation}
+  {Representation}
+  {The dual of $H$, spanned by the linear forms $\lambda_\omega$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\Sym^3U}
+  {Four-dimensional summand}
+  {Representation}
+  {The four-dimensional faithful irreducible representation $\Sym^3U$ of $\BI$.}
+  {Isomorphic to $\Sym^3U'$.}
+  {sec:definitions}
+\ReaderSymbol{sec:pfaffian}{A(x)^T}
+  {Transpose}
+  {Matrix}
+  {The transpose of the matrix $A(x)$ in the block form of $N(x)$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{A(x)}
+  {Block matrix}
+  {Matrix}
+  {The $3\times3$ matrix of linear forms that is the off-diagonal block of $N(x)$ when $V'$ is a sum of two three-dimensional representations.}
+  {A cubic $\det A=0$ is singular wherever $A$ has rank at most one.}
+  {sec:pfaffian-proof}
+\ReaderAlias{sec:pfaffian}{A(x)}{A}
+\ReaderSymbol{sec:pfaffian}{\det}
+  {Determinant}
+  {Operator}
+  {The determinant of the $3\times3$ block $A(x)$, with $\Pf N=\pm\det A$.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:pfaffian}{\PP^1_\rho}
+  {Line of presentations}
+  {Curve}
+  {The projective line with coordinate $\rho$, the source of the Pfaffian map $\pi$.}
+  {}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{\PP^1_t}
+  {Pencil}
+  {Curve}
+  {The projective line with coordinate $t$, the target of $\pi$.}
+  {}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{\infty}
+  {Point at infinity}
+  {Value}
+  {The value $t=\infty$ of the conference cubic, or $\rho=\infty$ of its presentation.}
+  {}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{j}
+  {j-invariant}
+  {Function}
+  {The $j$-invariant of the genus-one curve $y^2=(5t^2-9)(3t^2+1)$, equal to $71^3/2160$.}
+  {Not the index $j$ of $Q_1(x)_{ij}$.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:pfaffian}{r}
+  {Order}
+  {Integer}
+  {The order $r$ of a transvectant $(p,q)_r$.}
+  {}
+  {sec:pfaffian-proof}
+
+% ---------------------------------------------------------------- 4 The modular parameter
+\ReaderSymbol{sec:modular}{y}
+  {Curve coordinate}
+  {Coordinate}
+  {The $y$-coordinate on the Weierstrass models of $R_z$ and $E_z$.}
+  {Here $x,y$ are Weierstrass coordinates, not the $y$ of Section 3.}
+  {eq:Rz}
+\ReaderAlias{sec:modular}{y}{x}
+\ReaderSymbol{sec:modular}{x_0}
+  {Kernel point, first coordinate}
+  {Value}
+  {The $x$-coordinate $3d(z+27)$ of the point that generates the kernel of $\varphi$.}
+  {}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{y_0}
+  {Kernel point, second coordinate}
+  {Value}
+  {The $y$-coordinate of that point, with $y_0^2=108^2d^3(z+27)$.}
+  {}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{d}
+  {Twist parameter}
+  {Parameter}
+  {The difference $d=z-5$; $d=1$ gives the untwisted curve.}
+  {It vanishes at the chordal pair $z=5$.}
+  {eq:Rz}
+\ReaderSymbol{sec:modular}{k(z)}
+  {Function field}
+  {Field}
+  {The field of rational functions in $z$ over $k$.}
+  {}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{\Z/3}
+  {Cyclic group of order three}
+  {Group}
+  {The group of integers modulo three; $\ker\varphi$ is $\Z/3$ twisted by a quadratic character.}
+  {The character is that of $(z-5)(z+27)$ for $\ker\varphi$ and of $-3(z-5)(z+27)$ for $\ker\phihat$.}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{\mu_3}
+  {Cube roots of unity}
+  {Group scheme}
+  {The group scheme $\mu_3$; the Cartier dual $\Hom(\ker\varphi,\mu_3)$ is isomorphic to $\ker\phihat$.}
+  {}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{\Hom}
+  {Homomorphisms}
+  {Functor}
+  {The group of homomorphisms; $\Hom(\ker\varphi,\mu_3)$ is the Cartier dual of $\ker\varphi$ and is isomorphic to $\ker\phihat$.}
+  {}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{j}
+  {j-invariant}
+  {Function}
+  {The $j$-invariant of an elliptic curve; $j(R_z)$ and $j(E_z)$ are rational functions of $z$.}
+  {$j(R_z)=(z+27)(z+3)^3/z$.}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{\eta}
+  {Eta function}
+  {Function}
+  {The function $\eta$ in the formula $z=(\eta(\tau)/\eta(3\tau))^{12}$ for the Hauptmodul.}
+  {}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{\tau}
+  {Upper half-plane variable}
+  {Variable}
+  {The variable of $z=(\eta(\tau)/\eta(3\tau))^{12}$ and of the $j$-invariants $j(\tau)$ and $j(3\tau)$.}
+  {$j(R_z)=j(3\tau)$ and $j(E_z)=j(\tau)$.}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{z\mapsto729/z}
+  {Fricke involution}
+  {Map}
+  {The involution $z\mapsto729/z$ of the $z$-line, which exchanges the cusps $z=\infty$ and $z=0$, the Segre and conference cubics.}
+  {It fixes $z=\pm27$.}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{t\mapsto1/(3t)}
+  {Fricke involution on the signed line}
+  {Map}
+  {The lift $t\mapsto1/(3t)$ of the Fricke involution to the signed line.}
+  {It does not lift to the line of presentations.}
+  {sec:curves}
+\ReaderSymbol{sec:modular}{s}
+  {Selmer coordinate}
+  {Parameter}
+  {The coordinate $s$ of the companion paper, which equals $h$ here.}
+  {Not the cubic $s$ of Section 1.}
+  {prop:isogeny}
+\ReaderAlias{sec:modular}{s}{s=h}
+\ReaderSymbol{sec:modular}{f_{45}}
+  {Auxiliary function}
+  {Function}
+  {An auxiliary function in the edge-map construction of the isogeny from the Albanese variety of the Fano surface.}
+  {It must be non-constant, which holds for every smooth member.}
+  {prop:isogeny}
+\ReaderSymbol{sec:modular}{a_p(R_z)}
+  {Trace of Frobenius}
+  {Integer}
+  {The trace of Frobenius $a_p$ of the curve $R_z$ at the prime $p$.}
+  {Brute-force counts for $7\le p\le23$ support the point-count formula; evidence, not proof.}
+  {prop:isogeny}
+\ReaderSymbol{sec:modular}{\#X_t}
+  {Point count}
+  {Number}
+  {The number of points of $X_t$ over a finite field.}
+  {Over $\F_p$ it equals $1+p+p^2+p^3-5p\,a_p(R_z)$.}
+  {prop:isogeny}
+\ReaderSymbol{sec:modular}{J(X_t)\sim R_z^5}
+  {Isogeny of the Jacobian}
+  {Relation}
+  {The relation $J(X_t)\sim R_z^5$: the intermediate Jacobian is isogenous to the fifth power of $R_z$.}
+  {Over $k$ when the member is smooth.}
+  {prop:isogeny}
+\ReaderSymbol{sec:modular}{\mathcal A_5}
+  {Moduli space}
+  {Variety}
+  {The moduli space of principally polarized abelian varieties of dimension five.}
+  {The locus of varieties of pencil type in it is a finite union of modular curves.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{\mathfrak H}
+  {Upper half-plane}
+  {Space}
+  {The upper half-plane $\mathfrak H$; $\Gamma\backslash\mathfrak H$ is the modular curve of an arithmetic group $\Gamma$.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderAlias{sec:modular}{\mathfrak H}{\Gamma\backslash\mathfrak H}
+\ReaderSymbol{sec:modular}{\Gamma_0}
+  {Congruence subgroup}
+  {Group}
+  {The congruence subgroup $\Gamma_0(3)$ of $\SL_2(\Z)$ of level three, used for $X_0(3)$.}
+  {Theorem 4.4 uses its index-two subgroup.}
+  {thm:marked-period}
+\ReaderSymbol{sec:modular}{\GL}
+  {General linear group}
+  {Group}
+  {The group of invertible linear maps of a vector space, as in $\GL(M)$.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{\Sp}
+  {Symplectic group}
+  {Group}
+  {The group of isometries of an alternating form, as in $\Sp(L_\Q)$.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{\SL}
+  {Special linear group}
+  {Group}
+  {The linear maps of determinant one on a two-dimensional space or lattice, as in $\SL(M)$.}
+  {The centralizer of $A_5$ in $\Sp(L_\Q)$ is $\SL(M)\cong\SL_2$.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{\End}
+  {Endomorphisms}
+  {Operator}
+  {The endomorphisms of a module, as in $\End_{A_5}(L_\Q)$.}
+  {By Schur’s lemma, $\End_{A_5}(L_\Q)=\End(M)$.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{\C^5}
+  {Five-dimensional space}
+  {Space}
+  {Complex five-space, on which an irreducible $A_5$ acts.}
+  {}
+  {prop:z-determined}
+\ReaderSymbol{sec:modular}{\Aut}
+  {Automorphism group}
+  {Group}
+  {The automorphism group of a cubic threefold, as in $\Aut(X_{t'})$.}
+  {Klein’s cubic has two conjugacy classes of irreducible subgroups $A_5$.}
+  {prop:z-determined}
+\ReaderSymbol{sec:modular}{\PGL_5}
+  {Projective linear group}
+  {Group}
+  {The group $\PGL_5$ that induces every automorphism and isomorphism of smooth cubic threefolds.}
+  {The normalizer of an irreducible $A_5$ in it is $\PGL_2(\F_5)$.}
+  {prop:z-determined}
+\ReaderSymbol{sec:modular}{\PP^1_t}
+  {Signed line}
+  {Curve}
+  {The line with coordinate $t$, a double cover of the $z$-line branched at the two cusps.}
+  {}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{H^{2,1}}
+  {Hodge piece}
+  {Space}
+  {The part of type $(2,1)$ of the cohomology of the member; by Griffiths’ residue description it is the space of linear forms on $H$.}
+  {$H^{1,2}$ is its conjugate; both are isomorphic to $H$ as $A_5$-modules.}
+  {prop:equivariant-siegel}
+\ReaderAlias{sec:modular}{H^{2,1}}{H^{1,2}}
+\ReaderSymbol{sec:modular}{H^3}
+  {Third cohomology}
+  {Group}
+  {The third rational cohomology of the member, isomorphic to $H_\Q\otimes\Q^2$.}
+  {It has no $A_5$-invariants.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{H_1}
+  {First homology}
+  {Group}
+  {The first integral homology of the intermediate Jacobian, as in $H_1(J(X_t),\Z)$.}
+  {It is of pencil type for every smooth member.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:modular}{\overline\Q}
+  {Algebraic closure of the rationals}
+  {Field}
+  {The algebraic closure of the rationals.}
+  {}
+  {sec:curves}
+\ReaderUse{sec:modular}{sec:intro}{A_5}
+\ReaderUse{sec:modular}{sec:intro}{S_5}
+\ReaderUse{sec:modular}{sec:intro}{\Omega}
+\ReaderUse{sec:modular}{sec:intro}{\F_5}
+\ReaderUse{sec:modular}{sec:intro}{\Q}
+\ReaderUse{sec:modular}{sec:intro}{\C}
+\ReaderUse{sec:modular}{sec:intro}{\Z}
+\ReaderUse{sec:modular}{sec:intro}{k}
+\ReaderUse{sec:modular}{sec:intro}{H}
+\ReaderUse{sec:modular}{sec:intro}{X_t}
+\ReaderUse{sec:modular}{sec:intro}{X_0(3)}
+\ReaderUse{sec:modular}{sec:intro}{t}
+\ReaderUse{sec:modular}{sec:intro}{z}
+\ReaderUse{sec:modular}{sec:intro}{\wedge}
+\ReaderUse{sec:modular}{sec:intro}{\SL_2}
+\ReaderUse{sec:modular}{sec:intro}{p}
+\ReaderUse{sec:modular}{sec:intro}{R_z}
+\ReaderUse{sec:modular}{sec:intro}{E_z}
+\ReaderUse{sec:modular}{sec:intro}{E}
+\ReaderUse{sec:modular}{sec:intro}{\varphi}
+\ReaderUse{sec:modular}{sec:intro}{\phihat}
+\ReaderUse{sec:modular}{sec:intro}{\ker}
+\ReaderUse{sec:modular}{sec:intro}{J}
+\ReaderUse{sec:modular}{sec:pencil}{\PGL_2}
+\ReaderUse{sec:modular}{sec:pencil}{\F_p}
+
+% ---------------------------------------------------------------- 4.3 The equivariant Siegel locus
+\ReaderSymbol{sec:siegel}{L}
+  {Lattice}
+  {Lattice}
+  {A free $\Z$-module of rank ten with a faithful $A_5$-action and an invariant unimodular alternating form.}
+  {Called a lattice of pencil type when $L_\Q\cong H_\Q\otimes M$.}
+  {prop:equivariant-siegel}
+\ReaderAlias{sec:siegel}{L}{L_\Q}
+\ReaderSymbol{sec:siegel}{L_\R}
+  {Real lattice}
+  {Vector space}
+  {The real vector space $L\otimes\R$, on which $I$ is a complex structure.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{H_\Q}
+  {Rational sum-zero representation}
+  {Representation}
+  {The sum-zero representation of $A_5$ over $\Q$.}
+  {Absolutely irreducible.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{M}
+  {Multiplicity space}
+  {Vector space}
+  {A two-dimensional rational vector space with trivial $A_5$-action, so that $L_\Q\cong H_\Q\otimes M$.}
+  {$M_\Z$ and $M_\R$ are its lattice and real form.}
+  {prop:equivariant-siegel}
+\ReaderAlias{sec:siegel}{M}{M_\R,M_\Z}
+\ReaderSymbol{sec:siegel}{b}
+  {Invariant form}
+  {Bilinear form}
+  {The $A_5$-invariant positive definite symmetric form on $H_\Q$, unique up to a scalar.}
+  {Different from the coefficient $b$ of Section 3.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{\theta}
+  {Alternating form}
+  {Bilinear form}
+  {An alternating form $\theta\in\wedge^2M^\vee$; the polarization is $b\otimes\theta$.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{I}
+  {Complex structure}
+  {Operator}
+  {A complex structure on $L_\R$ lying in $\Sp(L_\R)$; at an $A_5$-fixed point it equals $1\otimes\iota$.}
+  {Not an identity matrix.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{\iota}
+  {Complex structure on the multiplicity space}
+  {Operator}
+  {An element of $\GL(M_\R)$ with $\iota^2=-1$.}
+  {Such $\iota$ form the upper half-plane $\SL(M_\R)/\mathrm{SO}_2$.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{E}
+  {Elliptic curve}
+  {Curve}
+  {The complex torus $M_\R/M_\Z$ with complex structure $\iota$, to whose fifth power the torus of the abelian variety is isogenous.}
+  {Not the curve $E_z$.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{\Lambda_0}
+  {Auxiliary lattice}
+  {Lattice}
+  {A lattice with $A_5$-action such that $\Lambda_0\otimes M_\Z$ lies in $L$ with finite index.}
+  {$\Lambda_0\otimes E$ is isogenous to $E^5$.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{v}
+  {Vector}
+  {Vector}
+  {A nonzero vector of $L_\R$ in the positivity condition, where $Iv$ is its image under $I$; $m$ plays the same role in $M_\R$.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderAlias{sec:siegel}{v}{m,Iv}
+\ReaderSymbol{sec:siegel}{\Gamma}
+  {Stabilizer of the lattice}
+  {Group}
+  {The arithmetic group, the stabilizer of $L$ in $\SL(M)$.}
+  {Finitely many classes of lattices occur, by the Jordan–Zassenhaus theorem.}
+  {prop:equivariant-siegel}
+
+% ---------------------------------------------------------------- 4.4 What the marking remembers
+\ReaderSymbol{sec:marking}{\Gamma}
+  {Group of the marked period}
+  {Group}
+  {The index-two subgroup of $\Gamma_0(3)$ of matrices acting evenly on the nonzero vectors of $\F_2^2$.}
+  {Its index in $\SL_2(\Z)$ is $4\cdot2=8$.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{\mathcal E}
+  {Axis curve}
+  {Curve}
+  {The elliptic curve on one axis of the six-axis construction.}
+  {Not the instanton bundle $\mathcal E$ of Section 5.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{M_0}
+  {Homology of the axis}
+  {Lattice}
+  {The first homology $H_1(\mathcal E,\Z)$ of the elliptic curve on one axis.}
+  {}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{\Lambda}
+  {Lattice of the axes}
+  {Lattice}
+  {The lattice $\Z^\Omega/\Z\mathbf1$ of coordinate classes modulo the all-ones vector.}
+  {}
+  {thm:marked-period}
+\ReaderAlias{sec:marking}{\Lambda}{\Lambda^\vee}
+\ReaderSymbol{sec:marking}{\kappa}
+  {Pairing matrix}
+  {Matrix}
+  {The matrix $6I-J_6$ giving the tensor pairing on $\Lambda$.}
+  {Not the descent map $\kappa_\psi$ of Section 2.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{J_6}
+  {All-ones matrix}
+  {Matrix}
+  {The six-by-six matrix with every entry $1$; $J_5$ is the five-by-five analogue.}
+  {}
+  {thm:marked-period}
+\ReaderAlias{sec:marking}{J_6}{J_5}
+\ReaderSymbol{sec:marking}{I}
+  {Identity matrix}
+  {Matrix}
+  {The identity matrix in $\kappa=6I-J_6$.}
+  {Not the complex structure $I$ of Section 4.3.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{N}
+  {Sublattice}
+  {Lattice}
+  {The lattice $\Lambda\otimes M_0$ inside $L$, with dual $N^\vee=\Lambda^\vee\otimes M_0$.}
+  {Not the equivariant map $N$ of Section 3.}
+  {thm:marked-period}
+\ReaderAlias{sec:marking}{N}{N^\vee}
+\ReaderSymbol{sec:marking}{L}
+  {Homology of the Jacobian}
+  {Lattice}
+  {The first homology $H_1(J(X_t),\Z)$, lying between $N$ and $N^\vee$.}
+  {}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{e}
+  {Coordinate class}
+  {Element}
+  {A coordinate class in $\Lambda$; for distinct $e,e'$ the pairing is $\kappa(e,e')=-1$.}
+  {}
+  {thm:marked-period}
+\ReaderAlias{sec:marking}{e}{e'}
+\ReaderSymbol{sec:marking}{m}
+  {Element of the axis homology}
+  {Element}
+  {An element of $M_0$, so that $e\otimes m$ lies in $N$.}
+  {}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{g}
+  {Element of the centralizer}
+  {Matrix}
+  {An integral matrix preserving $L$; it preserves $M_0$ and has determinant one.}
+  {In Proposition 4.5, $g$ is a projective transformation.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{a}
+  {Matrix entry}
+  {Integer}
+  {An entry of the matrix $g$ with rows $(a,b)$ and $(c,d)$.}
+  {Different from the automorphism $a$ of Proposition 4.5.}
+  {thm:marked-period}
+\ReaderAlias{sec:marking}{a}{b,c,d}
+\ReaderSymbol{sec:marking}{\omega}
+  {Cube root of unity}
+  {Number}
+  {An element of $\F_4$ with $\omega^2+\omega+1=0$, the endomorphism field of the coefficient discriminant.}
+  {Not a point of $\Omega$.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{\F_4}
+  {Field with four elements}
+  {Field}
+  {The field with four elements, containing $\omega$.}
+  {}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{\F_2^2}
+  {Two-dimensional space}
+  {Vector space}
+  {The vector space over $\F_2$ whose three nonzero vectors carry the sign of $g\bmod2$.}
+  {}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{j(\mathcal E)}
+  {j-invariant of the axis}
+  {Function}
+  {The $j$-invariant of the axis curve $\mathcal E$.}
+  {In terms of $T$, $j(\mathcal E)=(T+27)(T+3)^3/T$.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{T}
+  {Norm parameter}
+  {Parameter}
+  {The parameter $T=81t^2=729/z$ of the cubic–modular resolvent.}
+  {Replacing $z$ by $T$ reverses the choice of elliptic endpoint.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{X(\Gamma)}
+  {Compactified modular curve}
+  {Curve}
+  {The compactified coarse curve of the group $\Gamma$.}
+  {The marked period map extends to an isomorphism $\PP^1_t\simeq X(\Gamma)$.}
+  {thm:marked-period}
+\ReaderSymbol{sec:marking}{\det}
+  {Determinant}
+  {Operator}
+  {The determinant; $\det g=1$ for the matrix $g$.}
+  {}
+  {thm:marked-period}
+
+% ---------------------------------------------------------------- 4.5 Passage: the member determines z
+\ReaderSymbol{par:z-determined}{X_{t'}}
+  {Second member}
+  {Cubic threefold}
+  {A smooth member isomorphic to $X_t$, with parameter $t'$.}
+  {}
+  {prop:z-determined}
+\ReaderSymbol{par:z-determined}{g}
+  {Isomorphism}
+  {Element}
+  {An element of $\PGL_5$ inducing the isomorphism between the two members; it is adjusted by an automorphism $a$ of $X_{t'}$ until it normalizes $A_5$.}
+  {Not the matrix $g$ of Theorem 4.4.}
+  {prop:z-determined}
+\ReaderAlias{par:z-determined}{g}{a}
+\ReaderSymbol{par:z-determined}{z'}
+  {Modular coordinate of the second member}
+  {Parameter}
+  {The coordinate $z'=9/t'^2$ of the second member.}
+  {The conclusion is $z=z'$.}
+  {prop:z-determined}
+\ReaderSymbol{sec:modular}{\PP^1_z}
+  {Modular line}
+  {Curve}
+  {The projective line with coordinate $z$, identified with $X_0(3)$.}
+  {}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{\PP^1_\rho}
+  {Line of presentations}
+  {Curve}
+  {The projective line with coordinate $\rho$, on which the Fricke involution does not act.}
+  {The branch set $t^2\in\{9/5,-1/3\}$ is not stable under it.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:modular}{\infty}
+  {Point at infinity}
+  {Value}
+  {The cusp $z=\infty$, the Segre cubic.}
+  {The Fricke involution exchanges it with the cusp $z=0$.}
+  {prop:hauptmodul}
+\ReaderSymbol{sec:modular}{D}
+  {Auxiliary curve}
+  {Curve}
+  {An auxiliary genus-two curve in the construction of the isogeny of the Jacobian.}
+  {Not the discriminant $D$ of Section 6.}
+  {prop:isogeny}
+\ReaderSymbol{sec:modular}{X_{\pm t}}
+  {Opposite members}
+  {Cubic threefold}
+  {The member with parameter $t$ or $-t$; the two are isomorphic.}
+  {}
+  {prop:z-determined}
+\ReaderSymbol{sec:siegel}{\End_{A_5}}
+  {Equivariant endomorphisms}
+  {Ring}
+  {The endomorphisms of $L_\Q$ commuting with $A_5$.}
+  {By Schur’s lemma it equals $\End(M)$.}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:siegel}{M^\vee}
+  {Dual of the multiplicity space}
+  {Vector space}
+  {The dual of the multiplicity space, containing the alternating form $\theta\in\wedge^2M^\vee$.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:marking}{gm}
+  {Image under the centralizer element}
+  {Element}
+  {The image of $m$ under $g$.}
+  {Contracting $e\otimes gm$ against $-e'$ shows that $g$ is integral.}
+  {thm:marked-period}
+\ReaderSymbol{par:z-determined}{gA_5g^{-1}}
+  {Conjugate subgroup}
+  {Group}
+  {The conjugate of $A_5$ by $g$, an irreducible $A_5$ in $\Aut(X_{t'})$.}
+  {By the one-class hypothesis it equals $aA_5a^{-1}$ for an automorphism $a$.}
+  {prop:z-determined}
+\ReaderAlias{par:z-determined}{gA_5g^{-1}}{aA_5a^{-1}}
+
+% ---------------------------------------------------------------- 5 The presentation torsor
+\ReaderSymbol{sec:torsor}{J^{(2)}}
+  {Torsor of classes}
+  {Torsor}
+  {The torsor under $J$ of Abel–Jacobi classes of one-cycles of degree two.}
+  {Its $A_5$-fixed points are the presentations.}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{J^{A_5}}
+  {Fixed subgroup}
+  {Group}
+  {The subgroup of $J$ fixed by $A_5$, of order three.}
+  {Its Galois module is $\ker\phihat$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{J^{(2)}(X_t)^{A_5}}
+  {Fixed set of the torsor}
+  {Set}
+  {The $A_5$-fixed points of the torsor of classes for the member $X_t$.}
+  {The second Chern class maps the three presentations bijectively onto it.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{J(X_t)^{A_5}}
+  {Fixed subgroup of the member}
+  {Group}
+  {The $A_5$-fixed part of the intermediate Jacobian of $X_t$.}
+  {It is a finite étale group scheme of order three.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{J}
+  {Intermediate Jacobian}
+  {Abelian variety}
+  {The intermediate Jacobian $J=J(X)$ of a smooth cubic threefold $X$ over $\C$, and $J(X_t)$ for a member.}
+  {}
+  {sec:fixed-points}
+\ReaderAlias{sec:torsor}{J}{J(X),J(X_t),J(\overline{k_0})}
+\ReaderSymbol{sec:torsor}{\mathcal M_0}
+  {Instanton moduli}
+  {Moduli space}
+  {The moduli space of stable locally free rank-two sheaves with $c_1=0$ and $c_2=2$.}
+  {Its closure is $\overline{\mathcal M}$.}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{\overline{\mathcal M}}
+  {Closure of the moduli}
+  {Moduli space}
+  {The closure of $\mathcal M_0$ in the moduli of semistable sheaves.}
+  {Its second Chern class is the blow-up of $J^{(2)}$ along $\Sigma$.}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{\mathcal E}
+  {Instanton bundle}
+  {Vector bundle}
+  {A rank-two instanton bundle on the cubic threefold.}
+  {Not the axis curve $\mathcal E$ of Section 4.4.}
+  {lem:fixed-instantons}
+\ReaderAlias{sec:torsor}{\mathcal E}{\mathcal E'}
+\ReaderSymbol{sec:torsor}{\mathcal O_X}
+  {Structure sheaf}
+  {Sheaf}
+  {The structure sheaf of $X$, trivialized as $\wedge^2\mathcal E$.}
+  {$\BI$ acts trivially on the line $\wedge^2\mathcal E$ because it is perfect.}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{\mathcal O(1)}
+  {Hyperplane bundle}
+  {Sheaf}
+  {The line bundle of hyperplane sections, linearized because $H$ is a linear representation.}
+  {}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{c_1}
+  {First Chern class}
+  {Class}
+  {The first Chern class of a sheaf, zero for an instanton bundle.}
+  {}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{c_2}
+  {Second Chern class}
+  {Class}
+  {The second Chern class; $c_2\colon\mathcal M_0\to J^{(2)}$ embeds the instanton moduli space.}
+  {Its image is the complement of the divisor $F+F$.}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{F+F}
+  {Divisor of pairs of lines}
+  {Divisor}
+  {The divisor in $J^{(2)}$ of sums of two lines.}
+  {The complement is the image of the instanton moduli.}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{F}
+  {Fano surface}
+  {Surface}
+  {The Fano surface of lines of the cubic threefold; $F(X)$ is the surface for $X$.}
+  {$J(X)$ is the Albanese variety of $F(X)$.}
+  {sec:fixed-points}
+\ReaderAlias{sec:torsor}{F}{F(X)}
+\ReaderSymbol{sec:torsor}{\Sigma}
+  {Surface of lines}
+  {Surface}
+  {A surface in $F+F$ isomorphic to the Fano surface, along which the moduli space is blown up.}
+  {A fixed point on it would be an $A_5$-invariant line, and there is none.}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{I_\ell}
+  {Ideal sheaf of a line}
+  {Sheaf}
+  {The ideal sheaf of the line $\ell$; the sum $I_\ell\oplus I_{\ell'}$ is a point of the closure.}
+  {}
+  {sec:fixed-points}
+\ReaderAlias{sec:torsor}{I_\ell}{I_{\ell'}}
+\ReaderSymbol{sec:torsor}{\ell}
+  {Line}
+  {Curve}
+  {A line of the cubic threefold.}
+  {}
+  {sec:fixed-points}
+\ReaderAlias{sec:torsor}{\ell}{\ell'}
+\ReaderSymbol{sec:torsor}{\ell_0}
+  {Fixed line}
+  {Curve}
+  {A fixed line of $X_t$ whose meeting lines are parametrized by a genus-two curve.}
+  {}
+  {rem:p2-origin}
+\ReaderSymbol{sec:torsor}{y}
+  {Class}
+  {Element}
+  {A fixed point $y$ of $J^{(2)}$, with $y=c_2(\mathcal E)$ for an instanton bundle.}
+  {In the remark on $P_1$ and $P_2$, $y$ is a curve coordinate.}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{g^*\mathcal E}
+  {Pullback bundle}
+  {Vector bundle}
+  {The pullback of $\mathcal E$ by $g\in A_5$; a stable bundle is simple, so the isomorphisms $g^*\mathcal E\cong\mathcal E$ define a projective action.}
+  {The action lifts to $\BI$, uniquely because $\BI$ is perfect.}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{\C^\times}
+  {Nonzero complex numbers}
+  {Group}
+  {The multiplicative group of $\C$.}
+  {}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{V_J}
+  {Real vector space}
+  {Vector space}
+  {The real vector space $L\otimes\R$, with $J=V_J/L$.}
+  {$V_J^{A_5}=0$.}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:torsor}{L}
+  {Lattice of the Jacobian}
+  {Lattice}
+  {The first homology $H_1(J,\Z)$, with $J=V_J/L$.}
+  {}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:torsor}{H^1}
+  {First cohomology}
+  {Group}
+  {Group cohomology in degree one; $H^1(A_5,L)$ is the fixed subgroup $J^{A_5}$.}
+  {$H^1(A_5,V_J)=0$.}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:torsor}{H^2}
+  {Second cohomology}
+  {Group}
+  {Group cohomology in degree two, as in $H^2(A_5,\C^\times)=\Z/2$.}
+  {The obstruction to linearizing the projective action lies in it.}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{H_1}
+  {First homology}
+  {Group}
+  {The first integral homology of $J$.}
+  {}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:torsor}{\pi}
+  {Pfaffian map}
+  {Map}
+  {The map of degree three of Theorem 3.2, whose reduced fibre over $t$ is the set of presentations.}
+  {A branch value has a smaller reduced fibre, so it is a singular member.}
+  {thm:pfaffian}
+\ReaderSymbol{sec:torsor}{\Q(h)}
+  {Function field}
+  {Field}
+  {The field of rational functions in $h=3/t$ over $\Q$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{R_z}
+  {Elliptic curve}
+  {Curve}
+  {The curve $R_z$ over $\Q(h)$, with the two sections $P_1$ and $P_2$.}
+  {}
+  {eq:Rz}
+\ReaderSymbol{sec:torsor}{E_z}
+  {Elliptic curve}
+  {Curve}
+  {The isogenous curve $E_z$, on which the $x$-coordinates of $\phihat^{-1}(P_2)$ lie.}
+  {}
+  {eq:Rz}
+\ReaderSymbol{sec:torsor}{P_1}
+  {Section}
+  {Point}
+  {The first explicit section of $R_z$ over $\Q(h)$.}
+  {$\kappa_{\phihat}(P_1)\ne\pm\kappa_{\phihat}(P_2)$.}
+  {thm:torsor}
+\ReaderAlias{sec:torsor}{P_1}{P_2}
+\ReaderSymbol{sec:torsor}{h}
+  {Parameter}
+  {Parameter}
+  {The parameter $h=3/t$, with $z=h^2$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:torsor}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=h^2$.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:torsor}{t}
+  {Pencil parameter}
+  {Parameter}
+  {The coordinate on the pencil, with $h=3/t$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:torsor}{k}
+  {Field}
+  {Field}
+  {A field of characteristic zero containing $t$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{k_0}
+  {Finitely generated subfield}
+  {Field}
+  {A finitely generated subfield of $k$ containing $t$, embedded in $\C$.}
+  {Results over $k_0$ are base-changed to $k$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\Gal}
+  {Galois group}
+  {Group}
+  {The Galois group of the algebraic closure of $k$ or of $k_0$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\kbar}
+  {Algebraic closure}
+  {Field}
+  {The algebraic closure of $k$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\Pres}
+  {Presentations}
+  {Set}
+  {The Galois set of equivariant presentations with $V'=V$, a torsor under $J^{A_5}$.}
+  {Its étale algebra is $k[\rho]/(3h\rho^3+27\rho^2+9h\rho-15)$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\rho}
+  {Presentation coordinate}
+  {Parameter}
+  {The coordinate $\rho$ on the line of presentations, a root of the fibre cubic.}
+  {}
+  {thm:pfaffian}
+\ReaderSymbol{sec:torsor}{\phihat}
+  {Dual isogeny}
+  {Isogeny}
+  {The dual of the three-isogeny from $R_z$ to $E_z$.}
+  {Its kernel has the Galois module of $J^{A_5}$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\varphi}
+  {Three-isogeny}
+  {Isogeny}
+  {The three-isogeny from $R_z$ to $E_z$.}
+  {}
+  {eq:Rz}
+\ReaderSymbol{sec:torsor}{\ker}
+  {Kernel}
+  {Operator}
+  {The kernel of an isogeny.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\kappa_{\phihat}}
+  {Descent map}
+  {Map}
+  {The Kummer map of the dual isogeny, sending a point of $R_z$ to a class in $H^1(\Q(h),\ker\phihat)$.}
+  {The class of $\Pres(X_t)$ is $\pm\kappa_{\phihat}(P_2)$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\chi}
+  {Quadratic character}
+  {Character}
+  {A character of the Galois group with values $\pm1$ that twists $\Z/3$.}
+  {For $J^{A_5}$ it is the quadratic character of $-3(z-5)(z+27)$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{x\mapsto\chi(\sigma)x+b_\sigma}
+  {Affine permutation}
+  {Map}
+  {The action of $\sigma$ on the three-element torsor by an affine permutation of $\F_3$, with translation part $b_\sigma$.}
+  {The sign of the permutation is $\chi(\sigma)$.}
+  {thm:torsor}
+\ReaderAlias{sec:torsor}{x\mapsto\chi(\sigma)x+b_\sigma}{x\mapsto-x+b}
+\ReaderSymbol{sec:torsor}{\sigma}
+  {Galois element}
+  {Automorphism}
+  {An element of the Galois group.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\Delta}
+  {Polynomial}
+  {Polynomial}
+  {The cubic polynomial $\Delta(Y)$ over $\Q(h)$ whose roots are the $x$-coordinates of $\phihat^{-1}(P_2)$ on $E_z$.}
+  {Irreducible, of degree $14$ in $h$.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{Y}
+  {Variable}
+  {Variable}
+  {The variable of the polynomial $\Delta(Y)$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\Xi}
+  {Rational function}
+  {Function}
+  {The rational function of degree $14$ in $\rho$ for which $Y-\Xi(\rho)$ divides $\Delta$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{x}
+  {Coordinate}
+  {Coordinate}
+  {The $x$-coordinate on the Weierstrass model of $E_z$.}
+  {Different from the point $x$ of $H$ in Section 3.}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{D_h}
+  {Genus-two curve}
+  {Curve}
+  {The genus-two curve $y^2=f_h(x^2)$ parametrizing the lines that meet a fixed line.}
+  {It has eight $\Q(h)$-points.}
+  {rem:p2-origin}
+\ReaderAlias{sec:torsor}{D_h}{f_h}
+\ReaderSymbol{sec:torsor}{r}
+  {Quotient coordinate}
+  {Coordinate}
+  {The coordinate of the quotient curve $r^2=f_h(v)$, with $v=x^2$.}
+  {That curve maps onto $R_z$.}
+  {rem:p2-origin}
+\ReaderAlias{sec:torsor}{r}{v}
+\ReaderSymbol{sec:torsor}{E}
+  {Elliptic curve}
+  {Curve}
+  {An elliptic curve $E$ such that $H_1(J(X_t),\Z)$ is an overlattice of $H_1(E,\Z)\otimes\Z^\Omega/\Z\mathbf1$.}
+  {Not the curve $E_z$.}
+  {prop:golden}
+\ReaderSymbol{sec:torsor}{\F_2}
+  {Field with two elements}
+  {Field}
+  {The field of two elements; three of the five points of $\PP^1(\F_4)$ are $\F_2$-rational.}
+  {The other two, conjugate over $\F_2$, are the golden points.}
+  {prop:golden}
+\ReaderSymbol{sec:torsor}{\F_3}
+  {Field with three elements}
+  {Field}
+  {The field on which the presentation torsor is permuted by affine maps.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:torsor}{\F_4}
+  {Field with four elements}
+  {Field}
+  {The field with four elements, whose projective line has five points.}
+  {}
+  {prop:golden}
+\ReaderSymbol{sec:torsor}{\PP^1}
+  {Projective line}
+  {Curve}
+  {The projective line $\PP^1(\F_4)$ whose five points are the possible two-primary gluings.}
+  {}
+  {prop:golden}
+\ReaderSymbol{sec:torsor}{\BI}
+  {Binary icosahedral group}
+  {Group}
+  {The binary icosahedral group, to which the invariant bundle lifts.}
+  {The lift is unique because $\BI$ is perfect.}
+  {lem:fixed-instantons}
+\ReaderSymbol{sec:torsor}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group of degree five acting on $X_t$.}
+  {It fixes no line of $X_t$ and no unordered pair of lines.}
+  {sec:torsor}
+\ReaderSymbol{sec:torsor}{X}
+  {Cubic threefold}
+  {Variety}
+  {A smooth cubic threefold over $\C$.}
+  {}
+  {sec:fixed-points}
+\ReaderSymbol{sec:torsor}{X_t}
+  {Member}
+  {Cubic threefold}
+  {A smooth member of the pencil.}
+  {}
+  {sec:torsor}
+\ReaderSymbol{sec:torsor}{V}
+  {Six-dimensional representation}
+  {Representation}
+  {The irreducible six-dimensional representation $\Sym^5U$ of $\BI$.}
+  {Every presentation of a smooth member has $V'\cong V$.}
+  {sec:pfaffian}
+\ReaderSymbol{sec:torsor}{V'}
+  {Presentation representation}
+  {Representation}
+  {The six-dimensional representation $V'$ of a presentation $(V',N)$.}
+  {}
+  {def:presentation}
+\ReaderSymbol{sec:torsor}{\Z}
+  {Integers}
+  {Ring}
+  {The integers, the coefficients of the homology $H_1(J,\Z)$.}
+  {}
+  {sec:torsor}
+\ReaderSymbol{sec:torsor}{\Q}
+  {Rational numbers}
+  {Field}
+  {The rational numbers, as in $\Q(h)$.}
+  {}
+  {sec:torsor}
+\ReaderSymbol{sec:torsor}{\C}
+  {Complex numbers}
+  {Field}
+  {The complex numbers, over which the instanton results are used.}
+  {}
+  {sec:torsor}
+\ReaderSymbol{sec:torsor}{\R}
+  {Real numbers}
+  {Field}
+  {The real numbers, as in $V_J=L\otimes\R$.}
+  {}
+  {sec:torsor}
+\ReaderSymbol{sec:torsor}{\Z^\Omega}
+  {Coordinate lattice}
+  {Lattice}
+  {The lattice of integer functions on $\Omega$.}
+  {}
+  {prop:golden}
+\ReaderSymbol{sec:torsor}{\wedge}
+  {Exterior power}
+  {Functor}
+  {The exterior power, as in $\wedge^2\mathcal E\cong\mathcal O_X$.}
+  {}
+  {lem:fixed-instantons}
+\ReaderUse{sec:torsor}{sec:modular}{\Z/3}
+\ReaderUse{sec:torsor}{sec:modular}{H}
+
+% ---------------------------------------------------------------- Passage: remark 5.5
+\ReaderSymbol{par:p2-origin}{y}
+  {Curve coordinate}
+  {Coordinate}
+  {The $y$-coordinate of the genus-two curve $y^2=f_h(x^2)$.}
+  {Not a fixed class of $J^{(2)}$.}
+  {rem:p2-origin}
+\ReaderSymbol{par:p2-origin}{x}
+  {Genus-two coordinate}
+  {Coordinate}
+  {The $x$-coordinate on $D_h$, taking the values $\pm(h+1)/2$ and $\pm2/(h-1)$ at the eight rational points.}
+  {}
+  {rem:p2-origin}
+
+% ---------------------------------------------------------------- Passage: proposition 5.6
+\ReaderSymbol{par:golden}{g}
+  {Element of the icosahedral group}
+  {Group element}
+  {An element of $A_5$ in the definition of $J^{A_5}$.}
+  {}
+  {prop:golden}
+\ReaderSymbol{par:golden}{x}
+  {Element of the real vector space}
+  {Element}
+  {An element with $(g-1)x\in L$ for every $g\in A_5$; the classes of such $x$ modulo $L$ form $J^{A_5}$.}
+  {The group is $\Z/3$ for the two golden points and $\Z/6$ for the three rational ones.}
+  {prop:golden}
+\ReaderSymbol{sec:torsor}{h_0}
+  {Rational parameter}
+  {Parameter}
+  {A nonzero rational value of $h$ at which the torsors are specialized.}
+  {}
+  {cor:specialization}
+\ReaderSymbol{sec:torsor}{E_{h_0^2}}
+  {Specialized curve}
+  {Curve}
+  {The curve $E_z$ at $z=h_0^2$.}
+  {}
+  {cor:specialization}
+\ReaderAlias{sec:torsor}{E_{h_0^2}}{R_{h_0^2}}
+
+% ---------------------------------------------------------------- 6 Special members
+\ReaderSymbol{sec:special}{X_0(3)}
+  {Modular curve}
+  {Curve}
+  {The modular curve of level three, whose noncuspidal points are examined for complex multiplication.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:special}{D(R_z)}
+  {Discriminant of the order}
+  {Number}
+  {The discriminant $D(R_z)$ of the endomorphism order of $R_z$; $D(E_z)$ is that of $E_z$, as listed in Table 2.}
+  {Both orders have class number one.}
+  {tab:cm}
+\ReaderAlias{sec:special}{D(R_z)}{D(E_z)}
+\ReaderSymbol{sec:special}{j_{D_1}}
+  {Matching j-invariant}
+  {Value}
+  {The $j$-invariant attached to a class-number-one discriminant $D_1$; $j_{D_2}$ is the one for $D_2$.}
+  {For each admissible pair of discriminants a resultant over $\Q$ gives the listed values of $z$.}
+  {prop:cm-table}
+\ReaderAlias{sec:special}{j_{D_1}}{j_{D_2}}
+\ReaderSymbol{sec:special}{w}
+  {Square of the pencil parameter}
+  {Parameter}
+  {The parameter $w=t^2$, satisfying $81w^2+46w+9=0$ for the last pair of Table 2.}
+  {Not the Weyl element $w$ of Section 6.3.}
+  {tab:cm}
+\ReaderSymbol{sec:special}{t}
+  {Pencil parameter}
+  {Parameter}
+  {The coordinate on the pencil, with $t^2=9/z$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:special}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$ on $X_0(3)$.}
+  {Neither the cusps nor $z=5$ are complex multiplication points.}
+  {sec:modular}
+\ReaderSymbol{sec:special}{R_z}
+  {Elliptic curve}
+  {Curve}
+  {The elliptic curve $R_z$ with the three-isogeny to $E_z$.}
+  {}
+  {eq:Rz}
+\ReaderAlias{sec:special}{R_z}{R_{27}}
+\ReaderUse{sec:special}{sec:intro}{E_z}
+\ReaderSymbol{sec:special}{E}
+  {Elliptic curve}
+  {Curve}
+  {An elliptic curve with complex multiplication, whose fifth power is isogenous to the Jacobian.}
+  {}
+  {prop:cm-table}
+\ReaderSymbol{sec:special}{J(X_t)}
+  {Intermediate Jacobian}
+  {Abelian variety}
+  {The intermediate Jacobian of the smooth member.}
+  {}
+  {prop:isogeny}
+\ReaderSymbol{sec:special}{X_t}
+  {Member}
+  {Cubic threefold}
+  {A member of the pencil.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:special}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group of degree five acting on the pencil.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:special}{A_4}
+  {Alternating group}
+  {Group}
+  {The subgroup $A_4$ of $A_5$ whose eigenform defines a Fermat coordinate.}
+  {}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{S_5}
+  {Symmetric group}
+  {Group}
+  {The symmetric group of degree five, containing $A_5$.}
+  {The Fermat cubic has automorphism group $T\rtimes S_5$.}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{H}
+  {Irreducible representation}
+  {Representation}
+  {The five-dimensional irreducible representation of $A_5$.}
+  {}
+  {sec:intro}
+\ReaderAlias{sec:special}{H}{H|_{A_4}\cong\chi\oplus\bar\chi\oplus3}
+\ReaderSymbol{sec:special}{H^\vee}
+  {Dual of the five-dimensional representation}
+  {Representation}
+  {The dual of $H$, containing the eigenform $\ell$.}
+  {}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{\ell}
+  {Eigenform}
+  {Linear form}
+  {An eigenform of $A_4$ on $H$ with eigenvalue a primitive cube root of unity, unique up to scale.}
+  {Its five $A_5$-translates $\ell_1,\dots,\ell_5$ are linearly independent, and $\sum_i\ell_i^3$ is the member $h=-\sqrt{-3}$.}
+  {prop:fermat}
+\ReaderAlias{sec:special}{\ell}{\ell_1,\ell_5,\ell_i,\sum_i\ell_i^3}
+\ReaderSymbol{sec:special}{\chi}
+  {Character of the alternating subgroup}
+  {Character}
+  {A character of $A_4$ of order three, with $H|_{A_4}\cong\chi\oplus\bar\chi\oplus3$.}
+  {}
+  {prop:fermat}
+\ReaderAlias{sec:special}{\chi}{\bar\chi}
+\ReaderSymbol{sec:special}{T}
+  {Torus}
+  {Group}
+  {The torus $\mu_3^5/\mu_3$, the translation part of the automorphism group of the Fermat cubic.}
+  {Not a matrix of the Weil representation.}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{\mu_3}
+  {Cube roots of unity}
+  {Group}
+  {The group of cube roots of unity.}
+  {}
+  {prop:fermat}
+\ReaderAlias{sec:special}{\mu_3}{\mu_3^5}
+\ReaderSymbol{sec:special}{\rtimes}
+  {Semidirect product}
+  {Operator}
+  {The semidirect product, as in $T\rtimes S_5$.}
+  {}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{G}
+  {Subgroup}
+  {Group}
+  {A subgroup of the automorphism group of the Fermat cubic, isomorphic to $A_5$ and acting irreducibly on $\C^5$.}
+  {It meets $T$ trivially.}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{\C^5}
+  {Five-dimensional space}
+  {Space}
+  {Complex five-space on which $G$ acts.}
+  {}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{H^1}
+  {First cohomology}
+  {Group}
+  {Group cohomology in degree one; $H^1(A_5,T)$ classifies the complements of $T$ up to $T$-conjugacy.}
+  {$H^1(A_5,T)\cong H^1(A_4,\F_3)=\F_3$.}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{H^2}
+  {Second cohomology}
+  {Group}
+  {Group cohomology in degree two, which vanishes for $A_5$ with coefficients in $\F_3$.}
+  {}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{\F_3}
+  {Field with three elements}
+  {Field}
+  {The field whose cohomology computes $H^1(A_5,T)$, through $0\to\F_3\to\F_3^5\to T\to0$.}
+  {}
+  {prop:fermat}
+\ReaderAlias{sec:special}{\F_3}{\F_3^5}
+\ReaderSymbol{sec:special}{h}
+  {Parameter}
+  {Parameter}
+  {The parameter $h=3/t$, equal to $-\sqrt{-3}$ for the Fermat cubic.}
+  {Then $z=h^2=-3$.}
+  {sec:pencil}
+\ReaderSymbol{sec:special}{\Aut}
+  {Automorphism group}
+  {Group}
+  {The automorphism group of a member.}
+  {Whether $\Aut(X_t)=A_5$ is open for the member $z=27$.}
+  {sec:z27}
+\ReaderSymbol{sec:special}{C_3}
+  {Cyclic group of order three}
+  {Group}
+  {The cyclic group of order three in the automorphism group $C_3\times S_5$ of a cubic in Hartlieb’s lemma.}
+  {That cubic is not in the pencil: its subgroup $A_5$ acts on $\C^5$ as $4\oplus1$.}
+  {rem:hartlieb}
+\ReaderSymbol{sec:special}{s}
+  {Cube sum}
+  {Cubic form}
+  {The invariant cubic $\sum_\omega x_\omega^3$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:special}{c}
+  {Triangle cubic}
+  {Cubic form}
+  {The invariant triangle cubic.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:special}{\Q}
+  {Rational numbers}
+  {Field}
+  {The rational numbers, as in $\Q(\sqrt{-11})$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:special}{\Z}
+  {Integers}
+  {Ring}
+  {The integers; $\Z[(1+\sqrt{-11})/2]$ is the ring of integers of $\Q(\sqrt{-11})$.}
+  {}
+  {prop:klein-11}
+\ReaderSymbol{sec:special}{\bar z}
+  {Conjugate parameter}
+  {Parameter}
+  {The complex conjugate of $z$.}
+  {For the CM pairs $z=5\pm8\sqrt{-11}$ and $-23\pm10\sqrt{-2}$ it equals $729/z$.}
+  {prop:fermat}
+\ReaderSymbol{sec:special}{\Q(\sqrt{-11})}
+  {Quadratic field}
+  {Field}
+  {The quadratic field in which the Klein members and their reductions are defined.}
+  {Over it the torsor of Theorem 5.3 is trivial for Klein’s member.}
+  {prop:klein-11}
+\ReaderSymbol{sec:special}{z^2-10z+729}
+  {Minimal polynomial}
+  {Polynomial}
+  {The minimal polynomial of the Klein parameter $z$.}
+  {It equals $(z-5)^2$ modulo $11$.}
+  {prop:klein-11}
+
+% ---------------------------------------------------------------- 6.3 Klein’s cubic
+\ReaderSymbol{sec:klein}{\PSL_2(\F_{11})}
+  {Automorphism group}
+  {Group}
+  {The projective special linear group of $\F_{11}$, the automorphism group of Klein’s cubic.}
+  {It has two conjugacy classes of subgroups $A_5$, exchanged by complex conjugation.}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{\F_{11}}
+  {Field with eleven elements}
+  {Field}
+  {The field over which the Weil representation and the reduction are taken.}
+  {}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{w}
+  {Weyl element}
+  {Matrix}
+  {The Weyl element of $\PSL_2(\F_{11})$, acting by $T_w$.}
+  {Not the parameter $t^2$ of Section 6.1.}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{T_u}
+  {Weil matrix}
+  {Matrix}
+  {The Weil matrix of the unipotent element $u$; $T_w$ and $T_l$ are those of $w$ and $l$.}
+  {$(T_uT_w)^3$ is a scalar, so the matrices give a projective representation.}
+  {thm:klein}
+\ReaderAlias{sec:klein}{T_u}{T_u=\mathrm{diag}(\zeta_{11}^{5x^2})}
+\ReaderAlias{sec:klein}{T_u}{T_w=(\zeta_{11}^{xy}-\zeta_{11}^{-xy})_{y,x}}
+\ReaderAlias{sec:klein}{T_u}{T_l=T_wT_uT_w^{-1}}
+\ReaderAlias{sec:klein}{T_u}{(T_uT_w)^3=}
+\ReaderAlias{sec:klein}{T_u}{T_w,T_l}
+\ReaderSymbol{sec:klein}{e_x}
+  {Odd basis}
+  {Basis}
+  {The basis function $\delta_x-\delta_{-x}$ of the odd functions on $\F_{11}$, for $x=1,\dots,5$.}
+  {}
+  {thm:klein}
+\ReaderAlias{sec:klein}{e_x}{e_x=\delta_x-\delta_{-x}}
+\ReaderSymbol{sec:klein}{x}
+  {Index}
+  {Index}
+  {An index in $\F_{11}$, or a coordinate $x_i$ of Klein’s cubic.}
+  {}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{x_i}
+  {Coordinate of Klein’s cubic}
+  {Coordinate}
+  {The coordinate $x_i$ of Klein’s cubic, indexed by $i\in\Z/5$; the cubic has monomials $x_i^2x_{i+1}$.}
+  {}
+  {thm:klein}
+\ReaderAlias{sec:klein}{x_i}{x_{i+1},\sum_{i\in\Z/5}x_i^2x_{i+1}=0}
+\ReaderAlias{sec:klein}{x}{y}
+\ReaderSymbol{sec:klein}{x_a^2x_{\sigma(a)}}
+  {Monomial}
+  {Monomial}
+  {A monomial of the semi-invariant cubic, with $\sigma$ a five-cycle.}
+  {A diagonal rescaling turns that cubic into Klein’s form.}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{\sigma}
+  {Five-cycle}
+  {Permutation}
+  {A five-cycle in the monomials of the semi-invariant cubic.}
+  {}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{\Q(\zeta_{11})}
+  {Cyclotomic field}
+  {Field}
+  {The field in which the exact computation takes place.}
+  {}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{\sqrt{-11}}
+  {Gauss sum}
+  {Number}
+  {The square root of $-11$, taken to be the quadratic Gauss sum.}
+  {}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{P}
+  {Intertwiner}
+  {Matrix}
+  {The invertible matrix spanning the one-dimensional space of intertwiners from the permutation model to the Weil model.}
+  {Pulling Klein’s cubic back by $P$ gives a member of the pencil.}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{\Z[(1+\sqrt{-11})/2]}
+  {Ring of integers}
+  {Ring}
+  {The ring of integers of $\Q(\sqrt{-11})$, which contains the coefficients of the Klein members.}
+  {}
+  {prop:klein-11}
+\ReaderSymbol{sec:klein}{l}
+  {Conjugate of the unipotent element}
+  {Matrix}
+  {The conjugate $wuw^{-1}$ of $u$ by the Weyl element $w$.}
+  {$T_l=T_wT_uT_w^{-1}$.}
+  {thm:klein}
+\ReaderAlias{sec:klein}{l}{l=wuw^{-1}}
+\ReaderSymbol{sec:klein}{g}
+  {Element of order two}
+  {Matrix}
+  {The element $ulu$ of order two.}
+  {}
+  {thm:klein}
+\ReaderAlias{sec:klein}{g}{g=ulu}
+\ReaderSymbol{sec:klein}{g'}
+  {Element of order three}
+  {Matrix}
+  {The element $u^2l^6$ of order three.}
+  {}
+  {thm:klein}
+\ReaderAlias{sec:klein}{g'}{g'=u^2l^6}
+\ReaderSymbol{sec:klein}{gg'}
+  {Product}
+  {Matrix}
+  {The product $gg'$, of order five.}
+  {$g$ and $g'$ generate a subgroup $A_5$.}
+  {thm:klein}
+\ReaderSymbol{sec:klein}{u}
+  {Unipotent matrix}
+  {Matrix}
+  {The unipotent matrix with rows $(1,1)$ and $(0,1)$.}
+  {}
+  {thm:klein}
+\ReaderAlias{sec:klein}{u}{u=\bigl(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\bigr)}
+\ReaderSymbol{sec:special}{j}
+  {j-invariant}
+  {Function}
+  {The $j$-invariant of an elliptic curve; $j(R_{27})=54000$ for the member $z=27$.}
+  {At $z=-27$ both curves have $j=0$, where the displayed models are singular.}
+  {sec:z27}
+\ReaderSymbol{sec:special}{\sim}
+  {Isogenous}
+  {Relation}
+  {Isogeny of abelian varieties, as in $J(X_t)\sim E^5$.}
+  {}
+  {sec:z27}
+
+% ---------------------------------------------------------------- 7 Recovering a rational member from one point count
+\ReaderSymbol{sec:recover}{S}
+  {Finite list}
+  {Set}
+  {A finite set of nonzero rational squares $z=9/t^2$ among which the member is sought.}
+  {Not the conference matrix $S$ of Section 2.}
+  {thm:one-prime}
+\ReaderSymbol{sec:recover}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$, a nonzero rational square; $w$ is another element of the list.}
+  {Its Fricke partner is $729/z$.}
+  {thm:one-prime}
+\ReaderAlias{sec:recover}{z}{w}
+\ReaderSymbol{sec:recover}{t}
+  {Pencil parameter}
+  {Parameter}
+  {The rational parameter of the member, with $z=9/t^2$.}
+  {The two signs of $t$ give isomorphic cubics over $\Q$.}
+  {thm:one-prime}
+\ReaderSymbol{sec:recover}{h}
+  {Height parameter}
+  {Parameter}
+  {The parameter $h=3/t$, whose reduced fractions are listed up to a height bound.}
+  {}
+  {rem:lookup}
+\ReaderSymbol{sec:recover}{p}
+  {Prime}
+  {Number}
+  {A prime $p\equiv2\pmod3$ of good reduction at which points are counted.}
+  {The prime is chosen before the count is seen.}
+  {thm:one-prime}
+\ReaderSymbol{sec:recover}{\#\PP^3(\F_p)}
+  {Count of projective space}
+  {Number}
+  {The number $1+p+p^2+p^3$ of points of projective three-space over $\F_p$.}
+  {}
+  {thm:one-prime}
+\ReaderAlias{sec:recover}{\#\PP^3(\F_p)}{\#\PP^3(\F_{17})}
+\ReaderSymbol{sec:recover}{b_p}
+  {Normalized deviation}
+  {Integer}
+  {The integer $b_p(z)=(\#\PP^3(\F_p)-\#X_t(\F_p))/5p$, which equals the trace of Frobenius $a_p(R_z)$.}
+  {It is divisible by three.}
+  {thm:one-prime}
+\ReaderUse{sec:recover}{sec:modular}{\#X_t}
+\ReaderUse{sec:recover}{sec:pencil}{a_p}
+\ReaderUse{sec:recover}{sec:pencil}{\F_p}
+\ReaderSymbol{sec:recover}{R_z}
+  {Elliptic curve}
+  {Curve}
+  {The elliptic curve $R_z$ attached to $z$.}
+  {For $w=729/z$, $R_w$ is the twist of $E_z$ by $D_z$.}
+  {eq:Rz}
+\ReaderAlias{sec:recover}{R_z}{R_w}
+\ReaderSymbol{sec:recover}{E_z}
+  {Isogenous curve}
+  {Curve}
+  {The image of $R_z$ under the three-isogeny.}
+  {}
+  {eq:Rz}
+\ReaderSymbol{sec:recover}{D_z}
+  {Twisting factor}
+  {Rational number}
+  {The factor $D_z=(3/z)^2(5z-729)/(z-5)$ by which $E_z$ is twisted to give $R_{729/z}$.}
+  {Its class in $\Q_2^\times/\Q_2^{\times2}$ is that of $5$.}
+  {lem:fricke-only}
+\ReaderAlias{sec:recover}{D_z}{D_z=\left(\frac{3}{z}\right)^2\frac{5z-729}{z-5}}
+\ReaderAlias{sec:recover}{D_z}{D_z^2,D_z^3}
+\ReaderSymbol{sec:recover}{\Q_2}
+  {Two-adic numbers}
+  {Field}
+  {The field of two-adic numbers.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{v_2}
+  {Two-adic valuation}
+  {Function}
+  {The two-adic valuation.}
+  {$v_2(z-5)\le2$ for a square $z$.}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{c_6}
+  {Invariant}
+  {Number}
+  {The invariant $c_6$ of an elliptic curve, with $c_6^2=(j-1728)\Delta$.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{j}
+  {j-invariant}
+  {Function}
+  {The $j$-invariant of an elliptic curve.}
+  {$j(R_z)-1728=(z^2+18z-27)^2/z$.}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{\Delta}
+  {Discriminant}
+  {Number}
+  {The discriminant of an elliptic curve.}
+  {For $R_z$ with $z$ a square it is a square, because $j-1728$ is.}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{n}
+  {Degree}
+  {Integer}
+  {The degree of a rational cyclic isogeny.}
+  {Its multiples of three allowed by the classification are $3,6,9,12,15,21,27$.}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{q}
+  {Prime divisor}
+  {Prime}
+  {A prime $q\ge5$ dividing $n$, or a prime whose full torsion a noncyclic kernel would contain.}
+  {Such $q$ would give degree $15$ or $21$.}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{[q]}
+  {Multiplication map}
+  {Map}
+  {The multiplication-by-$q$ map on an elliptic curve.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{sec:recover}{\Q}
+  {Rational numbers}
+  {Field}
+  {The rational numbers.}
+  {}
+  {thm:one-prime}
+\ReaderSymbol{sec:recover}{\Gal}
+  {Galois group}
+  {Group}
+  {The Galois group of the algebraic closure of $\Q$.}
+  {}
+  {thm:one-prime}
+\ReaderSymbol{sec:recover}{|S|}
+  {Size of the list}
+  {Number}
+  {The number of members in the finite list.}
+  {Hasse’s bound gives $|S|\le2\lfloor2\sqrt p/3\rfloor+1$.}
+  {rem:lookup}
+\ReaderSymbol{sec:recover}{\ell}
+  {Prime}
+  {Prime}
+  {A prime, with $\ell$-adic Tate modules in the proof of the theorem.}
+  {Different from a line.}
+  {thm:one-prime}
+
+% ---------------------------------------------------------------- Passage: uniqueness of the three-line
+\ReaderSymbol{par:three-line}{v}
+  {Modular parameter of a vertex}
+  {Parameter}
+  {The modular parameter of a rational three-line at a vertex of the chain.}
+  {It is a square.}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{R_v}
+  {Model at a vertex}
+  {Curve}
+  {The curve $R_v$, determined up to quadratic twist by the modular parameter $v$.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{S_0}
+  {Shift}
+  {Number}
+  {The quantity $S_0=v+27$.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{x}
+  {Coordinate}
+  {Coordinate}
+  {The $x$-coordinate of a point, here $x=3(v-5)(S_0+u)$.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{u}
+  {Auxiliary root}
+  {Number}
+  {The variable such that $u=0$ is the known root of the three-division polynomial.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{A}
+  {Coefficient}
+  {Number}
+  {The coefficient $A$ in the short equation $y^2=x^3+Ax+B$.}
+  {Not the group $A_5$.}
+  {lem:fricke-only}
+\ReaderAlias{par:three-line}{A}{B}
+\ReaderSymbol{par:three-line}{Y}
+  {Rational point coordinate}
+  {Coordinate}
+  {The coordinate $Y$ of a rational point on $Y^2=U^3-27$ with $Y\ne0$.}
+  {}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{U}
+  {Shifted coordinate}
+  {Coordinate}
+  {The coordinate $U=X+3$ of the curve $Y^2=U^3-27$.}
+  {Not the open subgroup $U$ of the proof of Theorem 7.1.}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{X}
+  {Descent coordinate}
+  {Coordinate}
+  {The coordinate $X$ in the two-isogeny descent, with $U=X+3$.}
+  {Not a cubic threefold.}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{M}
+  {Integer}
+  {Integer}
+  {An integer, coprime to $e$, in the equation $N^2=-M^4-18M^2e^2+27e^4$.}
+  {Reduction modulo three forces $3\mid M$.}
+  {lem:fricke-only}
+\ReaderAlias{par:three-line}{M}{e}
+\ReaderSymbol{par:three-line}{N}
+  {Integer}
+  {Integer}
+  {The integer with $N^2=-M^4-18M^2e^2+27e^4$.}
+  {Not the equivariant map $N$ of Section 3.}
+  {lem:fricke-only}
+\ReaderSymbol{par:three-line}{y}
+  {Curve coordinate}
+  {Coordinate}
+  {The $y$-coordinate of the short Weierstrass equation $y^2=x^3+Ax+B$.}
+  {}
+  {lem:fricke-only}
+
+% ---------------------------------------------------------------- Passage: proof of Theorem 7.1
+\ReaderSymbol{par:one-prime-proof}{G}
+  {Absolute Galois group}
+  {Group}
+  {The Galois group $\Gal(\overline\Q/\Q)$.}
+  {}
+  {thm:one-prime}
+\ReaderSymbol{par:one-prime-proof}{U}
+  {Open subgroup}
+  {Group}
+  {An open subgroup of $G$.}
+  {Not the coordinate $U$ of the descent argument in the lemma.}
+  {thm:one-prime}
+\ReaderSymbol{par:one-prime-proof}{f_z}
+  {Trace function}
+  {Function}
+  {The trace on the rational $\ell$-adic Tate module of $R_z$.}
+  {It does not vanish on any open coset.}
+  {thm:one-prime}
+\ReaderAlias{par:one-prime-proof}{f_z}{f_w}
+\ReaderSymbol{par:one-prime-proof}{f_{729/z}}
+  {Trace of a Fricke partner}
+  {Function}
+  {The trace function of $R_{729/z}$, which is $f_z$ twisted by the quadratic character $\chi_{D_z}$.}
+  {}
+  {thm:one-prime}
+\ReaderSymbol{par:one-prime-proof}{\chi_D}
+  {Quadratic character}
+  {Character}
+  {The quadratic character attached to $D$.}
+  {$\chi_{D_z}$ and $\chi_{-3}$ all take the value $-1$ on a single element of $G$.}
+  {thm:one-prime}
+\ReaderAlias{par:one-prime-proof}{\chi_D}{\chi_{D_z},\chi_{-3}}
+\ReaderSymbol{par:one-prime-proof}{D}
+  {Twisting rational number}
+  {Rational number}
+  {A rational number whose quadratic character $\chi_D$ is considered.}
+  {}
+  {thm:one-prime}
+\ReaderSymbol{par:one-prime-proof}{g}
+  {Coset representative}
+  {Element}
+  {An element of $G$, for the open coset $gU$.}
+  {}
+  {thm:one-prime}
+\ReaderSymbol{par:one-prime-proof}{\overline{\Q}_\ell}
+  {Algebraic closure of the ell-adic numbers}
+  {Field}
+  {The algebraic closure of the $\ell$-adic numbers.}
+  {}
+  {thm:one-prime}
+
+% ---------------------------------------------------------------- 8 Conclusion and open problems
+\ReaderSymbol{sec:open}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group of degree five acting on the pencil.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:open}{H^1}
+  {First cohomology}
+  {Group}
+  {Group cohomology in degree one; $H^1(A_5,H_1(J,\Z))$ counts the presentations.}
+  {It is constant along the smooth locus.}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:open}{H_1}
+  {First homology}
+  {Group}
+  {The first integral homology of the intermediate Jacobian.}
+  {}
+  {prop:no-smooth-branch}
+\ReaderSymbol{sec:open}{H^3}
+  {Third cohomology}
+  {Group}
+  {The third rational cohomology of a member, which has no $A_5$-invariants.}
+  {}
+  {prop:equivariant-siegel}
+\ReaderSymbol{sec:open}{J}
+  {Intermediate Jacobian}
+  {Abelian variety}
+  {The intermediate Jacobian of the member.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:open}{X}
+  {Cubic threefold}
+  {Variety}
+  {A smooth cubic threefold with a group action.}
+  {}
+  {sec:open}
+\ReaderSymbol{sec:open}{X_t}
+  {Member}
+  {Cubic threefold}
+  {A member of the pencil.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:open}{X_0(3)}
+  {Modular curve}
+  {Curve}
+  {The modular curve of level three that organizes the pencil, the intermediate Jacobians, the special members and their reductions.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:open}{G}
+  {Finite group}
+  {Group}
+  {A finite group acting on smooth cubic threefolds in the last open problem.}
+  {The question is whether $H^1(G,H_1(J,\Z))$ counts the equivariant presentations.}
+  {sec:open}
+\ReaderSymbol{sec:open}{\Aut}
+  {Automorphism group}
+  {Group}
+  {The automorphism group of a member.}
+  {Is $\Aut(X_t)=A_5$ for every smooth member other than the Fermat and Klein cubics?}
+  {sec:open}
+\ReaderSymbol{sec:open}{\PSL_2}
+  {Projective special linear group}
+  {Group}
+  {The group $\PSL_2(\F_{11})$, the automorphism group of Klein’s cubic.}
+  {Its Weil representation realizes Klein’s cubic.}
+  {sec:open}
+\ReaderSymbol{sec:open}{\PGL_2}
+  {Projective general linear group}
+  {Group}
+  {The group $\PGL_2(\F_{11})$, whose conic stabilizer is compared with the Weil representation.}
+  {}
+  {sec:open}
+\ReaderSymbol{sec:open}{\SL_2}
+  {Special linear group}
+  {Group}
+  {The group $\SL_2(\F_{11})$, whose equivariant presentation is quoted from earlier work.}
+  {The question is whether it restricts to the presentation at $\rho=(-2\pm\sqrt{-11})/3$.}
+  {sec:open}
+\ReaderSymbol{sec:open}{\F_{11}}
+  {Field with eleven elements}
+  {Field}
+  {The field at which Klein’s cubic reduces.}
+  {}
+  {prop:klein-11}
+\ReaderSymbol{sec:open}{\Q}
+  {Rational numbers}
+  {Field}
+  {The rational numbers.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:open}{\Z}
+  {Integers}
+  {Ring}
+  {The integers.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:open}{\ker}
+  {Kernel}
+  {Operator}
+  {The kernel of the dual three-isogeny, onto which a homomorphism from $J(X_t)^{A_5}$ is sought.}
+  {}
+  {sec:open}
+\ReaderSymbol{sec:open}{\phihat}
+  {Dual isogeny}
+  {Isogeny}
+  {The dual of the three-isogeny.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:open}{R_z}
+  {Elliptic curve}
+  {Curve}
+  {The elliptic curve $R_z$, whose Mordell–Weil lattice over $\Q(h)$ is asked about.}
+  {The question is whether $P_1$ and $P_2$ generate it.}
+  {eq:Rz}
+\ReaderSymbol{sec:open}{\Q(h)}
+  {Function field}
+  {Field}
+  {The field of rational functions in $h$.}
+  {}
+  {thm:torsor}
+\ReaderSymbol{sec:open}{P_1}
+  {Section}
+  {Point}
+  {The first section of $R_z$ over $\Q(h)$.}
+  {A correspondence explaining why $P_2$ appears in Theorem B(iii) is open.}
+  {rem:p2-origin}
+\ReaderAlias{sec:open}{P_1}{P_2}
+\ReaderSymbol{sec:open}{\rho}
+  {Presentation coordinate}
+  {Parameter}
+  {The coordinate of a presentation, here the rational root $\rho=(-2\pm\sqrt{-11})/3$ at Klein’s member.}
+  {}
+  {thm:pfaffian}
+\ReaderSymbol{sec:open}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$.}
+  {}
+  {sec:modular}
+
+% ---------------------------------------------------------------- Series coda
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group of degree five acting on the six points of $\PP^1(\F_5)$, the common carrier of the series.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\PP^1}
+  {Projective line over the field of five elements}
+  {Curve}
+  {The projective line whose six points are the common carrier of the six papers.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\F_5}
+  {Field with five elements}
+  {Field}
+  {The field whose projective line carries the action of $A_5$.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{X_0(3)}
+  {Modular curve}
+  {Curve}
+  {The modular curve of level three with coordinate $z$ that parametrizes the pencil.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{X_0(6)}
+  {Modular curve of level six}
+  {Curve}
+  {The modular curve of level six over which the companion paper’s root and discriminant resolvents of the ordered $E[2]$-torsor are taken.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$ on $X_0(3)$.}
+  {$z=0$ is the conference cubic and $z=5$ the chordal pair.}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{t}
+  {Pencil parameter}
+  {Parameter}
+  {The coordinate on the pencil.}
+  {$t=\infty$ is the conference cubic.}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\F_8}
+  {Field with eight elements}
+  {Field}
+  {The field of operators of Paper IV, whose Frobenius-orbit marking is compared with the sign torsor only.}
+  {No map is asserted.}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\F_{11}}
+  {Field with eleven elements}
+  {Field}
+  {The residue field at which Paper II meets Klein’s member.}
+  {Paper II produces over it a cubic that is the reduction of Klein’s member.}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{C_2}
+  {Cyclic group of order two}
+  {Group}
+  {The group of the residual torsor of Paper V.}
+  {It records the choice of one chordal cubic.}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\BI}
+  {Binary icosahedral group}
+  {Group}
+  {The binary icosahedral group, embedded in $\SL_2$ by the choice of a chordal cubic.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\SL_2}
+  {Special linear group}
+  {Group}
+  {The group of two-by-two matrices of determinant one.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{E}
+  {Elliptic curve}
+  {Curve}
+  {An elliptic curve whose two-torsion carries the ordered torsor of the companion paper.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\ker}
+  {Kernel}
+  {Operator}
+  {The kernel of the dual three-isogeny.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\phihat}
+  {Dual isogeny}
+  {Isogeny}
+  {The dual of the three-isogeny of this paper.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\kappa_{\phihat}}
+  {Descent map}
+  {Map}
+  {The Kummer map of the dual isogeny.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{P_2}
+  {Section}
+  {Point}
+  {The section of $R_z$ whose descent class is the class of the torsor of presentations.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{J}
+  {Intermediate Jacobian}
+  {Abelian variety}
+  {The intermediate Jacobian whose gluing sheets are studied in the companion papers.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{j}
+  {j-invariant}
+  {Function}
+  {The $j$-invariant, in the title of a companion paper.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\infty}
+  {Point at infinity}
+  {Value}
+  {The value $t=\infty$ of the conference cubic.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\ell}
+  {Prime}
+  {Prime}
+  {A prime with full affine monodromy in the companion paper on Abel–Jacobi classes.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+% ---------------------------------------------------------------- Appendix A Verification
+\ReaderSymbol{sec:verification}{s}
+  {Cube sum}
+  {Cubic form}
+  {The invariant cubic $\sum_\omega x_\omega^3$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:verification}{c}
+  {Triangle cubic}
+  {Cubic form}
+  {The invariant triangle cubic.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:verification}{\Q}
+  {Rational numbers}
+  {Field}
+  {The rational numbers, with $\Q(\zeta_5)$ and $\Q(\zeta_{11})$ the fields of the exact computations.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:verification}{\zeta_5}
+  {Fifth root of unity}
+  {Number}
+  {The primitive fifth root of unity of the binary model.}
+  {}
+  {sec:pfaffian-proof}
+\ReaderSymbol{sec:verification}{\zeta_{11}}
+  {Eleventh root of unity}
+  {Number}
+  {The primitive eleventh root of unity of the exact computation for Klein’s cubic.}
+  {}
+  {sec:klein}
+\ReaderSymbol{sec:verification}{\F_p}
+  {Prime field}
+  {Field}
+  {The field with $p$ elements over which points are counted, for primes $p\le23$.}
+  {}
+  {tab:evidence}
+\ReaderSymbol{sec:verification}{\F_{23}}
+  {Prime fields of the check}
+  {Field}
+  {The fields with $23$ and $31$ elements, over which point counts check Klein’s location independently.}
+  {}
+  {tab:evidence}
+\ReaderAlias{sec:verification}{\F_{23}}{\F_{31}}
+\ReaderSymbol{sec:verification}{p}
+  {Prime}
+  {Number}
+  {A prime at which a brute-force point count is made.}
+  {}
+  {tab:evidence}
+\ReaderSymbol{sec:verification}{q}
+  {Variable}
+  {Variable}
+  {The variable of the $q$-expansions of the modular identities, computed to $q^{41}$.}
+  {}
+  {tab:evidence}
+\ReaderSymbol{sec:verification}{z}
+  {Modular coordinate}
+  {Parameter}
+  {The coordinate $z=9/t^2$.}
+  {}
+  {sec:modular}
+\ReaderSymbol{sec:verification}{h}
+  {Parameter}
+  {Parameter}
+  {The parameter $h=3/t$, specialized at $h=3$ and $h=7$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:verification}{\rho}
+  {Presentation coordinate}
+  {Parameter}
+  {The coordinate of a presentation, over which a function field is formed.}
+  {}
+  {thm:pfaffian}
+\ReaderSymbol{sec:verification}{P_1}
+  {Section}
+  {Point}
+  {The first section of $R_z$.}
+  {}
+  {rem:p2-origin}
+\ReaderAlias{sec:verification}{P_1}{P_2}
+
+% ---------------------------------------------------------------- References
+\ReaderSymbol{references}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group of degree five, in the title of cited papers.}
+  {}
+  {references}
+\ReaderSymbol{references}{\PP}
+  {Projective space}
+  {Variety}
+  {The projective four-space of a cited title.}
+  {}
+  {references}
+\ReaderSymbol{references}{c_1}
+  {Chern class}
+  {Class}
+  {The first Chern class of a sheaf in a cited title, with $c_2$ and $c_3$.}
+  {}
+  {references}
+\ReaderAlias{references}{c_1}{c_2,c_3}
+\ReaderSymbol{references}{p}
+  {Prime}
+  {Number}
+  {A prime in the title of a cited paper on $p$-torsion points.}
+  {}
+  {references}
+\ReaderSymbol{references}{j}
+  {j-invariant}
+  {Function}
+  {The $j$-invariant in the title of a cited paper.}
+  {}
+  {references}
