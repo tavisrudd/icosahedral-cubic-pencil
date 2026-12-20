@@ -44,7 +44,7 @@ labels in the LaTeX source.
 The proof of `thm:torsor` (i)–(ii) uses the imported results on instanton bundles on a smooth cubic
 threefold over ℂ listed in the section that proves it, and the Galois-equivariant model of the
 intermediate Jacobian of Achter, Casalaina-Martin and Vial. No program here checks them.
-In characteristic zero, Theorem A and Theorem B (i)–(ii) use nothing from the companion papers:
+In characteristic zero, Theorem 1.1 and Theorem 1.2 (i)–(ii) use nothing from the companion papers:
 `prop:no-smooth-branch` shows directly that the branch members are singular. `prop:isogeny` rests on the
 edge maps of *Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for the Symmetric Fifth
 Power of an Elliptic Curve*.

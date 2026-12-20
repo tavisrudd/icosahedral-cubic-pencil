@@ -5,7 +5,7 @@
 \\ P2 = image of the point x = 2/(h-1) of D_h (closed form checked in sections.gp).
 \\ The x-coordinates on E of phi^-dual^{-1}(P2) = phi([3]^{-1} P2) are the roots of a cubic
 \\ delta(Y) over Q(h) (squarefree part of a resultant).  The presentation cover is the rho-line with
-\\ h = (5 - 9 rho^2) / (rho (rho^2 + 3))  (Theorem A: t = 3/h = 3 rho (rho^2+3)/(5 - 9 rho^2)).
+\\ h = (5 - 9 rho^2) / (rho (rho^2 + 3))  (Theorem 1.1: t = 3/h = 3 rho (rho^2+3)/(5 - 9 rho^2)).
 \\ Claim: after substituting h = h(rho), delta(Y) has a linear factor Y - X(rho) over Q(rho).
 \\ Then Q(rho) is the field of a point of phi^-dual^{-1}(P2), i.e. the rho-torsor IS delta(P2):
 \\ xi = delta(P2) in H^1(Q(h), ker phi^-dual) up to sign.

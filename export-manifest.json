@@ -1,6 +1,6 @@
 {
-  "content_sha256": "1336139d3d821e32740c10158f3ec0bd6cd8c7295719f45ef70bdcbb6827ac8e",
-  "excluded_path_count": 94,
+  "content_sha256": "3f9dc3db13060ed3fc77d31d94d76b167ef3b631d22aea52f60836533e9e50cb",
+  "excluded_path_count": 3,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
   "files": [
@@ -39,7 +39,7 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 2191,
+      "bytes": 2215,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [
@@ -63,21 +63,21 @@
         },
         {
           "expected_count": 1,
-          "new": "manuscript: $(SOURCE)\n",
-          "old": "manuscript: $(SOURCE)\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE)\n",
+          "new": "manuscript: $(SOURCE) clebsch-series-coda.tex\n",
+          "old": "manuscript: $(SOURCE) clebsch-series-coda.tex\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE)\n",
           "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
         }
       ],
       "role": "support",
-      "sha256": "019dfea239c9e6147c5af3b3f56183699fe119bd42ae136228a61764fc678d82",
-      "source_blob": "4047a73e5681f1e520ace26bd9eeadc14401f143"
+      "sha256": "368a04254035f6ceef611bed624e0fefe1a7bf6ca1842f2cad47b01647fe1ec7",
+      "source_blob": "b29aef30d93ff402bb57949d732c1c8ef28e94f1"
     },
     {
-      "bytes": 510,
+      "bytes": 432,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "4d1b6669de68b4407ae72d5dbfb04f3abb766e21233ea62bd8177c9761ea9b02",
+      "sha256": "667da6df09f2f706b5d95655f73af19d167a75b660763e30160ef9952e245484",
       "source_blob": null
     },
     {
@@ -88,6 +88,15 @@
       "role": "support",
       "sha256": "8725c5bb799a252dca63d3fa56485778df9f38ec70c1a240e0a77e4620bd173f",
       "source_blob": "783b2b0c63f02e753ce723a89622b7820db294d8"
+    },
+    {
+      "bytes": 4161,
+      "mode": "100644",
+      "path": "clebsch-series-coda.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "8cb86e7d760b6b3185cfdf9592081a334494232b4756fe7cd7c447fbc05d4eeb",
+      "source_blob": "6d6ca4103202a6579caa8a35fc6c9e5fc9f2cb36"
     },
     {
       "bytes": 567,
@@ -108,40 +117,1199 @@
       "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
     },
     {
-      "bytes": 216425,
+      "bytes": 211482,
       "mode": "100644",
       "path": "icosahedral_cubic_pencil.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "55e2b4e497afd515d236d430c2964537cd9d23d430598091d181a624896f4832",
-      "source_blob": "59d78d6294a438a87b5c64363bb80f55bc6a97a6"
+      "sha256": "438946f81b63eb3276a920e88db02b1f4ed652e9616457e1fcefae091ffd8393",
+      "source_blob": "66bd3b2d3386f25e5a13146752bf09ca1613e511"
     },
     {
-      "bytes": 91216,
+      "bytes": 92208,
       "mode": "100644",
       "path": "icosahedral_cubic_pencil.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "aa0bc4426f4b3024c0f9c5d20f2924938cca8eb4902bd9ae372478c8a4ccaaf3",
-      "source_blob": "78aebfed40199ed3afa6d8b172fd7d3704fee3fc"
+      "sha256": "afafd84559f19470e8afe9eb89337baec5340546df3fdd06b96591dde9a5a430",
+      "source_blob": "c5885b303bae99d3e690eb0f4feef007748d26bc"
     },
     {
-      "bytes": 93689,
+      "bytes": 21,
+      "mode": "100644",
+      "path": "lean/.gitignore",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "856a5174b618316ee15f3251a2dee366763c410b453bf1a2897607bb3473dfee",
+      "source_blob": "4e5c0e34c2424dbd571be9e58c31badec2b52340"
+    },
+    {
+      "bytes": 15348,
+      "mode": "100644",
+      "path": "lean/README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4a214a6ac71e10bd1efdf675587bf01d608c2a62f5981fcb9b2b6bb760084a88",
+      "source_blob": "bfd36043f3deda82e1d9e75bb75aa3eb3da33580"
+    },
+    {
+      "bytes": 8480,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/AffineFixedPointTorsor.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "dad9cc8047240dc4ba60965a8b9e9e196ecd0e9077dc0da8041bbe907dc02494",
+      "source_blob": "e3516eb272d31271bc616afdd0c59c746ae7981f"
+    },
+    {
+      "bytes": 7292,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/AlternatingSubgroupProduct.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "abec069d50bf6d1cb4d71a4bc608c43500aa3de39ef965d965e3381bf5f6c3db",
+      "source_blob": "1985e081c4be6845f0635237f9b478c6ea2a4a22"
+    },
+    {
+      "bytes": 17825,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryFormActions.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c8450b799b5ea0669959a62ef10c557ec895dfb80c3740ea5b32d6d6a4cb5c11",
+      "source_blob": "dd6fba2cf635032dc4225cb0bc6c9769efb68c2c"
+    },
+    {
+      "bytes": 22773,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a068be15c9a15266270cd9d3577d873cb44e426e980834290ba2655bfda1cc67",
+      "source_blob": "050b5af839c8e25cc30daafc88ee02e78387b0a6"
+    },
+    {
+      "bytes": 28162,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralCharacterData.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "760ccb5983b17a80a8737241fcf13d375ab4a2be148a4125df0115e03579fb49",
+      "source_blob": "39a941935d19e876f501e4f193339b41d2371349"
+    },
+    {
+      "bytes": 21866,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralCharacterTable.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ad6e8515d6526627f7abe96d805f99b65c5d9f698060bde8313a238dbcd8b2d6",
+      "source_blob": "9cb84b1085f9e3a13d03ae50df3c3fb6abe0b1b1"
+    },
+    {
+      "bytes": 1929,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralClassCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4a766883ce0a3a1ba50e9d06f12dc1b91dee3e208ecc18f151e0790b60bf415c",
+      "source_blob": "a4546fd084e2101adc97e3618250f88cd9d6b275"
+    },
+    {
+      "bytes": 17786,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralGroupOrder.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "45f9a9bad8cc7513c27cd7d51068bd62bbea4bea3985ca10f4442d85550d5ba3",
+      "source_blob": "585494865abe011e600ed5c55c11acf1c1577c90"
+    },
+    {
+      "bytes": 13646,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralMultiplicities.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "acc161acef51b24b4349ac757b31ad40aa4ed0802e36b9a75fe17534da4a5c2c",
+      "source_blob": "2a26ccc2847d2989bf16eb98614d58d84fd6f6f4"
+    },
+    {
+      "bytes": 14258,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralRepresentationCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "b3ddfdbfbbba1f2dfe6e7028e89473313304ec99173e6163c41a546753622b1e",
+      "source_blob": "4a657185cb39ba24e6db654cc799352475dfa62e"
+    },
+    {
+      "bytes": 15648,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinaryIcosahedralRepresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f9eac4a06cf65b766affb6eede55771582bf80d116d43c2b3b437dd9dc70fcc1",
+      "source_blob": "39c451763c11690c3d9c3009a5c151b5a16cc9ea"
+    },
+    {
+      "bytes": 4239,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BinarySymmetricPowers.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8570776b074c486af4fb0319221f6e38734a7b60c43d6be50ed0414bf42034dc",
+      "source_blob": "db627c3fce6273f9f8a4e9141e124affe6e51073"
+    },
+    {
+      "bytes": 12878,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateKroneckerTwist.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bfb3b52db7d14190a90ded2824bc06cfe75f630a417ae546df4c512fb5bd738c",
+      "source_blob": "c90b6c6d063ca90694e0582a0d91a72651538282"
+    },
+    {
+      "bytes": 48959,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateSymmetricPower0.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9435625e046be62cad8244151a1b64cd662bc8479c8c395a39c8d8e85b97e17c",
+      "source_blob": "db1d8043a72d46d5f45f1d25472bcb97ff85c53c"
+    },
+    {
+      "bytes": 41012,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateSymmetricPower1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "70261dd72303643961834a62d9edd81b9409c3f4d7db3629509ec3504d604fb9",
+      "source_blob": "76b3adaa52bf2cd85e534b419d13cfb16dd5e478"
+    },
+    {
+      "bytes": 23468,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateSymmetricPower2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "e4009f81e37db72d214be00cf23f1623a0545c1c9012d2ad5b2abc25dbe74d0d",
+      "source_blob": "d0ff4474d4994b86876f7a68d346877e4fbcada6"
+    },
+    {
+      "bytes": 20252,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateSymmetricPower3.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4d488c1634a6aabbb14f6ffd02ac1dba697164e3d0011bdfee5777930b0acd20",
+      "source_blob": "f668a52cecd1b630b0748732354909ccf0b0e70e"
+    },
+    {
+      "bytes": 21489,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateSymmetricPower4.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "41d791b486dfdc92b9aeeeb502604df42756504973e88d38078a513b1ce81858",
+      "source_blob": "bdf050ee422690a848fd9c6e5a0c690eefc6407b"
+    },
+    {
+      "bytes": 22087,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateTwistedSymmetricPower1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0c86fb69476ae8456221881e6b6d3dd3b2200bad1e16ee4fe7b396323adb1938",
+      "source_blob": "e8925fc9ae47ae57b7f5ca2650180db7e1ccff74"
+    },
+    {
+      "bytes": 9407,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockCertificateTwistedSymmetricPower2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d189602a105580f59420b16bb959b3ed87ae0636a99c51f052ca21f847a5f7f0",
+      "source_blob": "09e8d9e9a0feb55b04b8c7e9d264cfabfabaa8fb"
+    },
+    {
+      "bytes": 5166,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockGeneratorData.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "b6666a2eec52d14ff6f9996d2247bb4477ac2cc398d2fb80a5deb2fb7f9c92bf",
+      "source_blob": "cdbb5c44ce38ddc4d737f5b50fa653163ef48f76"
+    },
+    {
+      "bytes": 12057,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockPresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "78bdf1750c93da73898dafe169324f02819dfbe0bde04fdd51691fcbab11d489",
+      "source_blob": "704d3271f024a160d8bb6425db4b63b4ace7787f"
+    },
+    {
+      "bytes": 34103,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/BlockSumPresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0f5d602b6c80158e7d4646d83cdbff3e2827e576418db41da972b6ef87c045dd",
+      "source_blob": "c8f3f4f9b336a4b2bfa1efee07e7c23b010c675e"
+    },
+    {
+      "bytes": 5004,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/CentralCharacterPfaffian.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ca717c5dc248df54e51accc1597000ab54625b3e810e9701994edfdea154a4cc",
+      "source_blob": "d9c551b45e8e59daf10bdc64c7c47d7ccdf02191"
+    },
+    {
+      "bytes": 11217,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/CharacterCompleteness.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2d2e967eccde7c805208cb5da448a3c4de3aac37d417b6140c24a756da03bf83",
+      "source_blob": "5c35aa24e53b6c201b41677fac9b88a86ea9fd7a"
+    },
+    {
+      "bytes": 2524,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/CubicTensor.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0bceccd34b57dea0a62d070e10f8f4145ebddc372f2fb2c43f6ded3cc3408acd",
+      "source_blob": "9627373c18246a94e23b6e28c45a20872c087100"
+    },
+    {
+      "bytes": 8052,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/CyclotomicElevenInt.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f62a165b9cf0fe77620bf1dd3e1f82c9f81931eeef3dd81c9b7affa1ac6f8189",
+      "source_blob": "fc9788382f5a4b6aeed43fe364e216cbd7bd0706"
+    },
+    {
+      "bytes": 7988,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/CyclotomicFiveInt.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "1420ad8434bd916d97b9773a513dcaf0e6d01b92e5d923900a0434d10d043191",
+      "source_blob": "8d01e2c5c0e52a34b066097f08c1d8acff387fc7"
+    },
+    {
+      "bytes": 15143,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/EquivariantPresentationCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "58025f362461a2f98482c8d02f6423f27ef41d2989526150b6ed3118c89c91ca",
+      "source_blob": "7d48da884ad5d092fbfe3bfc1f760ff85be6b6f0"
+    },
+    {
+      "bytes": 15558,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/EquivariantPresentationSpan.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "99f6f3e0cee6d6d943f4b1d87b9ab49816cc4513f29b618795cce2044406429d",
+      "source_blob": "409e1dd41ca66ff19efb54bafbfbde395bf16cad"
+    },
+    {
+      "bytes": 10718,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/EquivariantPresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f1e8b8c2be2ce2e713865b6ed19152fe19487351def1f05e2c810407a34412aa",
+      "source_blob": "769cf01422edf67042cb73769f8a670157a70f1c"
+    },
+    {
+      "bytes": 4361,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/FermatMemberCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3f390d91bad7fe8314cd0579b60b2672700965679abbbf59a274554f459e8cc3",
+      "source_blob": "5453ac0e2e80e17db83d92372e736fecee4c9660"
+    },
+    {
+      "bytes": 23853,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GluingLattice.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3a72cdadbdf86ce394ab163d961db1af637f71b07e1e8c9f6ab297722da52082",
+      "source_blob": "6937e77757d8973e6231824b5049d6e393963fc2"
+    },
+    {
+      "bytes": 1347,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenGluingCertificate0.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2eb55dd6cb9252a5a32454ff0a273d41d877243477f984ce66e827e8bf4a995b",
+      "source_blob": "d0f6c2a6f12c916a261392a7587914a14f8453d9"
+    },
+    {
+      "bytes": 1347,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenGluingCertificate1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "266497fb37ec780a48814b15df74edeceb66222e412104865b7b5608aabbc787",
+      "source_blob": "d42b837400955c49fbd6e36945bc6e1e4998759d"
+    },
+    {
+      "bytes": 1347,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenGluingCertificate2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8f301360ac0630cea0ac45e3d2462f1d69372c89dbf601545f5ec6b0a726fa4c",
+      "source_blob": "5c5d8152b2b14afb2a42c9e7b05fd7629e316d39"
+    },
+    {
+      "bytes": 1357,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenGluingCertificate3.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4ed02732be64c0778a770756a6a7243590b117cc09e40151d0c18821c1c90bd2",
+      "source_blob": "149d05df5c5d143e92bf82b6572c7efafedc7a4a"
+    },
+    {
+      "bytes": 1367,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenGluingCertificate4.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "88d2274527b7a78640fe5695dfacea49f15b654599a1f3ceb9ab99b8806a0bda",
+      "source_blob": "3d031cbbbb59ce47f72a7d0d8a958e4c8ea35f97"
+    },
+    {
+      "bytes": 173155,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenGluingData.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ff00184da82ad5a35cdb91dbc12055853837d149ad0ee4f651475c731ec226e0",
+      "source_blob": "6f3e9b1a6a55268bb0dd8c3ed63cca791ce142c2"
+    },
+    {
+      "bytes": 3241,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/GoldenSelectionLattice.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f6065154512c2dd18638d59fcccc4b12bba13a8df8d49eefe61ac4e01a335967",
+      "source_blob": "e1fe2c23a0c7a8e9f1e4de7d52a6abc3271dfdfc"
+    },
+    {
+      "bytes": 2065,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/Hypotheses/Adler.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ab78f96487227ae57601956f1ae38c8fe9ecdc953c1c797a2b585f75256005df",
+      "source_blob": "0760be761740e78dfaf24086c88bb8e18ad7cbee"
+    },
+    {
+      "bytes": 7646,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/InvariantCubicCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a8e7d05a27d2664b532cf3bc6b897744d8db58463c90ec72acedb29adafcd5e9",
+      "source_blob": "3419a1308941cad9b63bc9b0f2259a537925509c"
+    },
+    {
+      "bytes": 13932,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/InvariantCubicForms.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "51b5b963ce988e6d329da3dc5e39116dcfda5f968dc69b2ff4d47ea296250a28",
+      "source_blob": "4491d7a3b05fd2fa0b003be32bf2272b876dde54"
+    },
+    {
+      "bytes": 10427,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/KleinLinearAutomorphisms.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "94c18603c1c75bc086c12536307d0cb869653a75c853b64db5837f47d2618277",
+      "source_blob": "982db39f5a2193f3e1780bed00ca49fc55212451"
+    },
+    {
+      "bytes": 8867,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/KleinMember.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9cf6229e72236736dd63cc6227ca153703c03f40a5299caee3b2fc2d2002cf3c",
+      "source_blob": "067be531efb30411c17a077b78354569eaf1a53a"
+    },
+    {
+      "bytes": 2568,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/KleinMemberCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "1129439ec8f6961cb89da62d4577208a5875aba71f46e8f4588219193f4a2466",
+      "source_blob": "9bf46ca2b445bfb8cd426b65b43f490a85a8907f"
+    },
+    {
+      "bytes": 26673,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/KleinMemberData.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d0b4b2e60ae4fb48cb92676836f13057451486d95aeb0e2b4b07e374bb043130",
+      "source_blob": "acde4046f023c62d2f119230022bca9fbfbc3488"
+    },
+    {
+      "bytes": 40875,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/KleinMemberExactness.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "07e928dbdf1b6664b208ed3417a1b58f1f8ae095448c31e73135ebe047bc42dc",
+      "source_blob": "0488d4895180d1a451c178b01fb74a5a59710c48"
+    },
+    {
+      "bytes": 5642,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/KleinReductionEleven.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d5331ce08e07a0cab48149e6861f666c194329f02033313aa23946563b857dde",
+      "source_blob": "0323bfe582594afcba36c0a4e56d43609a7b347b"
+    },
+    {
+      "bytes": 10332,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/MatrixRepresentation.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "5b6e3ece304e959c1354560784ca5e1c62d84cb77986dfdd754124135717385e",
+      "source_blob": "9010dbcd7ab106fbb6e3b97c2aa3fa3518c52a80"
+    },
+    {
+      "bytes": 4363,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "46fed9723574e15c523d4bbc54628fbd37b8ebe878ba6f8e9762dc9131726e0a",
+      "source_blob": "e11292adfae40c816ca35a7cd86cb76ead209d40"
+    },
+    {
+      "bytes": 1891,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/BinaryIcosahedralGroup.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d61dd8d6cf172aae5496d23f0f07e60b2776df63732faab695e5cc2c27794a7e",
+      "source_blob": "82308f72a041a3af8937536f9c41dbba64dfa66b"
+    },
+    {
+      "bytes": 5895,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/BinaryIcosahedralRepresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0c840749185c148fe93ee7a59fde9ba3886233da60e4a1396501e19327832fdf",
+      "source_blob": "e9eb9fb99e821f03f0ec1cf36d6d62c06ae035ff"
+    },
+    {
+      "bytes": 2939,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/ChordalPresentation.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "65234a16937ebe7fa99adee07de0abcee84571acce5af545fb4a144547c13adb",
+      "source_blob": "ff5455ed3b47e792a727d45411215f57c0d43252"
+    },
+    {
+      "bytes": 10634,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/EquivariantPresentationSpace.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bdcc038b32c4a7be12323e46df2189453986ddd0a9c20de7e68ec648e619aaf5",
+      "source_blob": "f31920b453f220cf30a99c9798ae1099bd341c71"
+    },
+    {
+      "bytes": 1439,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/GoldenSelection.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "071e917ebbd5a72546c1c4b44b3f5ba6211fb751e8949961fdda38ddc82bdf00",
+      "source_blob": "b9e0d157d457c2be6c67249dde246a4499fd4222"
+    },
+    {
+      "bytes": 1639,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/InvariantCubicPencil.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "6831038a2d4a4574710e7e826f3278611e045796935df0a8b3f0b51eacc194f2",
+      "source_blob": "9fa9da68dd01ffcc0842cdc410f45be39f409265"
+    },
+    {
+      "bytes": 2674,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/KleinMembersAtEleven.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "dd5743ad0a88f8c2ccbb70c9a3c407c3d8f382a537221517b3d7ad67b115ccda",
+      "source_blob": "b8265a38b02e76ea71543d3f6dfa60c195e2f491"
+    },
+    {
+      "bytes": 2404,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/KleinMembersExactness.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "09e86e37905ecb02d64ee4b756b70f0bd3bfbefa6e215dedd60a00c9ad2fe72c",
+      "source_blob": "a4c756c2d4e59c17482a55441ad40905aa3823dd"
+    },
+    {
+      "bytes": 3003,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/PencilCoordinates.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0a1643408ff0ecd3b2e9132778579fa06035dcdea612ca2c58faad770bcea28c",
+      "source_blob": "ea0e2bfb4a31538a6c52ec0022ac833b8cf85fd1"
+    },
+    {
+      "bytes": 10060,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/PfaffianPresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "894b5a7ef4a52f94705f8085eabd138cf534a59bbf259ef98d9a8ad599f6afbc",
+      "source_blob": "b644b20e2b625afa0dbbb96ba5007591d0c91f4c"
+    },
+    {
+      "bytes": 3149,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/PresentationTorsorGroupTheory.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "010ec6a3778d2b9d6ff92ff53cdc18574d8115a394992b501039a41182dceafa",
+      "source_blob": "e3b2bd0374bcbe9086eb9bff502b0b51cd1a120a"
+    },
+    {
+      "bytes": 5350,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PaperInterface/SpecialMembers.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "39b5af2768f438a24aee2539515d24388f365d7c9423038492f494c788fda90b",
+      "source_blob": "5bacca350cf585849968cfc30ebecfe4b5809e00"
+    },
+    {
+      "bytes": 14849,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PencilCommutant.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "79db8568eb32b4bcd87cc31bc478f5c0d7dfe3c715245866f33a70cf758df32a",
+      "source_blob": "1048a86eada0b857cb682fac0c77fc241fc5504e"
+    },
+    {
+      "bytes": 10068,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PencilForms.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0a3428b74d0d80a23d927feec95c093a9786f02c4035784f295e3db5f1c7f716",
+      "source_blob": "957fdda999c2cdb25ab7395d13e44f76c01b6bcf"
+    },
+    {
+      "bytes": 24565,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PfaffianIdentityCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "cfc0c0c77bf3eda5e49377d8ccb164a34cab7e40f32fd469dcb4d17bfbb65ea1",
+      "source_blob": "fa6e67fd07c4c8ccf46f513f914ac5e866d0d29c"
+    },
+    {
+      "bytes": 16954,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PfaffianMap.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "614a8ec1b7b277df3c1f2fa2dd7703d6f274a3294f6e7dd7a173bc9acc49bdfd",
+      "source_blob": "aa36a060d870b485a33a3ca938801553142d3bd2"
+    },
+    {
+      "bytes": 5650,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PfaffianPresentationFormula.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "57cc9b3410e451a8cdc1433ea9dd77450aa75ce5e33ea574a25feb67acd0ac1b",
+      "source_blob": "ea98cc6e666c77f385e7515a076ed58e90e1e946"
+    },
+    {
+      "bytes": 11176,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PfaffianSingularPoints.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "680c90a1e50486994f72b3500dd8c1ea11107668bb7249915d04c20ecc3e236c",
+      "source_blob": "4cff0554291fde3a4dd5d8c974e9e52bae0db9bb"
+    },
+    {
+      "bytes": 7404,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PresentationCharacteristic.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "19b9bcbbe3dcf4de97899323b5644929ad3e7981829ceb8e15deeddbb1677807",
+      "source_blob": "e02bca68afcc0a3d420a35ade9e30b0a806f7c58"
+    },
+    {
+      "bytes": 7154,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PresentationRoots.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "758b8b04060857a7b23e4de51fa9df118479413358accff3af0e51e9dbc7f6a7",
+      "source_blob": "b75d9715f49adae1ea79cbf9005ebd2ee1cf066e"
+    },
+    {
+      "bytes": 6560,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PresentationTensors.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "80784e00f807ff64d8e50ffd1aa158b02b2f8dbec72236f1b9392836be7e637c",
+      "source_blob": "88bfe8806753219677bafe2c9f5bcb6fe6240f14"
+    },
+    {
+      "bytes": 6182,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/ProjectiveLineFive.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0de1ae6e53fa97d669ee274353b3e77c3a13b7c2efb8639fa59f785027a3e9c2",
+      "source_blob": "a0e4e05ff28c9e68ce7686ce417e88a6a57341b0"
+    },
+    {
+      "bytes": 10164,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/PslElevenGroup.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "aa52fe6cf47f588cadaee6d7a4ab2577f426879e2066eee0f654ba51856ac357",
+      "source_blob": "7e41341018ffe62964a81759600324382b3391a2"
+    },
+    {
+      "bytes": 9757,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/SixPointCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "79c12fe2250c5cac994094f3eb68fa1389bf421b29a89107033ba2b1938474d3",
+      "source_blob": "79ba540e3dabfcb7b36a295060db059c52335aba"
+    },
+    {
+      "bytes": 12585,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/SixPointEquivariance.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "1fa45382a42f4d10b5c029241e58342f4931304f191c8f5e99729237b2e5d1fa",
+      "source_blob": "882d63753d35dfadae5a5af0b12fd1e754ed4a32"
+    },
+    {
+      "bytes": 3578,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/SpecialFibres.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "950cc5cfec6d8df4d8c1f4ed77144f9c8abc68be559c44a7f2883dd99af6e167",
+      "source_blob": "d0c21ab2034519940afaee531507d57e04fbde68"
+    },
+    {
+      "bytes": 18536,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/SurvivingBlockPresentations.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c25fa786d1f1c8b12e740b3cf6af8a30ee9639b50bde5b54425cac6116309a82",
+      "source_blob": "01e396cb0e2814aa301837b966cf6b2f7f70d870"
+    },
+    {
+      "bytes": 2956,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/TriangleSignCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ca95d50b1fffe9cd2f2766a4bec56ad4f905b7568a3ca7d7bc2006cb0a0d464f",
+      "source_blob": "8734cce5c8a8fe171e2fd4552a35ebcae24bbdb4"
+    },
+    {
+      "bytes": 4920,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/Verification/AxiomAudit.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "58cee8b0dfe576773504165271eb4ab8ae0af9f1fafc8acb726093c325934850",
+      "source_blob": "72a38d6d12d4a360e422c990262b23722e3001b7"
+    },
+    {
+      "bytes": 4228,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "69c58a305608d6477fdc56c2b8cb81f660f2c4563d6ee45182c6321b2baf31d1",
+      "source_blob": "39a30c509e0f4f1bcb6d03728e04e3b90f732d57"
+    },
+    {
+      "bytes": 9556,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenConjugators.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "347b008e5f48445689f5984b690755f169ccb46b42db0ad1f68f002326dda1d8",
+      "source_blob": "bbf49e5a4033d451cd30104089490eeeee9787cc"
+    },
+    {
+      "bytes": 1112,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenCubic.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "73f3574c9ce57f5057b0b74e175e7d2b5df0ff843709127ae4a12e72ae95242e",
+      "source_blob": "a1d4306969cdd2bb6753ceeee494743521e31d63"
+    },
+    {
+      "bytes": 34304,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenData.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "e854aad9beee0809c3b3f9ad952c3e069c176f5289cd9900d18ded4108cd7f78",
+      "source_blob": "32e156a22cc42b0fd26b2363a6c04eb93feafe76"
+    },
+    {
+      "bytes": 4370,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenEdges0.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8e3681d531932a4c1afdfcee946cfe485714d87a8ff77144f87fd7a307bea5d0",
+      "source_blob": "c5b8cc9ff65cae87a69c99a1b4e2de889ee1eac3"
+    },
+    {
+      "bytes": 4428,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenEdges1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bfc92de04859599d164f9668e9a079ee1a65024096808bcb02865facb0c3e008",
+      "source_blob": "d12bfa249c77254b9807eb7f48fc679688d4d37f"
+    },
+    {
+      "bytes": 4428,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenEdges2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9b3645574479a54068750937b607fa649ebd57a38d87a4faa2a4948a8114ee7e",
+      "source_blob": "2f887812d8b34847521fc2b1ff3fa401d4e40a42"
+    },
+    {
+      "bytes": 4428,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenEdges3.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f6eb052abf2ef0d55f4a067eaaeb774716c947ee1d28bb8f052304dcaf7e594a",
+      "source_blob": "3522d857fa3308d3bfb9facae046de80b3be6e16"
+    },
+    {
+      "bytes": 2289,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenGroupCertificate.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "951875bd51b2f6ef8e600798670f5e50b2ccbd9a8a00a3829b16ed3c6905a19b",
+      "source_blob": "ef06bf3cf997fa26727307a7fbe0dbdfd5fc3a61"
+    },
+    {
+      "bytes": 1121,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenInvolutions.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "6801131571d60d3a1b20450995a5ba3a0f07f1de1aa4200a8dddda81637d90a8",
+      "source_blob": "40badb4f13e0eddd74cfa6da7e47797201b7918e"
+    },
+    {
+      "bytes": 1522,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenModel.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0ad5ef2674b1b8b8f2417e229334d984a7364bc616ee0e71322d3c443dc50ed9",
+      "source_blob": "5b14ec38143a47b1eabca865bb91074305079d6e"
+    },
+    {
+      "bytes": 160028,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenModelBlock0.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ab2fd0e58367142604bf56a323b61b3e9155e16287d2b5ae8e251b1d7c78f28d",
+      "source_blob": "605edc4e4333eda5b309060a2b9aafa4eb22f99e"
+    },
+    {
+      "bytes": 159908,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenModelBlock1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "b2b4bfb282255b31a82eff7d01b25f1030a3ed3ca9d5006f922299612be8d889",
+      "source_blob": "6223fda5fdf0b51a2ffa3e83669df62dee5b0c03"
+    },
+    {
+      "bytes": 159892,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenModelBlock2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "79ad332929bd16499f393369119ca0496eb46b854b0e0c8d4cbd962608d027e6",
+      "source_blob": "08ca7cf0c01c2eae4c2ed6d784fa1f4a6bcf8ee4"
+    },
+    {
+      "bytes": 159912,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenModelBlock3.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4cb566440c4be97837ed45639b3637e8081ebc7dd125fa2d4fb8f34bfa6c78aa",
+      "source_blob": "a04819df66bd74725a7655a3b9eca86cc4534dac"
+    },
+    {
+      "bytes": 12486,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenPairs0.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f9253f8ed61fd43003282906db248ab997785da1992b98564282a124a43b372d",
+      "source_blob": "98760f290e4475a34b2f4bb6b89756c180edf318"
+    },
+    {
+      "bytes": 12540,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenPairs1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "37c7f8e0efb313521a0763af4428430b35419e7deb5ae32627007ad1ad61cc9e",
+      "source_blob": "946133fc3b8777d10384e6df18a9f69cd579bbaa"
+    },
+    {
+      "bytes": 12540,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenPairs2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c09d3de3f0361d0f3ccbe3f816135619bc8ce2bf451453e016b009a89293940c",
+      "source_blob": "26db67244308174382fa3d000c7c0c963c1fdb73"
+    },
+    {
+      "bytes": 12540,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenPairs3.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "aab25b9e566beeb3a7613df52c08f3cd33e5e793ac91c04a8c012d2095fb00a2",
+      "source_blob": "151bbf8e9b34705a0bc1359004de98969f9fda97"
+    },
+    {
+      "bytes": 27801,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenRepresentation.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4c84ca1d54a2b938ca1f21219d98e2013f6fbc939a05fa9c2250c05b81529e89",
+      "source_blob": "b33ce4533b1e7f6ee508c614ad8ab6c875887f00"
+    },
+    {
+      "bytes": 1579,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenRepresentatives.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "33ac084c3e1e81c9a445c17e1d73e759a60ccc5d9893d0025d103e3ed6840c52",
+      "source_blob": "f079931185c8df003dfd61b55e9f4bcc512b89b0"
+    },
+    {
+      "bytes": 41061,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenWitnessData.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "81d6d7ca936b0d91cf04f6d766a431051d263ec76bbe4677b422803a30c7c29a",
+      "source_blob": "00cf2108118105fd7e8f166af5876b02ae97fbae"
+    },
+    {
+      "bytes": 12671,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenWitnesses0.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bc87655c914f8ed358b875ee136dec0afeb32ba868de4ac0a6944a3bd7e0f7e9",
+      "source_blob": "221dba02b1c3a383b93e7ab471280176642dfacb"
+    },
+    {
+      "bytes": 12725,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenWitnesses1.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "26a85b90514daeb0099342688bcbeec5ea1d79522169d76d25da8750a6efacb2",
+      "source_blob": "5dc4864e6b2bff38781a99c3820634f5015175b0"
+    },
+    {
+      "bytes": 12725,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenWitnesses2.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "fd38a47ea27d1566fcc8c7102315ded6a90db6a08bbcf4a8a46bb86c156e0bba",
+      "source_blob": "3b2750f1503d90c5e1802b8ba8f6433a11980060"
+    },
+    {
+      "bytes": 12725,
+      "mode": "100644",
+      "path": "lean/TavisRuddFiniteGeom/Papers/IcosahedralCubicPencil/WeilElevenWitnesses3.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "fb65bb0aff6e452bd2e66d38ed089051ab5a51158165596d84fc023da2138098",
+      "source_blob": "431f47dba7a6223ce8deb2b722ad8b3e57b309f2"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "lean/flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d09429301f88f348b7cbe8de2356bf024efa15063585c21c558afb515c3e77f5",
+      "source_blob": "a94690dcf77745bace173d0826ea8cbdf1cd9d34"
+    },
+    {
+      "bytes": 1183,
+      "mode": "100644",
+      "path": "lean/flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "b90e53b7a308bd960008c2bd706d415758c2fb79676e65938338ad4e6fd8d7fd",
+      "source_blob": "6d847aa2c2ac1ccde19d5a49e9b92f0105522fe3"
+    },
+    {
+      "bytes": 3169,
+      "mode": "100644",
+      "path": "lean/lake-manifest.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "44ba547b6742ad8131a9701ff659f2b4128a5a1d796c7b1bb9c10774be0bf09c",
+      "source_blob": "d0d44f3b0f86efdf09b3926d884af86402586c6e"
+    },
+    {
+      "bytes": 7784,
+      "mode": "100644",
+      "path": "lean/lakefile.toml",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "08b61faf307c23c02adfd085fe053a58a1a85b588242549bfe963efc88d96654",
+      "source_blob": "e6af6f0c0b8f65ec70948d1f4858e058ee9ff07a"
+    },
+    {
+      "bytes": 25,
+      "mode": "100644",
+      "path": "lean/lean-toolchain",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "source_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    {
+      "bytes": 20742,
+      "mode": "100644",
+      "path": "lean/verification/check_formal_artifact.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b1b72f1ae82d3a9bade0152733f47e71bfa3ad17e9b938e70ea6a7fc5af845a6",
+      "source_blob": "59d1e97045161473e807d6da44924a13f4bdb3ce"
+    },
+    {
+      "bytes": 53254,
+      "mode": "100644",
+      "path": "lean/verification/claims.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ce466bebcdbaea8d317973c8bf4dfe1e5c3b8cd1c5a4f0891edcc7ff6eea14ce",
+      "source_blob": "a7422e550d0a2ca70bca76fbef2876a6ecabe710"
+    },
+    {
+      "bytes": 5928,
+      "mode": "100644",
+      "path": "lean/verification/expected_axioms.txt",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "bcfbcc9895c82650ee5fc4b0543b6b4df9e8eaac5f7e636f28b7c2471bdac44a",
+      "source_blob": "2e9219e89473c66a8d613419d14830a4807a0c90"
+    },
+    {
+      "bytes": 12320,
+      "mode": "100644",
+      "path": "lean/verification/generate_binary_icosahedral_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "7d6788546f393f1651b868bf8859fea4c1a9f7bc4f201e41da51a5ca46e05b7f",
+      "source_blob": "6ee77b4db855e8a5bb3a5f5d3c0195b597afbb1c"
+    },
+    {
+      "bytes": 22485,
+      "mode": "100644",
+      "path": "lean/verification/generate_binary_icosahedral_characters.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "aa16dd73b7a52c13a5b8d78d7d834faae4850b240e4b9fb0c00d39486bc464be",
+      "source_blob": "490711efa933c98f0b25a49b37cc3d84310b4e45"
+    },
+    {
+      "bytes": 25428,
+      "mode": "100644",
+      "path": "lean/verification/generate_block_presentation_certificates.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f83b8ae095f591ee2ca3675d6bd53212dc32b6ad5ce977a3d625c9550634d3b0",
+      "source_blob": "298a8d5b39b4dc15a902b03d4814f384972c994a"
+    },
+    {
+      "bytes": 7252,
+      "mode": "100644",
+      "path": "lean/verification/generate_fermat_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "cbe52c898afc7d28ed4098a68d3d5fff455203cc1ef0f38dc89451b6f6ff989d",
+      "source_blob": "2b2b9fb2e4e6c630eb8ff6d02440327bf2dccdd1"
+    },
+    {
+      "bytes": 10340,
+      "mode": "100644",
+      "path": "lean/verification/generate_golden_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "71b75afcb373456196a5b7941bd158124ab8eccc40bd7339392597842d0c7ea1",
+      "source_blob": "bdc02e42a7d167b04bfdfca44e807e77571e6f28"
+    },
+    {
+      "bytes": 7488,
+      "mode": "100644",
+      "path": "lean/verification/generate_invariant_cubic_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "2627d27af228b627ca053a73fdf949b0e4fba6b1f9031656d6779297677c90d3",
+      "source_blob": "9320708e68fef158b215caffd62bca590437341c"
+    },
+    {
+      "bytes": 24935,
+      "mode": "100644",
+      "path": "lean/verification/generate_klein_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "5028ab96d3d6648a23d81692cc3a8d531da01905456b1f57599c1f81a48f6e2f",
+      "source_blob": "2acc40b61988ca3a60efd0eb37e2cd6fb581d07b"
+    },
+    {
+      "bytes": 27698,
+      "mode": "100644",
+      "path": "lean/verification/generate_presentation_certificates.py",
+      "rewrites": [
+        {
+          "expected_count": 1,
+          "new": "Usage (from the package root `lean`):",
+          "old": "Usage (from the package root `papers/icosahedral-cubic-pencil/lean`):",
+          "reason": "use the standalone package path in the generator instructions"
+        }
+      ],
+      "role": "verification",
+      "sha256": "0492626b197f7900d0dbc6d4e2ac3a73bbed95f503e72754bc4e296b2cf3224f",
+      "source_blob": "442a8e3dd9f73947248fd3697496f39032ab2560"
+    },
+    {
+      "bytes": 12081,
+      "mode": "100644",
+      "path": "lean/verification/generate_six_point_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "54907c55ffc14dfb6a4c158c041a890ba49ec1b84f6477684feb2a1c921e6af9",
+      "source_blob": "b0e79807b3f4441d625ce318963e47196a3e6d2d"
+    },
+    {
+      "bytes": 46224,
+      "mode": "100644",
+      "path": "lean/verification/generate_weil_eleven_certificate.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f4299124e96e9d6a9fba01183e37c59e7bc20614248def74e41b1d71152d1717",
+      "source_blob": "f316757eb3a62a748f5b64222861d5ababaafe70"
+    },
+    {
+      "bytes": 3453,
+      "mode": "100644",
+      "path": "lean/verification/refresh_claim_digests.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "76210f01978ce9f2b71d299ffeaf482d2abd09dd3fa4125215eea294e6a3087a",
+      "source_blob": "934984cc86df82f87cc5aecc56e8d81af96eb371"
+    },
+    {
+      "bytes": 89295,
       "mode": "100644",
       "path": "notation/symbols.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "fb5f7d5f2ec6b22ce6b9c39ec1764c51ef45409272944543e40d743717eab0a1",
-      "source_blob": "baf92836ed43025283998dee8ad7e13e7e8463ad"
+      "sha256": "5b355374b7118770ac4ac26d49ebe60765924a0a9f107cf1709e538cab8d65e4",
+      "source_blob": "ab2948c2971b0dcc383729a555ee409b6c641cc5"
     },
     {
-      "bytes": 11503,
+      "bytes": 1755,
+      "mode": "100644",
+      "path": "reader-annotations.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "4f43baf6581ea30075e343a3bafb6328b751c1ca16d27b322fb1e81a150cabc6",
+      "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
+    },
+    {
+      "bytes": 11507,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "75970387b421719c097face8252cda143b54ae7b15ef5a30258a29a040ce8565",
-      "source_blob": "b660e487e99b63b51eb16a60466d81ac86d052f0"
+      "sha256": "ca213886f3b3e075b3962f5119f184cf6d8854daa5d38940e142420803e73a54",
+      "source_blob": "3e2c31cb2723fda504629d020c1dd0f6f2787fbb"
     },
     {
       "bytes": 3156,
@@ -149,8 +1317,8 @@
       "path": "verification/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "f1cb8c0c3dc8cb58902efa21c4d8d27d87084e5b3bc909105a79b34341cfd471",
-      "source_blob": "3d77224c0162bc677eaf054abff1180f68bbae1b"
+      "sha256": "928f53b40ad51449c296cb3e04ec586e98dd3aa6c8a1e1c1f71b17734588969b",
+      "source_blob": "ba18952d012ccb50d2c116c45e1ed388d3197b6e"
     },
     {
       "bytes": 162,
@@ -419,17 +1587,17 @@
       "path": "verification/universal-section/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "67e3217bd698fa51b46499caae4692ae443eacb20c386ba1d68b3afc13e5e3ca",
-      "source_blob": "4ed6ae753ecb1ec732678fc2c104101c6b4c7396"
+      "sha256": "b42e18b0987da0f038b0d85c555bd239aaf4686753d3f1931fc30fd7ce749e3d",
+      "source_blob": "a5459c2d1d7a261692186772abf51a748473f364"
     },
     {
-      "bytes": 3287,
+      "bytes": 3289,
       "mode": "100644",
       "path": "verification/universal-section/generic.gp",
       "rewrites": [],
       "role": "verification",
-      "sha256": "db61eac1f8d63b9951e9dc604bba54f830bdcc2d470d1a7c3b06192a30c1594c",
-      "source_blob": "0798b8405b3172f32acd5f5dcc01a74691fd1aab"
+      "sha256": "3a666eb9b0a14436e57816419d4b61f886313edc7779ded70865b1ad3dfd003d",
+      "source_blob": "c75ec460e9abe7ef6bd21069f4e53007a14a1408"
     },
     {
       "bytes": 579,
@@ -477,22 +1645,22 @@
       "source_blob": "104fc2897b1d7dc9fe78544d02a68a6832f80216"
     },
     {
-      "bytes": 132221,
+      "bytes": 135095,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "86c504d51202bc370e77eeffe45451ede100aacc3b73bf9e9545a27cc9d36f00",
-      "source_blob": "723aae3d315b173f6444fae401fe5f9ae1869788"
+      "sha256": "7a1047e42127ccf2637c9ade0c971ecc4f8254c7df70a6c9c1ba67ab7c1f9436",
+      "source_blob": "ce70d302048ffccbf346fc1b91036df5be79b157"
     },
     {
-      "bytes": 183962,
+      "bytes": 180452,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "c09905976739c7fbf7545a35caf6c0676c55743a081f348f992bfea03161e91d",
-      "source_blob": "7a5a0892e314c25ad521b481563802201ccfae46"
+      "sha256": "b2cb3cfb86a20bcfcb6b9fc8cfc6a39757e3ecb1238f53b40843791b3e4d7e34",
+      "source_blob": "e591af6b5863f801f54be065a23c4e29bf8cd545"
     },
     {
       "bytes": 364444,
@@ -522,13 +1690,13 @@
       "source_blob": "a1237a575287b65b525d98ffd4f33f0a97b084aa"
     },
     {
-      "bytes": 373278,
+      "bytes": 372187,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "7703465c030c4033e5c1765b82d4bd47e7588b5e8b0548b574cfaa7696961121",
-      "source_blob": "2d2b3d7031cedfa160a15786c26f458ccac6cbf1"
+      "sha256": "0e67c03be73554c24d5c088cbaf9f61a8d59329c1d7a4fb83270880bd53f68f2",
+      "source_blob": "50bcbaff29d64884f0cf71b7baf738158701c1cc"
     },
     {
       "bytes": 368163,

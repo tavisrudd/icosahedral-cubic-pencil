@@ -35,7 +35,7 @@ evidence:
 	cd verification/universal-section && $(GP) specialize.gp < /dev/null 2>/dev/null | cmp - specialize.out
 	cd verification/prime11 && python3 -I prime11.py --check
 
-manuscript: $(SOURCE)
+manuscript: $(SOURCE) clebsch-series-coda.tex
 	$(LATEXMK) $(LATEXMK_FLAGS) $(SOURCE)
 
 warnings: manuscript
